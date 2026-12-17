@@ -1,0 +1,785 @@
+[
+  {
+    "path": "/fr/nous-joindre",
+    "url": "https://wastebins.ca/fr/nous-joindre",
+    "language": "fr",
+    "type": "enquiries",
+    "source": "site/fr/nous-joindre/index.html",
+    "seo": {
+      "title": "Nous joindre — (844) 977-BINS | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Appelez le (844) 977-BINS, textez-nous, ou écrivez à hello@wastebins.ca. Répartition bilingue 7h-18h, 7 jours."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Nous joindre — (844) 977-BINS | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Appelez le (844) 977-BINS, textez-nous, ou écrivez à hello@wastebins.ca. Répartition bilingue 7h-18h, 7 jours."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/nous-joindre"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Nous joindre — (844) 977-BINS | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Appelez le (844) 977-BINS, textez-nous, ou écrivez à hello@wastebins.ca. Répartition bilingue 7h-18h, 7 jours."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/nous-joindre",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/contact",
+        "fr-CA": "https://wastebins.ca/fr/nous-joindre",
+        "x-default": "https://wastebins.ca/contact"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Trois façons de joindre une vraie personne."
+        },
+        {
+          "level": 2,
+          "text": "Écrivez-nous"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/contact",
+    "copy": "Nous joindre · répartition bilingue · 7h-18h, 7 jours\n# Trois façons de joindre une vraie personne.\nAppelez : (844) 977 - BINS (2467) — location : poste 1 — vente : poste 5 — bilingue EN/FR.\nCourriel : hello@wastebins.ca — réponse sous 4 heures en heures d'ouverture.\nEn ligne : soumission gratuite — prix CAD instantané, sans carte.\nObtenir une soumission\n## Écrivez-nous\nPour un prix et une date de livraison, la soumission va plus vite : elle demande l’adresse et la taille du conteneur dont la répartition a besoin.\nNom\nCourriel\nTéléphone (facultatif)\nMessage\nEnvoyer\nSiège social\n2750 Matheson Blvd E\nMississauga ON L4W 4M1\nLun–sam 7 h – 18 h\nRéponse sous 4 heures en heures d’ouverture",
+    "links": [
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467)"
+      },
+      {
+        "href": "mailto:hello@wastebins.ca",
+        "text": "hello@wastebins.ca"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "soumission gratuite"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "soumission"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "novalidate": ""
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-name"
+        },
+        "label": "Nom"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-name",
+          "type": "text",
+          "required": "",
+          "placeholder": "Votre nom",
+          "name": "name"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-email"
+        },
+        "label": "Courriel"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-email",
+          "type": "email",
+          "required": "",
+          "placeholder": "Courriel pour la réponse",
+          "name": "email"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-phone"
+        },
+        "label": "Téléphone (facultatif)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "placeholder": "Téléphone (facultatif)",
+          "name": "phone"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-message"
+        },
+        "label": "Message"
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "c-message",
+          "name": "message",
+          "required": "",
+          "minlength": "10",
+          "rows": "4",
+          "placeholder": "Comment pouvons-nous aider ?"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "btn",
+          "data-interactive": "true"
+        },
+        "label": "Envoyer"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/soumission",
+    "url": "https://wastebins.ca/fr/soumission",
+    "language": "fr",
+    "type": "enquiries",
+    "source": "site/fr/soumission/index.html",
+    "seo": {
+      "title": "Soumission gratuite 90 secondes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Soumission gratuite et instantanée pour location ou achat de conteneur. Choisissez la taille, la date, la ville — nous vous donnons un prix en CAD sans carte..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Soumission gratuite 90 secondes | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Soumission gratuite et instantanée pour location ou achat de conteneur. Choisissez la taille, la date, la ville — nous vous donnons un prix en CAD sans carte..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/soumission"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Soumission gratuite 90 secondes | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Soumission gratuite et instantanée pour location ou achat de conteneur. Choisissez la taille, la date, la ville — nous vous donnons un prix en CAD sans carte..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/soumission",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/quote",
+        "fr-CA": "https://wastebins.ca/fr/soumission",
+        "x-default": "https://wastebins.ca/quote"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Louez ou achetez un conteneur — prix CAD transparent."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soumission",
+              "item": "https://wastebins.ca/fr/soumission"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "06b90c31d4c1d5ef",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/quote",
+    "copy": "Soumission gratuite · prix CAD transparent\n# Louez ou achetez un conteneur — prix CAD transparent.\nSoumission instantanée pour location ou achat de conteneur. Pas de carte requise. Pas de dépôt. Annulation jusqu'à 4 heures avant la livraison. Répartition bilingue en service.\nÉtape 1 — Location ou achat ?\nLouer\nAcheter\nVotre nom *\nÉtape 2 — Adresse de livraison *\nRue — la ville, la province et le code postal se remplissent juste en dessous.\nVille *\nProvince *\nChoisir la province\nOntario\nColombie-Britannique\nAlberta\nQuébec\nManitoba\nSaskatchewan\nNouvelle-Écosse\nNouveau-Brunswick\nTerre-Neuve-et-Labrador\nÎle-du-Prince-Édouard\nCode postal *\nÉtape 3 — Taille du conteneur *\n10vgPetite réno · 1–2 pièces\n14vgLe plus choisi · réno complète\n20vgToiture · grand débarras\n30vgDébris de construction\n40vgDémolition · commercial\nJe ne sais pasOn vous conseille\nÉtape 4 — Courriel\nTéléphone (optionnel — pour alertes de livraison)\nÉtape 5 — De quoi avez-vous besoin ? *\nContinuer →\nPas de carte · pas de dépôt · annulation jusqu'à 4h avant la livraison\nPréférez le téléphone ?\n(844) 977 - BINS (2467)\nRépartition bilingue · 7h-18h, 7 jours sur 7",
+    "links": [
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467)"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "action": "/api/quote",
+          "method": "POST"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "lane"
+        },
+        "label": "Étape 1 — Location ou achat ?"
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Louer"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "name": "lane",
+          "checked": "",
+          "value": "rent"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Acheter"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "name": "lane",
+          "value": "buy"
+        },
+        "label": ""
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "hidden",
+          "name": "redirect_to",
+          "value": "/fr/soumission"
+        },
+        "label": ""
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "hidden",
+          "name": "locale",
+          "value": "fr"
+        },
+        "label": ""
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "hidden",
+          "name": "page",
+          "value": "/fr/soumission"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "name"
+        },
+        "label": "Votre nom *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "name",
+          "type": "text",
+          "placeholder": "Prénom et nom",
+          "required": "",
+          "name": "name"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "address"
+        },
+        "label": "Étape 2 — Adresse de livraison *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "address",
+          "type": "text",
+          "placeholder": "Rue",
+          "required": "",
+          "minlength": "5",
+          "autocomplete": "street-address",
+          "name": "address"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "city"
+        },
+        "label": "Ville *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "city",
+          "type": "text",
+          "placeholder": "Ville",
+          "required": "",
+          "autocomplete": "address-level2",
+          "name": "city"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "province"
+        },
+        "label": "Province *"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "province",
+          "name": "province",
+          "required": ""
+        },
+        "options": [
+          {
+            "text": "Choisir la province",
+            "value": "",
+            "disabled": "",
+            "selected": ""
+          },
+          {
+            "text": "Ontario",
+            "value": "ON"
+          },
+          {
+            "text": "Colombie-Britannique",
+            "value": "BC"
+          },
+          {
+            "text": "Alberta",
+            "value": "AB"
+          },
+          {
+            "text": "Québec",
+            "value": "QC"
+          },
+          {
+            "text": "Manitoba",
+            "value": "MB"
+          },
+          {
+            "text": "Saskatchewan",
+            "value": "SK"
+          },
+          {
+            "text": "Nouvelle-Écosse",
+            "value": "NS"
+          },
+          {
+            "text": "Nouveau-Brunswick",
+            "value": "NB"
+          },
+          {
+            "text": "Terre-Neuve-et-Labrador",
+            "value": "NL"
+          },
+          {
+            "text": "Île-du-Prince-Édouard",
+            "value": "PE"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "postal_code"
+        },
+        "label": "Code postal *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "postal_code",
+          "type": "text",
+          "placeholder": "H2X 1Y4",
+          "required": "",
+          "maxlength": "7",
+          "autocomplete": "postal-code",
+          "name": "postal_code"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Étape 3 — Taille du conteneur *"
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "10vgPetite réno · 1–2 pièces"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "10"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "14vgLe plus choisi · réno complète"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "14"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "20vgToiture · grand débarras"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "20"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "30vgDébris de construction"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "30"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "40vgDémolition · commercial"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "40"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "qopt"
+        },
+        "label": "Je ne sais pasOn vous conseille"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "radio",
+          "required": "",
+          "name": "size",
+          "value": "unsure"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "email"
+        },
+        "label": "Étape 4 — Courriel"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "email",
+          "type": "email",
+          "placeholder": "Pour vous envoyer la soumission verrouillée",
+          "required": "",
+          "name": "email"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "phone"
+        },
+        "label": "Téléphone (optionnel — pour alertes de livraison)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "placeholder": "(514) 555-0100",
+          "name": "phone"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "details"
+        },
+        "label": "Étape 5 — De quoi avez-vous besoin ? *"
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "details",
+          "name": "details",
+          "rows": "3",
+          "placeholder": "Type de déchets, durée de location, contraintes d'accès…",
+          "required": "",
+          "minlength": "10"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "btn btn-lg qcta"
+        },
+        "label": "Continuer →"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

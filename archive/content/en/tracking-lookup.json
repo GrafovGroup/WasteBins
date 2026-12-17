@@ -1,0 +1,156 @@
+[
+  {
+    "path": "/track",
+    "url": "https://wastebins.ca/track",
+    "language": "en",
+    "type": "tracking-lookup",
+    "source": "site/track/index.html",
+    "seo": {
+      "title": "Track your dumpster | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Enter your tracking ID to see live truck location, ETA, and delivery status."
+        },
+        {
+          "name": "robots",
+          "content": "noindex, nofollow"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Track your dumpster | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Enter your tracking ID to see live truck location, ETA, and delivery status."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/track"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Track your dumpster | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Enter your tracking ID to see live truck location, ETA, and delivery status."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/track",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Track your dumpster"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "67225826811a3ee5",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr",
+    "copy": "# Track your dumpster\nEnter the tracking ID from your booking email to see live truck position and ETA.\nTrack →\nLost your tracking ID? Contact dispatch.",
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Contact dispatch"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "action": "/track/sample",
+          "method": "GET"
+        }
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "placeholder": "e.g. WB-26-44128",
+          "name": "id"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "btn"
+        },
+        "label": "Track →"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

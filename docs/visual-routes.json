@@ -1,0 +1,162 @@
+{
+  "browser": "159.0.8154.107",
+  "rowsWithIssues": 0,
+  "results": [
+    {
+      "path": "/faq",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "image": "images/about-faq-redirect-en-desktop.jpg",
+      "status": 200,
+      "destination": "/about#faq",
+      "scrollY": 1892,
+      "referenceScrollY": 1982,
+      "issues": [],
+      "initialStatus": 308,
+      "headingY": 203.265625
+    },
+    {
+      "path": "/faq",
+      "viewport": [
+        390,
+        844
+      ],
+      "image": "images/about-faq-redirect-en-mobile.jpg",
+      "status": 200,
+      "destination": "/about#faq",
+      "scrollY": 3398,
+      "referenceScrollY": 3488,
+      "issues": [],
+      "initialStatus": 308,
+      "headingY": 203.015625
+    },
+    {
+      "path": "/fr/faq",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "image": "images/about-faq-redirect-fr-desktop.jpg",
+      "status": 200,
+      "destination": "/fr/a-propos#faq",
+      "scrollY": 1824,
+      "referenceScrollY": 1914,
+      "issues": [],
+      "initialStatus": 308,
+      "headingY": 202.59375
+    },
+    {
+      "path": "/fr/faq",
+      "viewport": [
+        390,
+        844
+      ],
+      "image": "images/about-faq-redirect-fr-mobile.jpg",
+      "status": 200,
+      "destination": "/fr/a-propos#faq",
+      "scrollY": 3397,
+      "referenceScrollY": 3487,
+      "issues": [],
+      "initialStatus": 308,
+      "headingY": 202.625
+    },
+    {
+      "path": "/404",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "image": "images/error-en-desktop.jpg",
+      "status": 404,
+      "destination": "/404",
+      "scrollY": 0,
+      "referenceScrollY": 0,
+      "issues": [],
+      "heading": "Page not found",
+      "localWidth": 1600,
+      "localHeight": 1000,
+      "heightDelta": 0,
+      "equalJPEG": true,
+      "differentAreaPixels": 0,
+      "originalSHA256": "146fd00ca85ee1f1f78f246752104ca407efc792dacd0d6594290bf03ece594f",
+      "localSHA256": "146fd00ca85ee1f1f78f246752104ca407efc792dacd0d6594290bf03ece594f",
+      "meanChannelError": 0,
+      "percentOver10": 0,
+      "percentOver32": 0
+    },
+    {
+      "path": "/404",
+      "viewport": [
+        390,
+        844
+      ],
+      "image": "images/error-en-mobile.jpg",
+      "status": 404,
+      "destination": "/404",
+      "scrollY": 0,
+      "referenceScrollY": 0,
+      "issues": [],
+      "heading": "Page not found",
+      "localWidth": 390,
+      "localHeight": 844,
+      "heightDelta": 0,
+      "equalJPEG": true,
+      "differentAreaPixels": 0,
+      "originalSHA256": "c1afcc6835b8369f06e405115a34bdf7b4c2e683b0438d28ca114db392d419ee",
+      "localSHA256": "c1afcc6835b8369f06e405115a34bdf7b4c2e683b0438d28ca114db392d419ee",
+      "meanChannelError": 0,
+      "percentOver10": 0,
+      "percentOver32": 0
+    },
+    {
+      "path": "/fr/404",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "image": "images/error-fr-desktop.jpg",
+      "status": 404,
+      "destination": "/fr/404",
+      "scrollY": 0,
+      "referenceScrollY": 0,
+      "issues": [],
+      "heading": "Page not found",
+      "localWidth": 1600,
+      "localHeight": 1000,
+      "heightDelta": 0,
+      "equalJPEG": true,
+      "differentAreaPixels": 0,
+      "originalSHA256": "146fd00ca85ee1f1f78f246752104ca407efc792dacd0d6594290bf03ece594f",
+      "localSHA256": "146fd00ca85ee1f1f78f246752104ca407efc792dacd0d6594290bf03ece594f",
+      "meanChannelError": 0,
+      "percentOver10": 0,
+      "percentOver32": 0
+    },
+    {
+      "path": "/fr/404",
+      "viewport": [
+        390,
+        844
+      ],
+      "image": "images/error-fr-mobile.jpg",
+      "status": 404,
+      "destination": "/fr/404",
+      "scrollY": 0,
+      "referenceScrollY": 0,
+      "issues": [],
+      "heading": "Page not found",
+      "localWidth": 390,
+      "localHeight": 844,
+      "heightDelta": 0,
+      "equalJPEG": true,
+      "differentAreaPixels": 0,
+      "originalSHA256": "c1afcc6835b8369f06e405115a34bdf7b4c2e683b0438d28ca114db392d419ee",
+      "localSHA256": "c1afcc6835b8369f06e405115a34bdf7b4c2e683b0438d28ca114db392d419ee",
+      "meanChannelError": 0,
+      "percentOver10": 0,
+      "percentOver32": 0
+    }
+  ]
+}

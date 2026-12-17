@@ -1,0 +1,3061 @@
+[
+  {
+    "path": "/buy-dumpster",
+    "url": "https://wastebins.ca/buy-dumpster",
+    "language": "en",
+    "type": "services",
+    "source": "site/buy-dumpster/index.html",
+    "seo": {
+      "title": "Buy a Dumpster — 10/20/30/40 Yard Roll-Off | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Buy new 10, 20, 30, or 40-yard roll-off dumpsters from $5,900 CAD. 5-yr warranty, Canadian-built steel, 4-6 week delivery, contractor-grade."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Buy a Dumpster — 10/20/30/40 Yard Roll-Off | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Buy new 10, 20, 30, or 40-yard roll-off dumpsters from $5,900 CAD. 5-yr warranty, Canadian-built steel, 4-6 week delivery, contractor-grade."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/buy-dumpster"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Buy a Dumpster — 10/20/30/40 Yard Roll-Off | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Buy new 10, 20, 30, or 40-yard roll-off dumpsters from $5,900 CAD. 5-yr warranty, Canadian-built steel, 4-6 week delivery, contractor-grade."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/buy-dumpster",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/buy-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/acheter-conteneur",
+        "x-default": "https://wastebins.ca/buy-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Buy the bins your crew keeps renting."
+        },
+        {
+          "level": 2,
+          "text": "Built in North America. Shipped to your yard."
+        },
+        {
+          "level": 3,
+          "text": "10-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "14-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "20-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "30-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "40-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 2,
+          "text": "Renting 12 bins a year? Break-even in 10 months."
+        },
+        {
+          "level": 2,
+          "text": "Three bins or thirty — the per-unit price drops."
+        },
+        {
+          "level": 2,
+          "text": "0% APR for 12 months. Or 36 mo at fixed 7.9%."
+        },
+        {
+          "level": 2,
+          "text": "Some of the accounts now running our steel."
+        },
+        {
+          "level": 2,
+          "text": "Quote a fleet buy. We’ll price + ship to your yard."
+        },
+        {
+          "level": 2,
+          "text": "Cut your hauls with a compactor."
+        },
+        {
+          "level": 2,
+          "text": "Why contractors buy instead of rent."
+        },
+        {
+          "level": 3,
+          "text": "Service"
+        },
+        {
+          "level": 3,
+          "text": "Cities"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Help"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/buy-dumpster#product-WB-RO-10",
+              "name": "10-Yard Roll-Off Dumpster (Sale)",
+              "sku": "WB-RO-10",
+              "description": "10-yard hot-dip galvanized roll-off dumpster, hook-lift compatible, 18-year design life. New, painted to fleet color.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/buy-dumpster",
+                "priceCurrency": "CAD",
+                "price": "5900",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/buy-dumpster#product-WB-RO-20",
+              "name": "20-Yard Roll-Off Dumpster (Sale)",
+              "sku": "WB-RO-20",
+              "description": "20-yard powder-coated roll-off dumpster, cable-hoist or hook-lift compatible, North-American steel.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/buy-dumpster",
+                "priceCurrency": "CAD",
+                "price": "8900",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/buy-dumpster#product-WB-RO-30",
+              "name": "30-Yard Roll-Off Dumpster (Sale)",
+              "sku": "WB-RO-30",
+              "description": "30-yard roll-off dumpster for demolition and new construction. 18-year design life, 5-year warranty.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/buy-dumpster",
+                "priceCurrency": "CAD",
+                "price": "11400",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/buy-dumpster#product-WB-RO-40",
+              "name": "40-Yard Roll-Off Dumpster (Sale)",
+              "sku": "WB-RO-40",
+              "description": "40-yard heavy-duty roll-off dumpster for major commercial and industrial cleanouts. Hook-lift compatible.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/buy-dumpster",
+                "priceCurrency": "CAD",
+                "price": "13800",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Buy a Dumpster",
+              "item": "https://wastebins.ca/buy-dumpster"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long does delivery take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "New roll-off dumpsters ship Canada-wide in 4-6 weeks from order confirmation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are these dumpsters hauler-compatible?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build to standard North-American cable-hoist and hook-lift specifications."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What financing is available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer fast financing decisions. Equipment leasing, term loans, and rent-to-own all available."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the break-even on buying versus renting?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For a 20-yard dumpster, the typical break-even is 14 rentals at $649 per rental — about 10 months for an active contractor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the warranty?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "5-year structural warranty on the steel body. 18-year typical design life with regular maintenance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you sell to non-contractors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our roll-off dumpsters are designed for commercial and construction operations. Homeowners typically rent rather than buy."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [
+      "Buy a dumpster",
+      "About",
+      "Insurance & permits",
+      "Careers",
+      "Contact",
+      "What goes in a bin",
+      "Sizing guide",
+      "Permits by city"
+    ],
+    "components": {
+      "header": "582b135e0ad9ce05",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "f6a5ec717b5abf6d",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/acheter-conteneur",
+    "copy": "Sales · roll-off bins for purchase\n# Buy the bins your crew keeps renting.\nNorth-American steel. Hot-dip galvanized or powder-coated to your fleet color. Cable-hoist or hook-lift compatible. 18-year design life. Shipped Canada-wide in 4–6 weeks. Financing available.\nRequest a quote\nfrom $5,900\n10-yard, powder-coated\n4–6 weeks\nLead time, Canada-wide\n18 yrs\nDesign life · 5-yr warranty\nRenting weekly?\nYou’re probably overpaying.\nRun the break-even.\n12 bins/year × $649/bin × 5 years = $38,940. A 20-yarder buys for $8,900. Math takes 10 months.\nSkip to calculator\nScroll · the catalog\n$5,900\n10-yd, from\n8 colors\nPowder coat\n4–6 wks\nLead time\n5 yrs\nSteel warranty\n0%\nFin. APR · 12 mo\n142\nBins sold · 2025\nThe catalog · five sizes for purchase\n## Built in North America. Shipped to your yard.\nEvery size below is a real spec, not a brochure render. Steel grade, floor plate thickness, hoist compatibility, and powder-coat options are listed. Volume discount kicks in at 3 units.\n10yd\n### 10-Yard Roll-Off Dumpster\nCompact roll-off for single-truck jobs and small reno crews. Hot-dip galvanized or powder-coated to your fleet colour, hook-lift compatible, 18-year design life.\n12′ × 8′ × 3.5′3,200 lb · 7-ga floorPowder coat · galv. opt.5-yr warranty\nfrom$5,900Spec & quote\n14yd\n### 14-Yard Roll-Off Dumpster\nThe most-ordered mid size. Optional drop door and factory logo decals, built to standard North-American cable-hoist and hook-lift specs.\n14′ × 8′ × 4.5′3,650 lb · 7-ga floorDrop door · logo decals5-yr warranty\nfrom$6,850Spec & quote\nMost ordered\n20yd\n### 20-Yard Roll-Off Dumpster\nThe contractor workhorse. Whole-home renos, roofing tear-offs, and demo work, with reinforced corners and tarpaulin option. Hauler-compatible Canada-wide.\n20′ × 8′ × 4.5′4,100 lb · 7-ga floorReinforced corners5-yr warranty\nfrom$8,900Spec & quote\n30yd\n### 30-Yard Roll-Off Dumpster\nFor new construction and large demo. Higher walls for bulky-but-light loads — siding, insulation, drywall — with optional side doors.\n22′ × 8′ × 6′5,200 lb · 5-ga floorCable hoist · side doors5-yr warranty\nfrom$11,400Spec & quote\n40yd\n### 40-Yard Roll-Off Dumpster\nMaximum-capacity roll-off for major demolition, industrial cleanouts, and high-volume commercial work. Tandem-hoist compatible.\n22′ × 8′ × 8′6,400 lb · ½″ floorTandem-hoist5-yr warranty\nfrom$14,200Spec & quote\nThe math contractors run\n## Renting 12 bins a year? Break-even in 10 months.\nThe reflex is to rent. The math, past a certain frequency, points the other way. Below is what we see on the typical contractor account that switches from weekly rental to ownership of three 20-yard bins.\nRun your own numbers\nLive calculator\nBins per year: 12\n1/yr12/yr · monthly52/yr · weekly\nRental cost per haul: $649\n$299~$649 typical$1,200\nBin size to buy\n10yd\n14yd\n20yd\n30yd\n40yd\n20-yard · most ordered · purchase $8,900\nAnnual rental cost\n$7,788\nBreak-even\n14 mo\n5-year rental\n$38,940\nSaved by buying\n$30,040\nAt 12 hauls/year you break even in 14 months. Buying makes sense.\nQuote the 20-yard for purchase\nVolume pricing · for fleet buys\n## Three bins or thirty — the per-unit price drops.\nStandard\n1 unit\n—\n$8,900 / 20-yd\nSmall fleet\n2–4 units\n−6%\n$8,366 / 20-yd\nMid fleet\n5–9 units\n−11%\n$7,921 / 20-yd\nMajor account\n10+ units\n−18%\n$7,298 / 20-yd\nFinancing available\n## 0% APR for 12 months. Or 36 mo at fixed 7.9%.\nNo hard credit pull for pre-qualify. We partner with Equipment Finance Canada and BDC for terms past 36 months. Net-30 invoicing for established commercial accounts also available.\nSample · 20-yard bin, $8,900\n12 mo · 0% Most popular\n$742\nper month\nTotal: $8,900\nPre-qualify\n24 mo · 5.9%\n$394\nper month\nTotal: $9,456\nPre-qualify\n36 mo · 7.9%\n$278\nper month\nTotal: $10,008\nPre-qualify\nNet-30 · 0% Commercial only\n—\nper month\nTotal: $8,900\nApply\nConstruction firms that bought, not rented\n## Some of the accounts now running our steel.\nKasa Construction\nMontréal\n4 × 20-yd\nsince 2023\nNorthgate Demolition\nToronto\n6 × 30-yd\nsince 2022\nPacific Steel Works\nVancouver\n3 × 40-yd\nsince 2024\nDrumheller GC\nCalgary\n2 × 14-yd\nsince 2024\nAtlas Roofing Ltd\nOttawa\n5 × 30-yd\nsince 2023\nMaritime Demo Co.\nHalifax\n2 × 20-yd\nsince 2025\n## Quote a fleet buy. We’ll price + ship to your yard.\nTell us your fleet plan — size mix, quantity, paint colors. We respond in 4 business hours with a sealed quote and delivery schedule. Custom branding adds 1 week.\nRequest quote (844) 977 - BINS (2467) ext. 5\nAlso for sale · waste & recycling compactors\n## Cut your hauls with a compactor.\nSix compactor types for restaurants, retail, condos, warehouses, and industry — leak-proof self-contained units for wet waste through enclosed roll-off compactors for the highest-volume sites. Powder-coated steel, hauler-compatible, quoted per site.\nSelf-Contained Compactor\nWet & food waste · restaurants · grocery\nView compactors →\nStationary Compactor\nHigh-volume dry waste · warehouses\nView compactors →\nVertical Compactor\nTight footprint · retail · indoor docks\nView compactors →\nPre-Crusher Compactor\nBulky & dense waste · manufacturing · C&D\nView compactors →\nApartment / High-Rise Compactor\nChute-fed · residential towers\nView compactors →\nRoll-Off Compactor\nEnclosed roll-off · large-volume sites\nView compactors →\nFor contractors and recurring buyers\n## Why contractors buy instead of rent.\nIf your crew runs 12 or more dumpsters a year, the math stops working for rental. A 20-yarder at $649/rental × 12/year × 5 years = $38,940. The same bin, bought outright, costs $8,900. Break-even hits at 14 rentals — usually within the first year.\nOwning also removes the scheduling friction. No more 8 AM calls to confirm a bin shows up before the crew arrives. No surprise overage charges on a Friday afternoon. The bin sits in your yard until you need it, and your driver moves it to the site on your timeline.\nOur roll-offs ship in 4-6 weeks, are painted to your fleet colour at the factory, and carry a 5-year structural warranty. Hauler-compatible with every major Canadian roll-off truck (Heil, Galbreath, Cusco, Switch-N-Go).\nRun the break-even calculator →",
+    "links": [
+      {
+        "href": "/quote?lane=buy",
+        "text": "Request a quote"
+      },
+      {
+        "href": "#breakeven",
+        "text": "Skip to calculator"
+      },
+      {
+        "href": "/buy-dumpster/10-yard-roll-off",
+        "text": "10yd10-Yard Roll-Off DumpsterCompact roll-off for single-truck jobs and small reno crews. Hot-dip galvanized or powder-coated to your fleet colour, hook-lift compatible, 18-year design life.12′ × 8′ × 3.5′3,200 lb · 7-ga floorPowder coat · galv. opt.5-yr warrantyfrom$5,900Spec & quote"
+      },
+      {
+        "href": "/buy-dumpster/14-yard-roll-off",
+        "text": "14yd14-Yard Roll-Off DumpsterThe most-ordered mid size. Optional drop door and factory logo decals, built to standard North-American cable-hoist and hook-lift specs.14′ × 8′ × 4.5′3,650 lb · 7-ga floorDrop door · logo decals5-yr warrantyfrom$6,850Spec & quote"
+      },
+      {
+        "href": "/buy-dumpster/20-yard-roll-off",
+        "text": "Most ordered20yd20-Yard Roll-Off DumpsterThe contractor workhorse. Whole-home renos, roofing tear-offs, and demo work, with reinforced corners and tarpaulin option. Hauler-compatible Canada-wide.20′ × 8′ × 4.5′4,100 lb · 7-ga floorReinforced corners5-yr warrantyfrom$8,900Spec & quote"
+      },
+      {
+        "href": "/buy-dumpster/30-yard-roll-off",
+        "text": "30yd30-Yard Roll-Off DumpsterFor new construction and large demo. Higher walls for bulky-but-light loads — siding, insulation, drywall — with optional side doors.22′ × 8′ × 6′5,200 lb · 5-ga floorCable hoist · side doors5-yr warrantyfrom$11,400Spec & quote"
+      },
+      {
+        "href": "/buy-dumpster/40-yard-roll-off",
+        "text": "40yd40-Yard Roll-Off DumpsterMaximum-capacity roll-off for major demolition, industrial cleanouts, and high-volume commercial work. Tandem-hoist compatible.22′ × 8′ × 8′6,400 lb · ½″ floorTandem-hoist5-yr warrantyfrom$14,200Spec & quote"
+      },
+      {
+        "href": "#breakeven-calculator",
+        "text": "Run your own numbers"
+      },
+      {
+        "href": "/quote?lane=buy&size=20",
+        "text": "Quote the 20-yard for purchase"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Pre-qualify"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Pre-qualify"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Pre-qualify"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Apply"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Request quote"
+      },
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467) ext. 5"
+      },
+      {
+        "href": "/compactors",
+        "text": "Self-Contained CompactorWet & food waste · restaurants · groceryView compactors →"
+      },
+      {
+        "href": "/compactors",
+        "text": "Stationary CompactorHigh-volume dry waste · warehousesView compactors →"
+      },
+      {
+        "href": "/compactors",
+        "text": "Vertical CompactorTight footprint · retail · indoor docksView compactors →"
+      },
+      {
+        "href": "/compactors",
+        "text": "Pre-Crusher CompactorBulky & dense waste · manufacturing · C&DView compactors →"
+      },
+      {
+        "href": "/compactors",
+        "text": "Apartment / High-Rise CompactorChute-fed · residential towersView compactors →"
+      },
+      {
+        "href": "/compactors",
+        "text": "Roll-Off CompactorEnclosed roll-off · large-volume sitesView compactors →"
+      },
+      {
+        "href": "/rent-vs-buy-dumpster",
+        "text": "Run the break-even calculator →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Construction site with a dumpster on the driveway — Wastebins.ca",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75",
+        "original": "/images/hero/construction-bin-1800.webp"
+      },
+      {
+        "alt": "10-yard roll-off dumpster for sale — Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-10.webp"
+      },
+      {
+        "alt": "14-yard roll-off dumpster for sale — Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      },
+      {
+        "alt": "20-yard roll-off dumpster for sale — Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-20.webp"
+      },
+      {
+        "alt": "30-yard roll-off dumpster for sale — Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      },
+      {
+        "alt": "40-yard heavy-duty roll-off dumpster for sale — Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-40.webp"
+      },
+      {
+        "alt": "Self-Contained Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/self-contained-compactor.webp"
+      },
+      {
+        "alt": "Stationary Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/stationary-compactor.webp"
+      },
+      {
+        "alt": "Vertical Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/vertical-compactor.webp"
+      },
+      {
+        "alt": "Pre-Crusher Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/pre-crusher-compactor.webp"
+      },
+      {
+        "alt": "Apartment / High-Rise Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/apartment-compactor.webp"
+      },
+      {
+        "alt": "Roll-Off Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/roll-off-compactor.webp"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Bins per year: 121/yr12/yr · monthly52/yr · weekly"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "range",
+          "min": "1",
+          "max": "52",
+          "data-interactive": "true",
+          "value": "12"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Rental cost per haul: $649$299~$649 typical$1,200"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "range",
+          "min": "299",
+          "max": "1200",
+          "step": "10",
+          "data-interactive": "true",
+          "value": "649"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Bin size to buy10yd14yd20yd30yd40yd20-yard · most ordered · purchase $8,900"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "data-interactive": "true"
+        },
+        "label": "10yd"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "data-interactive": "true"
+        },
+        "label": "14yd"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "data-interactive": "true"
+        },
+        "label": "20yd"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "data-interactive": "true"
+        },
+        "label": "30yd"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "data-interactive": "true"
+        },
+        "label": "40yd"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": [
+      {
+        "path": "/buy-dumpster",
+        "source": "HTML",
+        "destination": "/buy-dumpster/10-yard-roll-off",
+        "yards": "10",
+        "title": "10-Yard Roll-Off Dumpster",
+        "from_CAD": 5900,
+        "image": "/images/products/roll-off-10.webp",
+        "specifications": "12′ × 8′ × 3.5′ | 3,200 lb · 7-ga floor | Powder coat · galv. opt. | 5-yr warranty",
+        "description": "Compact roll-off for single-truck jobs and small reno crews. Hot-dip galvanized or powder-coated to your fleet colour, hook-lift compatible, 18-year design life."
+      },
+      {
+        "path": "/buy-dumpster",
+        "source": "HTML",
+        "destination": "/buy-dumpster/14-yard-roll-off",
+        "yards": "14",
+        "title": "14-Yard Roll-Off Dumpster",
+        "from_CAD": 6850,
+        "image": "/images/products/roll-off-14.webp",
+        "specifications": "14′ × 8′ × 4.5′ | 3,650 lb · 7-ga floor | Drop door · logo decals | 5-yr warranty",
+        "description": "The most-ordered mid size. Optional drop door and factory logo decals, built to standard North-American cable-hoist and hook-lift specs."
+      },
+      {
+        "path": "/buy-dumpster",
+        "source": "HTML",
+        "destination": "/buy-dumpster/20-yard-roll-off",
+        "yards": "20",
+        "title": "20-Yard Roll-Off Dumpster",
+        "from_CAD": 8900,
+        "image": "/images/products/roll-off-20.webp",
+        "specifications": "20′ × 8′ × 4.5′ | 4,100 lb · 7-ga floor | Reinforced corners | 5-yr warranty",
+        "description": "The contractor workhorse. Whole-home renos, roofing tear-offs, and demo work, with reinforced corners and tarpaulin option. Hauler-compatible Canada-wide."
+      },
+      {
+        "path": "/buy-dumpster",
+        "source": "HTML",
+        "destination": "/buy-dumpster/30-yard-roll-off",
+        "yards": "30",
+        "title": "30-Yard Roll-Off Dumpster",
+        "from_CAD": 11400,
+        "image": "/images/products/roll-off-30.webp",
+        "specifications": "22′ × 8′ × 6′ | 5,200 lb · 5-ga floor | Cable hoist · side doors | 5-yr warranty",
+        "description": "For new construction and large demo. Higher walls for bulky-but-light loads — siding, insulation, drywall — with optional side doors."
+      },
+      {
+        "path": "/buy-dumpster",
+        "source": "HTML",
+        "destination": "/buy-dumpster/40-yard-roll-off",
+        "yards": "40",
+        "title": "40-Yard Roll-Off Dumpster",
+        "from_CAD": 14200,
+        "image": "/images/products/roll-off-40.webp",
+        "specifications": "22′ × 8′ × 8′ | 6,400 lb · ½″ floor | Tandem-hoist | 5-yr warranty",
+        "description": "Maximum-capacity roll-off for major demolition, industrial cleanouts, and high-volume commercial work. Tandem-hoist compatible."
+      }
+    ]
+  },
+  {
+    "path": "/commercial-bin-rental",
+    "url": "https://wastebins.ca/commercial-bin-rental",
+    "language": "en",
+    "type": "services",
+    "source": "site/commercial-bin-rental/index.html",
+    "seo": {
+      "title": "Commercial Bin Rental Canada | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Weekly, bi-weekly, or monthly commercial bin pickup for restaurants, condos, and offices. 2/4/6-yard front-load service. Bilingual dispatch, transparent cont..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Commercial Bin Rental Canada | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Weekly, bi-weekly, or monthly commercial bin pickup for restaurants, condos, and offices. 2/4/6-yard front-load service. Bilingual dispatch, transparent cont..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/commercial-bin-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Commercial Bin Rental Canada | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Weekly, bi-weekly, or monthly commercial bin pickup for restaurants, condos, and offices. 2/4/6-yard front-load service. Bilingual dispatch, transparent cont..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/commercial-bin-rental",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/commercial-bin-rental",
+        "fr-CA": "https://wastebins.ca/fr/location-conteneur-commercial",
+        "x-default": "https://wastebins.ca/commercial-bin-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Commercial bin rental for restaurants, condos, and offices — transparent contracts, no hidden fees."
+        },
+        {
+          "level": 2,
+          "text": "Front-load rental built for predictable weekly schedules."
+        },
+        {
+          "level": 2,
+          "text": "Pricing model — what shows up on your bill."
+        },
+        {
+          "level": 2,
+          "text": "Why facilities switch from the chains to us."
+        },
+        {
+          "level": 2,
+          "text": "Choosing a size and a pickup schedule"
+        },
+        {
+          "level": 2,
+          "text": "What goes in the bin, and how to start service"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Commercial Bin Rental",
+              "item": "https://wastebins.ca/commercial-bin-rental"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/location-conteneur-commercial",
+    "copy": "Commercial bin rental · weekly · bi-weekly · monthly\n# Commercial bin rental for restaurants, condos, and offices — transparent contracts, no hidden fees.\nWeekly, bi-weekly, or monthly pickup for 2/4/6-yard front-load bins. Property management contracts, restaurant grease-trap-adjacent service, condo board billing. We're the operator brokers and franchises don't want you to talk to.\n- ✓ One flat monthly rate · no fuel surcharges, no environmental fees, no \"admin\" line items\n- ✓ Same truck, same driver, same time-of-day for the whole contract\n- ✓ Bilingual property-management portal · digital service receipts\n- ✓ 90-day no-questions cancellation for new contracts\n- ✓ Bilingual dispatch · same number for service issues, billing, contract changes\nGet a commercial quote\n## Front-load rental built for predictable weekly schedules.\nMost commercial accounts run on a fixed schedule: 2× per week for restaurants and dense multi-residential, 1× per week for offices and lower-density condos. We lock the schedule at booking, you get the same driver, the same day, the same time window — no scramble to renegotiate every quarter. Sizes available: 2-yard (small restaurant, 50-unit office), 4-yard (full-service restaurant, mid-size condo), 6-yard (high-volume kitchen, 100+ unit residential).\n## Pricing model — what shows up on your bill.\nMonthly base = bin rental + scheduled pickups. $95-$170 per month for 2-yard at 1×/week, scaling to $320-$520 per month for 6-yard at 3×/week depending on city. Tipping fees pass through at cost on the monthly invoice — no hauler markup, no fuel surcharge, no admin fee. Extra pickups outside schedule are $40-65 each. We do not auto-escalate prices — renewals stay flat unless landfill tipping fees move materially (and we show you the receipt).\n## Why facilities switch from the chains to us.\nThe recurring conversation when prospects call: \"we got auto-escalated 28% this year and the rep won't pick up.\" National chains build margin compression into multi-year contracts, then tighten the screws once you're locked in. Our contract is month-to-month, 30-day cancellation. No legal-team negotiation, no exit clauses, no minimum term. If we stop earning your business, you leave. The trade-off is we're smaller — Western Canada coverage is good but if you have 80+ locations across all 10 provinces, a chain may be the right call. For 1-15 locations in major metros, we win that comparison.\n## Choosing a size and a pickup schedule\nRight-sizing a front-load rental is a trade between bin size and pickup frequency, and the cheaper answer is usually the larger bin on a less-frequent schedule rather than a small bin emptied constantly. A 2-yard serviced once a week suits a small office, café, or low-traffic tenant; a 4-yard — the most common commercial rental — covers a mid-size restaurant, a multi-tenant building, or a busy retail unit at one to two pickups a week; a 6-yard handles a large kitchen, grocery, or hotel, often at two to three pickups.\nThe signal you have it wrong is simple: if the lid won’t close between pickups, you need more capacity or more frequency; if the bin is half-empty on collection day every week, you are paying for a pickup you don’t need. We start most accounts with a best-guess schedule, watch the first month, and adjust — because we bill month-to-month, right-sizing you down costs us a little and earns the account, which is the opposite of how an auto-escalating chain contract is built.\n## What goes in the bin, and how to start service\nA front-load commercial bin takes the everyday waste stream of a business — general refuse, packaging, food waste where organics aren’t separated, and light operational debris. It is not for construction or renovation debris, which is heavier and belongs in a rented roll-off, and it cannot take the materials banned from every container in Canada: hazardous waste, solvents and paint, tires, batteries, propane and pressurized cylinders, or liquids. Running a clean stream keeps your tipping fees down, since contamination is what triggers surcharges at the transfer station.\nStarting service takes a phone call: tell us your address, the kind of business, and a rough sense of weekly volume, and we recommend a size and schedule, confirm enclosure access and fork clearance, and set a delivery date. There is no multi-year term, no minimum, and 30-day cancellation — if a different size or cadence turns out to fit better once the bin is in use, we change it. Bilingual dispatch handles the account in English or French, and the monthly invoice itemizes rental, pickups, and pass-through tipping with no hidden lines. Most new accounts are delivered within a few business days of the first call, and because there is no contract to negotiate or legal review to wait on, switching from a chain hauler is usually a same-week move rather than a quarter-long project — we coordinate the changeover so there is no gap in collection between your old bin leaving and ours arriving.",
+    "links": [
+      {
+        "href": "/quote",
+        "text": "Get a commercial quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/commercial-bin-sales",
+    "url": "https://wastebins.ca/commercial-bin-sales",
+    "language": "en",
+    "type": "services",
+    "source": "site/commercial-bin-sales/index.html",
+    "seo": {
+      "title": "Commercial Bins for Sale — 2/4/6 Yard | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Buy 2/4/6-yard commercial front-load garbage bins for restaurants, condos, offices, and property managers. Hauler-compatible, 3-5 week delivery. From $2,400."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Commercial Bins for Sale — 2/4/6 Yard | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Buy 2/4/6-yard commercial front-load garbage bins for restaurants, condos, offices, and property managers. Hauler-compatible, 3-5 week delivery. From $2,400."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/commercial-bin-sales"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Commercial Bins for Sale — 2/4/6 Yard | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Buy 2/4/6-yard commercial front-load garbage bins for restaurants, condos, offices, and property managers. Hauler-compatible, 3-5 week delivery. From $2,400."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/commercial-bin-sales",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/commercial-bin-sales",
+        "fr-CA": "https://wastebins.ca/fr/vente-conteneur-commercial",
+        "x-default": "https://wastebins.ca/commercial-bin-sales"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Front-load bins for restaurants, condos, and offices — painted to your spec."
+        },
+        {
+          "level": 2,
+          "text": "Built for daily haul cycles, not one-off rentals."
+        },
+        {
+          "level": 2,
+          "text": "Spec sheet — what you actually get."
+        },
+        {
+          "level": 2,
+          "text": "Industries we ship to most often."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-bin-sales#product-WB-FL-2",
+              "name": "2-Yard Front-Load Commercial Bin (Sale)",
+              "sku": "WB-FL-2",
+              "description": "2-yard front-load commercial garbage bin for restaurants, small retail, and offices. Powder-coated steel, hauler-compatible.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-bin-sales",
+                "priceCurrency": "CAD",
+                "price": "2400",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-bin-sales#product-WB-FL-4",
+              "name": "4-Yard Front-Load Commercial Bin (Sale)",
+              "sku": "WB-FL-4",
+              "description": "4-yard front-load commercial garbage bin for restaurants, condos, and property managers. Painted to spec.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-bin-sales",
+                "priceCurrency": "CAD",
+                "price": "3200",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-bin-sales#product-WB-FL-6",
+              "name": "6-Yard Front-Load Commercial Bin (Sale)",
+              "sku": "WB-FL-6",
+              "description": "6-yard front-load commercial garbage bin for high-volume restaurants, multi-unit residential, and hospitality. Hauler-compatible with major Canadian fleets.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-bin-sales",
+                "priceCurrency": "CAD",
+                "price": "4100",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Commercial Bin Sales",
+              "item": "https://wastebins.ca/commercial-bin-sales"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a front-load commercial bin?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A front-load bin is a 2/4/6-yard steel container with a hinged lid, designed to be lifted from the front by a garbage truck arm. Standard for restaurants, condos, offices, and small retail."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What size do most restaurants buy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "4-yard is the most common restaurant size. 2-yard suits low-volume cafés; 6-yard is for high-volume restaurants and food courts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are they hauler-compatible?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build to North-American standard front-load specifications. They work with all major Canadian commercial hauler fleets."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can we get them painted to our brand color?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We powder-coat to any standard RAL color at no extra cost on orders of 3+ units."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the lead time?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "3 to 5 weeks Canada-wide from order confirmation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you sell to property managers in bulk?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Property managers ordering 5+ units for portfolio deployment get tier pricing. Contact sales for a portfolio quote."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "582b135e0ad9ce05",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/vente-conteneur-commercial",
+    "copy": "Commercial garbage bin sales · 2 / 4 / 6 yard front-load\n# Front-load bins for restaurants, condos, and offices — painted to your spec.\n2, 4, or 6-yard commercial front-load bins built for daily restaurant runs, condo waste rooms, and office park back-of-house. Hauler-compatible (Waste Connections, GFL, Miller, Emterra), painted to your property branding, delivered Canada-wide in 3–5 weeks.\n2-yard\nQuick-service restaurants · small offices · 50–100 ft³/day\nfrom $2,400 CAD\n4-yard\nMid-size restaurants · 50-unit condos · 100–250 ft³/day\nfrom $3,200 CAD\n6-yard\nFull-service restaurants · 100+ unit condos · 250–500 ft³/day\nfrom $4,100 CAD\nRequest quote Compare with rental →\n## Built for daily haul cycles, not one-off rentals.\nA purchased commercial bin pays itself off in 14-22 months at typical 3×/week pickup frequency. The 2-yard suits a quick-service restaurant generating 50-100 ft³/day; the 4-yard handles a 50-unit condo or mid-size full-service kitchen at 100-250 ft³/day; the 6-yard is built for 100+ unit residential, high-volume restaurants, or office-park back-of-house at 250-500 ft³/day. We build to standard front-load lifting specs so any major Canadian hauler can run them — Waste Connections, GFL, Miller, Emterra — no proprietary lift hardware to lock you in.\n## Spec sheet — what you actually get.\nSteel: 11-gauge cold-rolled body, 7-gauge floor for puncture resistance. Lid: powder-coated steel with stainless hinges (rust-proof in coastal cities like Halifax, Vancouver). Paint: any RAL colour on orders of 3+ units at no upcharge — match your condo paint code, your franchise colourway, your facility-management palette. Casters and locks available as add-ons (mandatory in some Quebec municipalities for theft-protection compliance). 5-year structural warranty, 15-year typical service life with semi-annual paint touch-ups.\n## Industries we ship to most often.\nIn order of order volume: multi-residential property managers (45% of our sales — condo boards, REITs, student housing operators), quick-service and full-service restaurants (28% — independents, regional chains, ghost-kitchen operators), commercial office parks and industrial facilities (18% — facility managers stocking spare bins for tenant changes), and municipal and institutional (9% — schools, hospitals, transit depots). We do not sell single units to homeowners — that lane is rental-only.",
+    "links": [
+      {
+        "href": "/quote?lane=buy&product=commercial-bin",
+        "text": "Request quote"
+      },
+      {
+        "href": "/commercial-bin-rental",
+        "text": "Compare with rental →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "2-yard front-load commercial bin dimensions — 71.5 × 36 × 36 in, for quick-service restaurants and small offices",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-2yard-spec.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-2yard-spec.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-2yard-spec.webp&w=3840&q=75",
+        "original": "/images/dumpsters/front-load-2yard-spec.webp"
+      },
+      {
+        "alt": "4-yard front-load commercial bin dimensions — 71.5 × 54 × 48 in, for mid-size restaurants and 50-unit condos",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-4yard-spec.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-4yard-spec.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-4yard-spec.webp&w=3840&q=75",
+        "original": "/images/dumpsters/front-load-4yard-spec.webp"
+      },
+      {
+        "alt": "6-yard front-load commercial bin dimensions — 71.5 × 66 × 64 in, for high-volume restaurants and large condos",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-6yard-spec.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-6yard-spec.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fdumpsters%2Ffront-load-6yard-spec.webp&w=3840&q=75",
+        "original": "/images/dumpsters/front-load-6yard-spec.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/commercial-waste-receptacles",
+    "url": "https://wastebins.ca/commercial-waste-receptacles",
+    "language": "en",
+    "type": "services",
+    "source": "site/commercial-waste-receptacles/index.html",
+    "seo": {
+      "title": "Commercial Waste Receptacles | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Designer indoor & outdoor commercial waste receptacles, recycling stations, and wheeled facility carts for hotels, condos, offices, and property managers."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Commercial Waste Receptacles | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Designer indoor & outdoor commercial waste receptacles, recycling stations, and wheeled facility carts for hotels, condos, offices, and property managers."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/commercial-waste-receptacles"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Commercial Waste Receptacles | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Designer indoor & outdoor commercial waste receptacles, recycling stations, and wheeled facility carts for hotels, condos, offices, and property managers."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/commercial-waste-receptacles",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/commercial-waste-receptacles",
+        "fr-CA": "https://wastebins.ca/fr/receptacles-dechets-commerciaux",
+        "x-default": "https://wastebins.ca/commercial-waste-receptacles"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Commercial waste receptacles — indoor, outdoor, multi-stream."
+        },
+        {
+          "level": 2,
+          "text": "What we carry for facility waste management."
+        },
+        {
+          "level": 2,
+          "text": "Built for the verticals that actually buy these."
+        },
+        {
+          "level": 3,
+          "text": "Hotels & hospitality"
+        },
+        {
+          "level": 3,
+          "text": "Condos & multi-residential"
+        },
+        {
+          "level": 3,
+          "text": "Offices & commercial real estate"
+        },
+        {
+          "level": 3,
+          "text": "Restaurants & food service"
+        },
+        {
+          "level": 2,
+          "text": "Need a quote on 5+ units? Bulk pricing kicks in fast."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-waste-receptacles#product-WB-IDR-23",
+              "name": "Indoor Designer Waste Receptacle",
+              "sku": "WB-IDR-23",
+              "description": "Indoor commercial waste receptacle for hotel lobbies, office reception, and retail concourses. Stainless steel, wood-veneer, or powder-coated.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-waste-receptacles",
+                "priceCurrency": "CAD",
+                "price": "640",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/UsedCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-waste-receptacles#product-WB-OFR-32",
+              "name": "Outdoor Facility Waste Receptacle",
+              "sku": "WB-OFR-32",
+              "description": "Weatherproof outdoor commercial trash can for plazas, transit stops, and exterior entrances. UV-stable, anti-graffiti, anchor-mountable.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-waste-receptacles",
+                "priceCurrency": "CAD",
+                "price": "890",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/UsedCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-waste-receptacles#product-WB-MSR-3X",
+              "name": "Multi-Stream Recycling Station",
+              "sku": "WB-MSR-3X",
+              "description": "Triple-stream commercial recycling station with clear signage, colour-coded apertures, and lift-out liners for waste, recycling, and organics.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-waste-receptacles",
+                "priceCurrency": "CAD",
+                "price": "1180",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/UsedCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/commercial-waste-receptacles#product-WB-WCC-95",
+              "name": "Wheeled Commercial Cart (35/65/95 gal)",
+              "sku": "WB-WCC-95",
+              "description": "HDPE wheeled commercial garbage cart for back-of-house collection, multi-residential common areas, and grounds-keeping. Hauler-compatible.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://wastebins.ca/commercial-waste-receptacles",
+                "priceCurrency": "CAD",
+                "price": "240",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/UsedCondition",
+                "priceValidUntil": "2027-12-31",
+                "seller": {
+                  "@id": "https://wastebins.ca#org"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Commercial Waste Receptacles",
+              "item": "https://wastebins.ca/commercial-waste-receptacles"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a commercial waste receptacle?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A commercial waste receptacle is a stationary indoor or outdoor unit for collecting waste, recycling, or organics in a public or facility setting. Unlike a wheeled garbage cart, it is typically fixed in place and designed for high-traffic environments like hotel lobbies, transit hubs, or office buildings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do indoor designer receptacles differ from outdoor units?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Indoor units use stainless steel, wood-veneer, or powder-coated finishes designed for interior aesthetics. Outdoor units use weatherproof concrete or coated steel with UV-stable, anti-graffiti finishes and anchor-mounting."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What sizes do wheeled commercial carts come in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard sizes are 35-gallon, 65-gallon, and 95-gallon. The 95-gallon is most common for multi-residential common areas and restaurant back-of-house."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are these hauler-compatible?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our wheeled carts conform to the standard North-American hauler-truck lifting spec. They work with all major Canadian municipal and private hauler fleets."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer bulk pricing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Bulk pricing tiers begin at 5 units. Property managers ordering 10+ units for new construction or building portfolios qualify for additional discounts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the typical lead time?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "3 to 5 weeks Canada-wide. Express delivery available for in-stock units at additional freight cost."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "582b135e0ad9ce05",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/receptacles-dechets-commerciaux",
+    "copy": "Sales · Commercial waste receptacles for facilities\n# Commercial waste receptacles — indoor, outdoor, multi-stream.\nHotelsCondosOfficesProperty managersRestaurantsRetail centresHealthcare facilitiesAirports & transit\nCommercial garbage receptacles, outdoor commercial trash cans, recycling stations, and wheeled facility carts for hotels, condos, offices, retail centres, healthcare campuses, and transit hubs. Designer-grade units, hauler-compatible carts, multi-stream sorters — Canada-wide delivery in 3–5 weeks. Bulk pricing on orders of 5+ units.\nGet a quote Call sales · (844) 977 - BINS (2467) ext. 5\nCategories\n4 product lines\n## What we carry for facility waste management.\nFrom hotel-lobby designer units to back-of-house wheeled carts.\nIndoor designer receptacles\nStainless steel, wood-veneer, and powder-coated metal units for hotel lobbies, office reception, and retail concourses. Single, double, and triple-stream configurations.\nSizes: 23 – 60 gal\n$640 CAD\nOutdoor facility receptacles\nWeatherproof concrete and steel units for plazas, transit stops, parks, and exterior building entrances. UV-stable, anti-graffiti finish, anchor-mountable.\nSizes: 32 – 95 gal\n$890 CAD\nMulti-stream recycling stations\nTriple-stream sorting stations for waste, recycling, and organics. Clear signage, colour-coded apertures, and lift-out liners for cleaning crews.\nSizes: Triple 23 – 45 gal\n$1,180 CAD\nWheeled commercial carts\nHDPE wheeled carts for back-of-house restaurant collection, multi-residential common areas, and grounds-keeping. Hauler-compatible with all major Canadian collection trucks.\nSizes: 35 / 65 / 95 gal\n$240 CAD\nIndustries we serve\n## Built for the verticals that actually buy these.\n### Hotels & hospitality\nLobby and elevator-vestibule receptacles in branded finishes. Heavy-duty outdoor units for entrance forecourts and pool decks. Three-stream sorting stations for back-of-house compliance with provincial diversion targets.\n### Condos & multi-residential\nMulti-stream waste/recycling/organics rooms for new builds. Wheeled 95-gallon carts for ground-floor common areas. Outdoor units for grounds and amenity decks. Property-manager bulk pricing on 10+ units.\n### Offices & commercial real estate\nSingle-stream and triple-sorter units for floor lobbies, break rooms, and elevator vestibules. Stainless or wood-veneer to match interior design. LEED-credit documentation available.\n### Restaurants & food service\nFront-of-house waste/recycling stations. Back-of-house wheeled 65/95-gallon carts in HDPE with brake-equipped casters. Grease-resistant linings and colour-coded sorters.\n## Need a quote on 5+ units? Bulk pricing kicks in fast.\nSend us the unit count, deployment site, and timeline — we'll come back with a pricing schedule.\nGet a bulk quote →",
+    "links": [
+      {
+        "href": "/quote?lane=buy&product=waste-receptacles",
+        "text": "Get a quote"
+      },
+      {
+        "href": "tel:18449772467",
+        "text": "Call sales · (844) 977 - BINS (2467) ext. 5"
+      },
+      {
+        "href": "/quote?lane=buy&product=waste-receptacles",
+        "text": "Get a bulk quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Indoor designer commercial waste receptacle — single-stream architectural unit for hotel lobby, office reception, and retail concourse",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-indoor.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Freceptacle-indoor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-indoor.webp&w=3840&q=75",
+        "original": "/images/products/receptacle-indoor.webp"
+      },
+      {
+        "alt": "Outdoor weatherproof commercial trash receptacle for plazas, transit stops, and exterior entrances",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-outdoor.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Freceptacle-outdoor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-outdoor.webp&w=3840&q=75",
+        "original": "/images/products/receptacle-outdoor.webp"
+      },
+      {
+        "alt": "Multi-stream recycling station — paper, plastic, organics, landfill sorting for offices and hotels",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-multistream.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Freceptacle-multistream.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-multistream.webp&w=3840&q=75",
+        "original": "/images/products/receptacle-multistream.webp"
+      },
+      {
+        "alt": "Wheeled commercial waste cart (35/65/95 gallon HDPE) for restaurants and facilities",
+        "loading": "lazy",
+        "width": "1280",
+        "height": "854",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-cart.webp&w=1920&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Freceptacle-cart.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Freceptacle-cart.webp&w=3840&q=75",
+        "original": "/images/products/receptacle-cart.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/compactors",
+    "url": "https://wastebins.ca/compactors",
+    "language": "en",
+    "type": "services",
+    "source": "site/compactors/index.html",
+    "seo": {
+      "title": "Waste & Recycling Compactors · Canada | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Self-contained, stationary, vertical, pre-crusher, and roll-off waste compactors for Canadian restaurants, retail, and industry. Delivered Canada-wide."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Waste & Recycling Compactors · Canada | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Self-contained, stationary, vertical, pre-crusher, and roll-off waste compactors for Canadian restaurants, retail, and industry. Delivered Canada-wide."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/compactors"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Waste & Recycling Compactors · Canada | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Self-contained, stationary, vertical, pre-crusher, and roll-off waste compactors for Canadian restaurants, retail, and industry. Delivered Canada-wide."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/compactors",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Compactors that cut your hauls — sized to your waste, painted to your brand."
+        },
+        {
+          "level": 2,
+          "text": "How a compactor pays for itself"
+        },
+        {
+          "level": 2,
+          "text": "Which compactor for which site"
+        },
+        {
+          "level": 2,
+          "text": "Power, placement, and hauler compatibility"
+        },
+        {
+          "level": 2,
+          "text": "Buying and quoting a compactor"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-1",
+              "name": "Self-Contained Compactor (Sale)",
+              "sku": "WB-CMP-1",
+              "description": "Leak-proof welded body keeps liquids contained — the right call for food courts, supermarkets, and any wet waste stream. Compactor and container are one sealed unit, so there is nothing to leak on the dock.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-2",
+              "name": "Stationary Compactor (Sale)",
+              "sku": "WB-CMP-2",
+              "description": "Bolted to the dock and paired with a detachable receiver box. Built for high-throughput dry waste and cardboard where volume is constant and downtime is not an option.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-3",
+              "name": "Vertical Compactor (Sale)",
+              "sku": "WB-CMP-3",
+              "description": "A small-footprint vertical ram for sites with limited floor space. Loads from the front at floor level, compacts upward into a removable box — ideal for back-of-house retail and indoor docks.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-4",
+              "name": "Pre-Crusher Compactor (Sale)",
+              "sku": "WB-CMP-4",
+              "description": "Breaks down bulky, rigid, and dense material before compaction, so you fit far more weight per haul. Suited to manufacturing, furniture, and construction-and-demolition streams.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-5",
+              "name": "Apartment / High-Rise Compactor (Sale)",
+              "sku": "WB-CMP-5",
+              "description": "Sits at the base of a refuse chute and starts automatically as waste drops in. Keeps high-rise and multi-unit residential waste rooms clean, sealed, and low-odour.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            },
+            {
+              "@type": "Product",
+              "@id": "https://wastebins.ca/compactors#product-WB-CMP-6",
+              "name": "Roll-Off Compactor (Sale)",
+              "sku": "WB-CMP-6",
+              "description": "A fully enclosed compaction container serviced by a roll-off truck. Maximum volume per haul for large institutional, industrial, and high-traffic commercial sites.",
+              "brand": {
+                "@type": "Brand",
+                "name": "Wastebins.ca"
+              },
+              "image": "https://wastebins.ca/images/hero.webp"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Compactors",
+              "item": "https://wastebins.ca/compactors"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What types of waste compactors do you sell?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Self-contained, stationary, vertical, pre-crusher, apartment/high-rise chute, and roll-off compactors — covering wet waste, high-volume dry waste, tight-footprint indoor sites, bulky material, residential towers, and large enclosed roll-off service."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which compactor is right for wet or food waste?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A self-contained compactor. Its welded leak-proof body keeps liquids inside the unit, which is required for restaurants, grocery, and hospitality waste streams."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are your compactors hauler-compatible?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build to North-American standard specifications, so they are serviced by all major Canadian commercial hauler fleets."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can compactors be painted to our brand colour?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We powder-coat to any standard RAL colour. Brand or property colours are available on multi-unit orders."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you deliver compactors across Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Canada-wide delivery and placement, with bilingual support across all ten provinces."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I get a price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Compactors are quoted per site based on waste type, volume, and placement. Request a quote and we will size the right unit and return a fixed price."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/compacteurs",
+    "copy": "Waste & recycling compactors · sales & placement\n# Compactors that cut your hauls — sized to your waste, painted to your brand.\nSix compactor types for Canadian restaurants, retail, condos, warehouses, and industry — from leak-proof self-contained units for wet waste to enclosed roll-off compactors for the highest-volume sites. Powder-coated steel, hauler-compatible, delivered and placed Canada-wide.\nRequest a quote → (844) 977 - BINS (2467)\nSelf-Contained Compactor\nWet & food waste · restaurants · grocery · hospitality\nLeak-proof welded body keeps liquids contained — the right call for food courts, supermarkets, and any wet waste stream. Compactor and container are one sealed unit, so there is nothing to leak on the dock.\nRequest a quote →\nStationary Compactor\nHigh-volume dry waste · warehouses · distribution\nBolted to the dock and paired with a detachable receiver box. Built for high-throughput dry waste and cardboard where volume is constant and downtime is not an option.\nRequest a quote →\nVertical Compactor\nTight footprint · retail · indoor docks\nA small-footprint vertical ram for sites with limited floor space. Loads from the front at floor level, compacts upward into a removable box — ideal for back-of-house retail and indoor docks.\nRequest a quote →\nPre-Crusher Compactor\nBulky & dense waste · manufacturing · C&D\nBreaks down bulky, rigid, and dense material before compaction, so you fit far more weight per haul. Suited to manufacturing, furniture, and construction-and-demolition streams.\nRequest a quote →\nApartment / High-Rise Compactor\nChute-fed · residential towers · multi-unit\nSits at the base of a refuse chute and starts automatically as waste drops in. Keeps high-rise and multi-unit residential waste rooms clean, sealed, and low-odour.\nRequest a quote →\nRoll-Off Compactor\nEnclosed roll-off · large-volume sites\nA fully enclosed compaction container serviced by a roll-off truck. Maximum volume per haul for large institutional, industrial, and high-traffic commercial sites.\nRequest a quote →\n## How a compactor pays for itself\nA waste compactor earns its cost by attacking the single biggest line on a high-volume site’s waste bill: the number of hauls. By crushing loose waste to a fraction of its volume, a compactor turns four or five bin pickups a week into one, and every pickup you eliminate is a truck fee, a fuel surcharge, and a tipping charge you stop paying. For a busy restaurant, grocery, warehouse, or condo tower, that typically cuts collection frequency by 60 to 75 percent.\nThe secondary wins add up: fewer pickups mean fewer trucks in your loading dock, less overflow and litter around the enclosure, fewer pest problems from loose waste sitting out, and a smaller, lockable footprint instead of a row of open bins. On wet waste — food, produce, organics — a sealed self-contained unit also stops leachate from staining the dock and drawing complaints. The break-even is usually measured in months for any site filling several bins a week.\n## Which compactor for which site\nThe right unit depends on your waste type, your volume, and the space you have. A vertical compactor suits sites tight on floor space — a single retail unit, a restaurant back room, a condo chute room — where dry waste and cardboard are crushed into bags or a small bin. A stationary compactor bolts to a separate receiver container for dry industrial and commercial volume, and is the workhorse of warehouses and distribution centres.\nFor wet or messy waste, a self-contained compactor seals the compactor and container into one leak-proof unit — the right call for grocery, food-service, and hospitality. A roll-off compactor handles the highest volumes by compacting directly into a haul-away roll-off body, and a pre-crusher breaks down bulky or rigid material — crates, furniture, dense packaging — before compaction so nothing jams the ram. If you are not sure which fits, tell us your waste stream and weekly volume and we will spec it.\n## Power, placement, and hauler compatibility\nA compactor is a piece of fixed equipment, so placement is planned before delivery. Most units run on a standard three-phase supply, and our team confirms the electrical, the pad, and the clearance a hauler needs to service the unit before anything ships. Every compactor we sell is built to standard North-American hauler interfaces, so whichever collection company runs your area can service it — you are never locked to one hauler by the hardware.\nThe steel is powder-coated and can be finished in your brand colour, which matters when the unit sits in a visible loading court or a shared condo enclosure. We deliver and place Canada-wide, coordinate the electrical hookup with your contractor, and keep the footprint as compact as the model allows so you reclaim dock space rather than lose it.\n## Buying and quoting a compactor\nCompactors are quoted per site rather than off a shelf price, because the cost depends on the type, the receiver or container, the electrical work, and delivery distance. Send us your waste stream, your rough weekly volume, and a photo of the intended location, and we return a specification and a firm number — including the haul-reduction estimate so you can see the payback against your current collection bill.\nBecause the savings come from fewer hauls, the sites that benefit most are the ones filling several bins a week today; if your volume is lower, a right-sized front-load rental is the more economical answer and we will tell you so rather than oversell a compactor. For the high-volume sites where it does pay, a compactor is one of the few pieces of waste equipment that lowers a recurring operating cost for years after the purchase.",
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467)"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      },
+      {
+        "href": "/contact",
+        "text": "Request a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Self-Contained Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fself-contained-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/self-contained-compactor.webp"
+      },
+      {
+        "alt": "Stationary Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fstationary-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/stationary-compactor.webp"
+      },
+      {
+        "alt": "Vertical Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fvertical-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/vertical-compactor.webp"
+      },
+      {
+        "alt": "Pre-Crusher Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fpre-crusher-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/pre-crusher-compactor.webp"
+      },
+      {
+        "alt": "Apartment / High-Rise Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Fapartment-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/apartment-compactor.webp"
+      },
+      {
+        "alt": "Roll-Off Compactor — Wastebins.ca, brand-blue powder-coated steel",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "srcset": "/_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcompactors%2Froll-off-compactor.webp&w=3840&q=75",
+        "original": "/images/compactors/roll-off-compactor.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/construction-debris-bin-rental",
+    "url": "https://wastebins.ca/construction-debris-bin-rental",
+    "language": "en",
+    "type": "services",
+    "source": "site/construction-debris-bin-rental/index.html",
+    "seo": {
+      "title": "Construction Debris Bins Canada | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Construction-grade roll-off bins (14/20/30 yard) for renovations, demolitions, drywall, roofing, and concrete. Same-day jobsite delivery in 60 cities. Net-30..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Construction Debris Bins Canada | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Construction-grade roll-off bins (14/20/30 yard) for renovations, demolitions, drywall, roofing, and concrete. Same-day jobsite delivery in 60 cities. Net-30..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/construction-debris-bin-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Construction Debris Bins Canada | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Construction-grade roll-off bins (14/20/30 yard) for renovations, demolitions, drywall, roofing, and concrete. Same-day jobsite delivery in 60 cities. Net-30..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/construction-debris-bin-rental",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/construction-debris-bin-rental",
+        "fr-CA": "https://wastebins.ca/fr/location-conteneur-debris-construction",
+        "x-default": "https://wastebins.ca/construction-debris-bin-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Construction debris bins, demolition dumpsters, drywall and concrete roll-offs — jobsite delivery same-day."
+        },
+        {
+          "level": 2,
+          "text": "Roll-off bins built for drywall, lumber, concrete, and shingles."
+        },
+        {
+          "level": 2,
+          "text": "Same-day delivery to jobsites in 60 cities."
+        },
+        {
+          "level": 2,
+          "text": "Permits, weight caps, and the things crews miss."
+        },
+        {
+          "level": 2,
+          "text": "Which size for which construction job"
+        },
+        {
+          "level": 2,
+          "text": "What a construction-debris bin costs, and how billing works"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Dumpster Rental",
+              "item": "https://wastebins.ca/dumpster-rental"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Construction Debris Bin",
+              "item": "https://wastebins.ca/construction-debris-bin-rental"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/location-conteneur-debris-construction",
+    "copy": "Construction debris bin rental · contractor-grade roll-off\n# Construction debris bins, demolition dumpsters, drywall and concrete roll-offs — jobsite delivery same-day.\n14, 20, 30-yard construction-grade roll-off bins built for renovations, demolitions, drywall haul-outs, roofing tear-offs, and concrete loads. Net-30 contractor billing available. Weight limits posted upfront — no surprise overage fees.\n14 yd\nSingle-family reno · kitchen tear-out · small roofing job\nWeight limit: 1.5 ton\n$409/wk\n20 yd\nWhole-home reno · siding tear-off · multi-room demo\nWeight limit: 2 ton\n$519/wk\n30 yd\nNew construction · large demo · commercial cleanout\nWeight limit: 3 ton\n$619/wk\nGet a jobsite quote\n## Roll-off bins built for drywall, lumber, concrete, and shingles.\nWhether you call it a construction bin rental or a construction waste container rental, it's the same heavy-duty debris box. Our construction-debris lane is a separate fleet from residential cleanouts — heavier-gauge steel, reinforced floor, rated for tipping with mixed loads. Standard sizes: 10-yard for small renovations and tear-offs (~3 ton capacity), 20-yard for kitchen/bath gut-and-replace (~5 ton), 30-yard for whole-floor demo (~7 ton), and 40-yard for new-build or commercial fit-out (~10 ton). Heavy materials like clean concrete or asphalt cap out by weight before volume — we'll classify the bin at booking and quote tipping fees accordingly.\n## Same-day delivery to jobsites in 60 cities.\nOrder before 11 AM local time, bin lands by end of day in any of our 60-city service area. Most general contractors batch the order with us the night before — we run the morning route off your text. Drop placement: driveway, lot, side-street, or job-trailer corner. The truck swings around backwards so you can wheel debris in via the rear door without ramp; total drop footprint is the bin length plus 8 feet for clearance. No card on file required to book — we invoice net-15 to your AP department.\n## Permits, weight caps, and the things crews miss.\nThree operational details that bite first-time contractor accounts: (1) street placement permits — required in Toronto, Vancouver, Montreal cores; we file them for you if you give us 48-hour notice (no upcharge, just adds prep time). (2) Weight overage charges — concrete and asphalt hit the cap fast. A 20-yard full of clean concrete weighs ~14 ton (we cap at 5). Either downsize the bin or run two rentals. (3) Mixed-load surcharges — drywall + lumber + small concrete is fine. Drywall + paint + tires + asbestos is not. Anything with a special-handling fee at the transfer station we charge through with photo evidence.\n## Which size for which construction job\nSizing a construction-debris bin is a weight problem as much as a volume one, and the right answer depends on the material. For concrete, brick, asphalt, and soil — dense loads that hit the weight cap long before they fill the box — stay with a 10 or 14-yard classified as a heavy load; a larger bin would tip over its weight limit half-empty and cost you in overage. For mixed renovation debris — drywall, lumber, flooring, fixtures — the 20-yard is the contractor default that clears a whole-home gut in one placement.\nMove up to the 30 or 40-yard for new construction, large additions, and full-property demolition that throws off bulky but lightweight debris — siding, insulation, framing, roofing — where volume fills before weight. A common pattern on demo jobs is to run two bins in parallel: a small heavy-load bin for the concrete and masonry, and a large bin for everything else, so neither one is wasted on the wrong material. Tell dispatch the job type and we will size it with you rather than letting you find the cap at the scale.\n## What a construction-debris bin costs, and how billing works\nConstruction-debris rentals run on the same transparent CAD pricing as the rest of our fleet: a flat rate that includes delivery, pickup, a standard rental window, and the bin’s included tonnage, with extra days billed at a fixed daily rate and overage charged cleanly by the tonne at the scale. There is no broker markup, no fuel surcharge, and no environmental levy layered on at the end — the price quoted at booking is the price on the invoice.\nFor contractor accounts we invoice net-15 to your AP department with no card on file, and we can hold a standing rate across multiple jobs so your estimator quotes from a known number. Because weight, not volume, drives the cost on debris work, the single biggest thing you can do to control the bill is tell us the material mix up front: we classify the load, recommend the size, and quote the tonnage so a concrete-heavy bin never surprises you with a five-tonne overage on pickup day. On longer builds we can stage bins to the phase of the job — a heavy-load bin during foundation and demo, a large mixed bin through framing and finishing — so you are never paying to haul air or fighting a cap, and the swaps are scheduled off a single standing order rather than a fresh call each time.",
+    "links": [
+      {
+        "href": "/quote?lane=rent&use=construction",
+        "text": "Get a jobsite quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/dumpster-rental",
+    "url": "https://wastebins.ca/dumpster-rental",
+    "language": "en",
+    "type": "services",
+    "source": "site/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Canada — From $349 | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Rent a garbage dumpster, bin, or roll-off container from $349 CAD. Same-day delivery in 60 cities. 10/14/20 yard sizes for renovations, junk removal, cleanou..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Canada — From $349 | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Rent a garbage dumpster, bin, or roll-off container from $349 CAD. Same-day delivery in 60 cities. 10/14/20 yard sizes for renovations, junk removal, cleanou..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Canada — From $349 | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Rent a garbage dumpster, bin, or roll-off container from $349 CAD. Same-day delivery in 60 cities. 10/14/20 yard sizes for renovations, junk removal, cleanou..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/dumpster-rental",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/dumpster-rental",
+        "fr-CA": "https://wastebins.ca/fr/location-conteneur-a-dechets",
+        "x-default": "https://wastebins.ca/dumpster-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental, garbage bin rental, roll-off container rental — one number, sixty cities."
+        },
+        {
+          "level": 2,
+          "text": "Every common garbage bin and roll-off container size — for every common Canadian job."
+        },
+        {
+          "level": 3,
+          "text": "10-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "14-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "20-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "30-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 3,
+          "text": "40-Yard Roll-Off Dumpster"
+        },
+        {
+          "level": 2,
+          "text": "One service, every name people use to search for it."
+        },
+        {
+          "level": 2,
+          "text": "Pick your city for local pricing, depot distance, and same-day availability."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Dumpster Rental",
+              "item": "https://wastebins.ca/dumpster-rental"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/location-conteneur-a-dechets",
+    "copy": "Rental hub · 60 Canadian cities\n# Dumpster rental, garbage bin rental, roll-off container rental — one number, sixty cities.\nRent a 10, 14, 20, 30, or 40-yard garbage dumpster for renovations, junk removal, construction debris, or cleanouts. Same-day delivery from five Canadian depots (Mississauga · Hamilton · Ottawa · Lachine · Calgary). Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nGet a free quote See real city pricing\nWhat we deliver\n## Every common garbage bin and roll-off container size — for every common Canadian job.\n10yd\n### 10-Yard Roll-Off Dumpster\nOur most compact roll-off. Tucks into a single parking space and handles bathroom renovations, small basement clean-outs, and roughly three pickup loads of debris — with one tonne of disposal built into the flat rate.\n12′ × 8′ × 3.5′1 ton incl.~3 pickup loadsSmall reno · 1-room cleanout\nfrom$349View 10-yard rental\n14yd\n### 14-Yard Roll-Off Dumpster\nThe mid-compact workhorse. Swallows a full kitchen tear-out or a packed garage clear-out — about four pickup loads — while staying narrow enough for a standard residential driveway.\n14′ × 8′ × 4.5′1.5 ton incl.~4 pickup loadsKitchen reno · garage\nfrom$409View 14-yard rental\nMost rented\n20yd\n### 20-Yard Roll-Off Dumpster\nOur most-rented size. The whole-home cleanout bin — flooring, furniture, and renovation debris from an entire house, around six pickup loads, with two tonnes of disposal included.\n20′ × 8′ × 4.5′2 ton incl.~6 pickup loadsWhole-home cleanout\nfrom$519View 20-yard rental\n30yd\n### 30-Yard Roll-Off Dumpster\nBuilt for big builds. Takes roof tear-offs, large additions, and major renovation projects in stride — roughly nine pickup loads of mixed construction debris.\n22′ × 8′ × 6′3 ton incl.~9 pickup loadsRoof tear-off · large reno\nfrom$619View 30-yard rental\n40yd\n### 40-Yard Roll-Off Dumpster\nOur largest container. The commercial and demolition bin — maximum volume for new construction, full site clear-outs, and bulky lightweight waste, about twelve pickup loads in a single haul.\n22′ × 8′ × 8′4 ton incl.~12 pickup loadsCommercial · demolition\nfrom$749View 40-yard rental\nWhat we rent — and what people call it\n## One service, every name people use to search for it.\nWhen you type garbage bin rental near me, garbage dumpster near me, or garbage dumpsters near me, you're after the same thing as dumpster rental near me: a steel container dropped at your address, kept for a week or so, and hauled away when you're done. Some people look for a roll-off bin rental; others search for a garbage container rental, a waste container rental, or a trash bin rental, and plenty just want to rent a bin or find bins for garbage. It's all one product. We call them dumpsters, and the bin we drop is identical.\nThe wording shifts by region and trade more than the bin does. Around the house, people ask for a garbage can rental or a trash can rental; on a job site, it's a disposal bin rental or bin rental for garbage; in some cities, folks simply search waste bin rental or garbage bin rentals. Whichever phrase you used, you land on the same 10-to-40-yard fleet at the same flat CAD price — no broker, no markup.\nSizes we carry: 10-yard for a single-room cleanout or small garage haul, 14-yard for a kitchen or bathroom reno, 20-yard for a whole-home or roof tear-off, 30-yard for demolition or new construction, and 40-yard for major commercial or industrial cleanouts. If you need construction-debris bins for drywall or concrete, or commercial front-load service for a restaurant or condo, those have their own pages with weight limits and service schedules.\nWe also sell roll-off dumpsters to contractors who run 12+ rentals a year — the math usually pencils out in under a year. Compare rent vs buy on our calculator, or weigh dumpster rental vs junk removal if you're picking between hauling it yourself and having a crew show up.\nPricing is in plain CAD on every city page, with no card required to book and no deposit. Order before 11 AM local time and we deliver same day in most metros.\nService area · all-Canada\n## Pick your city for local pricing, depot distance, and same-day availability.\nTorontoOntario OttawaOntario MississaugaOntario BramptonOntario HamiltonOntario LondonOntario KitchenerOntario WindsorOntario BarrieOntario GuelphOntario KingstonOntario OakvilleOntario MarkhamOntario VaughanOntario OshawaOntario BurlingtonOntario SudburyOntario St. CatharinesOntario CambridgeOntario AjaxOntario WhitbyOntario BrantfordOntario PeterboroughOntario Thunder BayOntario Niagara FallsOntario MiltonOntario Richmond HillOntario ClaringtonOntario WaterlooOntario VancouverBritish Columbia\nSee all 60 cities →",
+    "links": [
+      {
+        "href": "/quote",
+        "text": "Get a free quote"
+      },
+      {
+        "href": "/guides/dumpster-rental-cost",
+        "text": "See real city pricing"
+      },
+      {
+        "href": "/10-yard-dumpster-rental",
+        "text": "10yd10-Yard Roll-Off DumpsterOur most compact roll-off. Tucks into a single parking space and handles bathroom renovations, small basement clean-outs, and roughly three pickup loads of debris — with one tonne of disposal built into the flat rate.12′ × 8′ × 3.5′1 ton incl.~3 pickup loadsSmall reno · 1-room cleanoutfrom$349View 10-yard rental"
+      },
+      {
+        "href": "/14-yard-dumpster-rental",
+        "text": "14yd14-Yard Roll-Off DumpsterThe mid-compact workhorse. Swallows a full kitchen tear-out or a packed garage clear-out — about four pickup loads — while staying narrow enough for a standard residential driveway.14′ × 8′ × 4.5′1.5 ton incl.~4 pickup loadsKitchen reno · garagefrom$409View 14-yard rental"
+      },
+      {
+        "href": "/20-yard-dumpster-rental",
+        "text": "Most rented20yd20-Yard Roll-Off DumpsterOur most-rented size. The whole-home cleanout bin — flooring, furniture, and renovation debris from an entire house, around six pickup loads, with two tonnes of disposal included.20′ × 8′ × 4.5′2 ton incl.~6 pickup loadsWhole-home cleanoutfrom$519View 20-yard rental"
+      },
+      {
+        "href": "/30-yard-dumpster-rental",
+        "text": "30yd30-Yard Roll-Off DumpsterBuilt for big builds. Takes roof tear-offs, large additions, and major renovation projects in stride — roughly nine pickup loads of mixed construction debris.22′ × 8′ × 6′3 ton incl.~9 pickup loadsRoof tear-off · large renofrom$619View 30-yard rental"
+      },
+      {
+        "href": "/40-yard-dumpster-rental",
+        "text": "40yd40-Yard Roll-Off DumpsterOur largest container. The commercial and demolition bin — maximum volume for new construction, full site clear-outs, and bulky lightweight waste, about twelve pickup loads in a single haul.22′ × 8′ × 8′4 ton incl.~12 pickup loadsCommercial · demolitionfrom$749View 40-yard rental"
+      },
+      {
+        "href": "/construction-debris-bin-rental",
+        "text": "construction-debris bins"
+      },
+      {
+        "href": "/commercial-bin-rental",
+        "text": "commercial front-load service"
+      },
+      {
+        "href": "/buy-dumpster",
+        "text": "sell roll-off dumpsters"
+      },
+      {
+        "href": "/rent-vs-buy-dumpster",
+        "text": "rent vs buy"
+      },
+      {
+        "href": "/dumpster-rental-vs-junk-removal",
+        "text": "dumpster rental vs junk removal"
+      },
+      {
+        "href": "/locations",
+        "text": "city page"
+      },
+      {
+        "href": "/toronto/dumpster-rental",
+        "text": "TorontoOntario"
+      },
+      {
+        "href": "/ottawa/dumpster-rental",
+        "text": "OttawaOntario"
+      },
+      {
+        "href": "/mississauga/dumpster-rental",
+        "text": "MississaugaOntario"
+      },
+      {
+        "href": "/brampton/dumpster-rental",
+        "text": "BramptonOntario"
+      },
+      {
+        "href": "/hamilton/dumpster-rental",
+        "text": "HamiltonOntario"
+      },
+      {
+        "href": "/london-on/dumpster-rental",
+        "text": "LondonOntario"
+      },
+      {
+        "href": "/kitchener/dumpster-rental",
+        "text": "KitchenerOntario"
+      },
+      {
+        "href": "/windsor/dumpster-rental",
+        "text": "WindsorOntario"
+      },
+      {
+        "href": "/barrie/dumpster-rental",
+        "text": "BarrieOntario"
+      },
+      {
+        "href": "/guelph/dumpster-rental",
+        "text": "GuelphOntario"
+      },
+      {
+        "href": "/kingston/dumpster-rental",
+        "text": "KingstonOntario"
+      },
+      {
+        "href": "/oakville/dumpster-rental",
+        "text": "OakvilleOntario"
+      },
+      {
+        "href": "/markham/dumpster-rental",
+        "text": "MarkhamOntario"
+      },
+      {
+        "href": "/vaughan/dumpster-rental",
+        "text": "VaughanOntario"
+      },
+      {
+        "href": "/oshawa/dumpster-rental",
+        "text": "OshawaOntario"
+      },
+      {
+        "href": "/burlington/dumpster-rental",
+        "text": "BurlingtonOntario"
+      },
+      {
+        "href": "/sudbury/dumpster-rental",
+        "text": "SudburyOntario"
+      },
+      {
+        "href": "/st-catharines/dumpster-rental",
+        "text": "St. CatharinesOntario"
+      },
+      {
+        "href": "/cambridge/dumpster-rental",
+        "text": "CambridgeOntario"
+      },
+      {
+        "href": "/ajax/dumpster-rental",
+        "text": "AjaxOntario"
+      },
+      {
+        "href": "/whitby/dumpster-rental",
+        "text": "WhitbyOntario"
+      },
+      {
+        "href": "/brantford/dumpster-rental",
+        "text": "BrantfordOntario"
+      },
+      {
+        "href": "/peterborough/dumpster-rental",
+        "text": "PeterboroughOntario"
+      },
+      {
+        "href": "/thunder-bay/dumpster-rental",
+        "text": "Thunder BayOntario"
+      },
+      {
+        "href": "/niagara-falls/dumpster-rental",
+        "text": "Niagara FallsOntario"
+      },
+      {
+        "href": "/milton/dumpster-rental",
+        "text": "MiltonOntario"
+      },
+      {
+        "href": "/richmond-hill/dumpster-rental",
+        "text": "Richmond HillOntario"
+      },
+      {
+        "href": "/clarington/dumpster-rental",
+        "text": "ClaringtonOntario"
+      },
+      {
+        "href": "/waterloo/dumpster-rental",
+        "text": "WaterlooOntario"
+      },
+      {
+        "href": "/vancouver/dumpster-rental",
+        "text": "VancouverBritish Columbia"
+      },
+      {
+        "href": "/locations",
+        "text": "See all 60 cities →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "10-yard roll-off dumpster — Wastebins.ca rental fleet",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-10.webp"
+      },
+      {
+        "alt": "14-yard roll-off dumpster — Wastebins.ca rental fleet",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      },
+      {
+        "alt": "20-yard roll-off dumpster — Wastebins.ca rental fleet",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-20.webp"
+      },
+      {
+        "alt": "30-yard roll-off dumpster — Wastebins.ca rental fleet",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      },
+      {
+        "alt": "40-yard roll-off dumpster — Wastebins.ca rental fleet",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-40.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": [
+      {
+        "path": "/dumpster-rental",
+        "source": "HTML",
+        "destination": "/10-yard-dumpster-rental",
+        "yards": "10",
+        "title": "10-Yard Roll-Off Dumpster",
+        "from_CAD": 349,
+        "image": "/images/products/roll-off-10.webp",
+        "specifications": "12′ × 8′ × 3.5′ | 1 ton incl. | ~3 pickup loads | Small reno · 1-room cleanout",
+        "description": "Our most compact roll-off. Tucks into a single parking space and handles bathroom renovations, small basement clean-outs, and roughly three pickup loads of debris — with one tonne of disposal built into the flat rate."
+      },
+      {
+        "path": "/dumpster-rental",
+        "source": "HTML",
+        "destination": "/14-yard-dumpster-rental",
+        "yards": "14",
+        "title": "14-Yard Roll-Off Dumpster",
+        "from_CAD": 409,
+        "image": "/images/products/roll-off-14.webp",
+        "specifications": "14′ × 8′ × 4.5′ | 1.5 ton incl. | ~4 pickup loads | Kitchen reno · garage",
+        "description": "The mid-compact workhorse. Swallows a full kitchen tear-out or a packed garage clear-out — about four pickup loads — while staying narrow enough for a standard residential driveway."
+      },
+      {
+        "path": "/dumpster-rental",
+        "source": "HTML",
+        "destination": "/20-yard-dumpster-rental",
+        "yards": "20",
+        "title": "20-Yard Roll-Off Dumpster",
+        "from_CAD": 519,
+        "image": "/images/products/roll-off-20.webp",
+        "specifications": "20′ × 8′ × 4.5′ | 2 ton incl. | ~6 pickup loads | Whole-home cleanout",
+        "description": "Our most-rented size. The whole-home cleanout bin — flooring, furniture, and renovation debris from an entire house, around six pickup loads, with two tonnes of disposal included."
+      },
+      {
+        "path": "/dumpster-rental",
+        "source": "HTML",
+        "destination": "/30-yard-dumpster-rental",
+        "yards": "30",
+        "title": "30-Yard Roll-Off Dumpster",
+        "from_CAD": 619,
+        "image": "/images/products/roll-off-30.webp",
+        "specifications": "22′ × 8′ × 6′ | 3 ton incl. | ~9 pickup loads | Roof tear-off · large reno",
+        "description": "Built for big builds. Takes roof tear-offs, large additions, and major renovation projects in stride — roughly nine pickup loads of mixed construction debris."
+      },
+      {
+        "path": "/dumpster-rental",
+        "source": "HTML",
+        "destination": "/40-yard-dumpster-rental",
+        "yards": "40",
+        "title": "40-Yard Roll-Off Dumpster",
+        "from_CAD": 749,
+        "image": "/images/products/roll-off-40.webp",
+        "specifications": "22′ × 8′ × 8′ | 4 ton incl. | ~12 pickup loads | Commercial · demolition",
+        "description": "Our largest container. The commercial and demolition bin — maximum volume for new construction, full site clear-outs, and bulky lightweight waste, about twelve pickup loads in a single haul."
+      }
+    ]
+  },
+  {
+    "path": "/dumpster-rental-vs-junk-removal",
+    "url": "https://wastebins.ca/dumpster-rental-vs-junk-removal",
+    "language": "en",
+    "type": "services",
+    "source": "site/dumpster-rental-vs-junk-removal/index.html",
+    "seo": {
+      "title": "Dumpster Rental vs Junk Removal | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Side-by-side cost comparison: dumpster rental vs full-service junk removal. Real Canadian pricing, decision flowchart, and the 5 jobs where each option wins..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental vs Junk Removal | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Side-by-side cost comparison: dumpster rental vs full-service junk removal. Real Canadian pricing, decision flowchart, and the 5 jobs where each option wins..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/dumpster-rental-vs-junk-removal"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental vs Junk Removal | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Side-by-side cost comparison: dumpster rental vs full-service junk removal. Real Canadian pricing, decision flowchart, and the 5 jobs where each option wins..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/dumpster-rental-vs-junk-removal",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/dumpster-rental-vs-junk-removal",
+        "fr-CA": "https://wastebins.ca/fr/location-conteneur-vs-collecte-rebuts",
+        "x-default": "https://wastebins.ca/dumpster-rental-vs-junk-removal"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental vs junk removal — which one actually saves you money?"
+        },
+        {
+          "level": 2,
+          "text": "Rule of thumb"
+        },
+        {
+          "level": 2,
+          "text": "What junk removal looks like (and why it costs more)."
+        },
+        {
+          "level": 2,
+          "text": "Where dumpster rental is the better answer."
+        },
+        {
+          "level": 2,
+          "text": "Junk removal still wins for some jobs."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Dumpster Rental",
+              "item": "https://wastebins.ca/dumpster-rental"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Dumpster vs Junk Removal",
+              "item": "https://wastebins.ca/dumpster-rental-vs-junk-removal"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/location-conteneur-vs-collecte-rebuts",
+    "copy": "Decision guide · which is cheaper?\n# Dumpster rental vs junk removal — which one actually saves you money?\nBoth clear a cluttered garage. The pricing model is completely different. Here's when each option wins, with real Canadian numbers.\nDumpster rental\nCost: $349–$549 flat for 7 days, you load on your schedule\nBest for: renovations, multi-day projects, anything >500 lbs\nFriction: permit if on street, you do the lifting\nFull-service junk removal\nCost: $250–$1,200+, priced by truck-volume\nBest for: single-event cleanout, no manual labour, want it gone today\nFriction: per-item pricing surprises, 2-hour window of inconvenience\n## Rule of thumb\n- ✓ Garage cleanout in one weekend? Junk removal wins — no permit, no rental period.\n- ✓ Kitchen reno over 4 days? Dumpster rental wins — load on your schedule.\n- ✓ Old appliances + furniture in one pile? Junk removal, they do the lifting.\n- ✓ Roofing tear-off, drywall, concrete? Dumpster — junk removal often refuses heavy debris.\nGet a dumpster quote\n## What junk removal looks like (and why it costs more).\nJunk removal is labour-included haulaway — a crew of 2-3 arrives at the agreed time, walks through your house or yard, lifts and carries everything onto their truck, sorts donations from landfill on the back end. Typical pricing: $350-$650 for a half-truck, $650-$1,200 for a full truck (~12 cubic yards), and time-on-site averages 60-90 minutes. The premium is the labour: their crew does the work you would have done over a weekend, and they own the disposal logistics.\n## Where dumpster rental is the better answer.\nIf you have more than 8-10 cubic yards of debris, or if the job is happening over multiple days (basement reno, garage demo, multi-room cleanout), or if the debris is mostly renovation-grade material (drywall, lumber, flooring, fixtures) — rent a dumpster. A 14-yard dumpster from $409 holds the equivalent of 1.5 full junk-removal trucks for less than half the price. You do the loading, we do the haulaway. Most home renovators save $400-$800 per project by doing this lane themselves.\n## Junk removal still wins for some jobs.\nThree scenarios where the labour premium is worth it: (1) estate cleanouts with mixed donations + landfill — the crew sorts the Goodwill pile from the trash pile so you don't have to. (2) Single appliances or single rooms where you don't have the volume to justify a dumpster's footprint. (3) Stair access or attics where moving debris to a driveway dumpster is the real labour cost. For everything else — multi-day, multi-yard, construction-adjacent — the rental math wins. We run both lanes; the call we recommend depends on your debris profile, not our preference.",
+    "links": [
+      {
+        "href": "/quote",
+        "text": "Get a dumpster quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/rent-vs-buy-dumpster",
+    "url": "https://wastebins.ca/rent-vs-buy-dumpster",
+    "language": "en",
+    "type": "services",
+    "source": "site/rent-vs-buy-dumpster/index.html",
+    "seo": {
+      "title": "Rent or Buy a Dumpster? Calculator | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Use our break-even calculator to decide: rent or buy your dumpster? Most construction firms hitting 12+ rentals/year save thousands by owning. Run the math i..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Rent or Buy a Dumpster? Calculator | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Use our break-even calculator to decide: rent or buy your dumpster? Most construction firms hitting 12+ rentals/year save thousands by owning. Run the math i..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/rent-vs-buy-dumpster"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Rent or Buy a Dumpster? Calculator | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Use our break-even calculator to decide: rent or buy your dumpster? Most construction firms hitting 12+ rentals/year save thousands by owning. Run the math i..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/rent-vs-buy-dumpster",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/rent-vs-buy-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/location-vs-achat-conteneur",
+        "x-default": "https://wastebins.ca/rent-vs-buy-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Should you rent or buy a dumpster?"
+        },
+        {
+          "level": 2,
+          "text": "The math behind the verdict."
+        },
+        {
+          "level": 2,
+          "text": "Ready to talk numbers?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Rent vs Buy Calculator",
+              "item": "https://wastebins.ca/rent-vs-buy-dumpster"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/location-vs-achat-conteneur",
+    "copy": "Decision guide · 60-second break-even calculator\n# Should you rent or buy a dumpster?\nFor contractors running 12+ rentals per year, owning a 20-yard roll-off typically pays for itself inside 10-14 months. Adjust the inputs to your numbers — the verdict updates live.\nRentals per year\nCost per rental (CAD)\nYears\nPurchase price (CAD)\nThe math\nBUY\nBuying saves $30,040 CAD over 5 years.\nRental total$38,940\nPurchase price$8,900\nBreak-even14 months\n## The math behind the verdict.\nA new 20-yard roll-off dumpster sells for around $8,900 CAD new from a Canadian fabricator. At a typical contractor rental rate of $649 per rental, the break-even is 14 rentals — about 10-14 months for an active contractor running 12-18 rentals per year.\nAfter break-even, your only costs are hauling labour and disposal tipping. Most contractors who buy add 1-2 staff hauler runs per week and outsource the rest. The 5-year structural warranty and 18-year design life mean the bin keeps paying back for years after the purchase price is recovered.\nSee our buy a dumpster page for current pricing on 10/20/30/40-yard new units, or browse 60-city rental rates if you want to validate your assumed rental cost first.\n## Ready to talk numbers?\nSales dispatch will walk through your fleet math, financing options, and trade-in value on existing bins.\nGet a sales quote →",
+    "links": [
+      {
+        "href": "/buy-dumpster",
+        "text": "buy a dumpster page"
+      },
+      {
+        "href": "/dumpster-rental",
+        "text": "browse 60-city rental rates"
+      },
+      {
+        "href": "/quote?lane=buy",
+        "text": "Get a sales quote →"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "rentals-per-year"
+        },
+        "label": "Rentals per year"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "rentals-per-year",
+          "aria-label": "Number of dumpster rentals per year",
+          "type": "number",
+          "min": "1",
+          "max": "365",
+          "value": "12"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "cost-per-rental"
+        },
+        "label": "Cost per rental (CAD)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "cost-per-rental",
+          "aria-label": "Cost per dumpster rental in CAD",
+          "type": "number",
+          "min": "100",
+          "max": "5000",
+          "value": "649"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "years"
+        },
+        "label": "Years"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "years",
+          "aria-label": "Number of years to compare",
+          "type": "number",
+          "min": "1",
+          "max": "20",
+          "value": "5"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "purchase-price"
+        },
+        "label": "Purchase price (CAD)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "purchase-price",
+          "aria-label": "Purchase price of the dumpster in CAD",
+          "type": "number",
+          "min": "1000",
+          "max": "50000",
+          "value": "8900"
+        },
+        "label": ""
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

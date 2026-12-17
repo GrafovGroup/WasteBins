@@ -1,0 +1,700 @@
+[
+  {
+    "path": "/contact",
+    "url": "https://wastebins.ca/contact",
+    "language": "en",
+    "type": "enquiries",
+    "source": "site/contact/index.html",
+    "seo": {
+      "title": "Contact — (844) 977-BINS | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Call (844) 977-BINS, text us, or email hello@wastebins.ca. Bilingual dispatch 7AM-6PM, 7 days. Five depots: Mississauga, Hamilton, Ottawa, Lachine, Calgary."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Contact — (844) 977-BINS | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Call (844) 977-BINS, text us, or email hello@wastebins.ca. Bilingual dispatch 7AM-6PM, 7 days. Five depots: Mississauga, Hamilton, Ottawa, Lachine, Calgary."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/contact"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Contact — (844) 977-BINS | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Call (844) 977-BINS, text us, or email hello@wastebins.ca. Bilingual dispatch 7AM-6PM, 7 days. Five depots: Mississauga, Hamilton, Ottawa, Lachine, Calgary."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/contact",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/contact",
+        "fr-CA": "https://wastebins.ca/fr/nous-joindre",
+        "x-default": "https://wastebins.ca/contact"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Three ways to reach a real person."
+        },
+        {
+          "level": 2,
+          "text": "Write to us"
+        },
+        {
+          "level": 2,
+          "text": "Five depots"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/nous-joindre",
+    "copy": "Contact · bilingual dispatch · 7 AM–6 PM, 7 days\n# Three ways to reach a real person.\nCall\n(844) 977 - BINS (2467)\nRental dispatch: press 1\nSales dispatch: press 5\nBilingual EN/FR\nEmail\nhello@wastebins.ca\nReply under 4 hours during business hours. Quotes are sent locked-in, no card needed.\nOnline\nGet a free quote →\nShort multi-step form. Rent or buy toggle, transparent CAD pricing, no card.\n## Write to us\nFor a price and a delivery date, the quote form is faster — it asks for the address and bin size dispatch needs.\nName\nEmail\nPhone (optional)\nMessage\nSend\nHead office\n2750 Matheson Blvd E\nMississauga ON L4W 4M1\nMon–Sat 7:00–18:00\nReply under 4 hours during business hours\n## Five depots\nMIS\nMississauga, ON\nGTA + Niagara\nHAM\nHamilton, ON\nHamilton + Waterloo region\nOTT\nOttawa, ON\nOttawa Valley + Outaouais\nLAC\nLachine, QC\nGreater Montréal + QC metros + Maritimes\nCAL\nCalgary, AB\nPrairies + BC + Yukon corridor",
+    "links": [
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467)"
+      },
+      {
+        "href": "mailto:hello@wastebins.ca",
+        "text": "hello@wastebins.ca"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a free quote →"
+      },
+      {
+        "href": "/quote",
+        "text": "quote form"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "novalidate": ""
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-name"
+        },
+        "label": "Name"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-name",
+          "type": "text",
+          "required": "",
+          "placeholder": "Your name",
+          "name": "name"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-email"
+        },
+        "label": "Email"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-email",
+          "type": "email",
+          "required": "",
+          "placeholder": "Email we can reply to",
+          "name": "email"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-phone"
+        },
+        "label": "Phone (optional)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "c-phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "placeholder": "Phone (optional)",
+          "name": "phone"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "c-message"
+        },
+        "label": "Message"
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "c-message",
+          "name": "message",
+          "required": "",
+          "minlength": "10",
+          "rows": "4",
+          "placeholder": "How can we help?"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "btn",
+          "data-interactive": "true"
+        },
+        "label": "Send"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/quote",
+    "url": "https://wastebins.ca/quote",
+    "language": "en",
+    "type": "enquiries",
+    "source": "site/quote/index.html",
+    "seo": {
+      "title": "Free Quote in 90 Seconds | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Free, instant quote for dumpster rental or purchase. Pick your size, drop date, and city — we lock CAD pricing with no card required. Quote response under 90..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Free Quote in 90 Seconds | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Free, instant quote for dumpster rental or purchase. Pick your size, drop date, and city — we lock CAD pricing with no card required. Quote response under 90..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/quote"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Free Quote in 90 Seconds | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Free, instant quote for dumpster rental or purchase. Pick your size, drop date, and city — we lock CAD pricing with no card required. Quote response under 90..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/quote",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/quote",
+        "fr-CA": "https://wastebins.ca/fr/soumission",
+        "x-default": "https://wastebins.ca/quote"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Rent or buy a dumpster — get your transparent CAD price."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/soumission",
+    "copy": "Free quote · transparent CAD pricing\n# Rent or buy a dumpster — get your transparent CAD price.\nNo card required. No deposit. Cancel up to 4 hours before drop. Bilingual dispatch standing by.\nRenting\n60-city same-day\nI want to buy\nOwn outright · 5-yr warranty\nStep 1 of 4 · Job address\nWhere is the bin going?\nName\nJob address *\nStreet address — the city, province and postal code go below.\nCity *\nProvince *\nSelect province\nOntario\nBritish Columbia\nAlberta\nQuebec\nManitoba\nSaskatchewan\nNova Scotia\nNew Brunswick\nNewfoundland & Labrador\nPrince Edward Island\nPostal code *\nBin size *\n10yd\nSmall reno · 1–2 rooms\n14yd\nMost popular · full reno\n20yd\nRoofing · big cleanout\n30yd\nConstruction debris\n40yd\nDemolition · commercial\nNot sure\nWe advise on the call\nEmail\nPhone (optional)\nWhat do you need? *\nGet my quote\nNo card · no deposit · cancel up to 4 hrs before drop\nSame-day\nOrder before 11 AM\nCAD\nFlat pricing\n$0\nDeposit\nEN / FR\nBilingual dispatch",
+    "links": [],
+    "media": [],
+    "controls": [
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "on",
+          "data-interactive": "true"
+        },
+        "label": "Renting60-city same-day"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "",
+          "data-interactive": "true"
+        },
+        "label": "I want to buyOwn outright · 5-yr warranty"
+      },
+      {
+        "tag": "form",
+        "attributes": {
+          "novalidate": ""
+        }
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "hidden",
+          "name": "lane",
+          "value": "rent"
+        },
+        "label": ""
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "hidden",
+          "name": "size",
+          "value": ""
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-name"
+        },
+        "label": "Name"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-name",
+          "type": "text",
+          "required": "",
+          "placeholder": "Your name",
+          "name": "name"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-address"
+        },
+        "label": "Job address *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-address",
+          "type": "text",
+          "required": "",
+          "minlength": "5",
+          "autocomplete": "street-address",
+          "placeholder": "Street address",
+          "name": "address"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-city"
+        },
+        "label": "City *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-city",
+          "type": "text",
+          "required": "",
+          "autocomplete": "address-level2",
+          "placeholder": "City",
+          "name": "city"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-province"
+        },
+        "label": "Province *"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "q-province",
+          "name": "province",
+          "required": ""
+        },
+        "options": [
+          {
+            "text": "Select province",
+            "value": "",
+            "disabled": "",
+            "selected": ""
+          },
+          {
+            "text": "Ontario",
+            "value": "ON"
+          },
+          {
+            "text": "British Columbia",
+            "value": "BC"
+          },
+          {
+            "text": "Alberta",
+            "value": "AB"
+          },
+          {
+            "text": "Quebec",
+            "value": "QC"
+          },
+          {
+            "text": "Manitoba",
+            "value": "MB"
+          },
+          {
+            "text": "Saskatchewan",
+            "value": "SK"
+          },
+          {
+            "text": "Nova Scotia",
+            "value": "NS"
+          },
+          {
+            "text": "New Brunswick",
+            "value": "NB"
+          },
+          {
+            "text": "Newfoundland & Labrador",
+            "value": "NL"
+          },
+          {
+            "text": "Prince Edward Island",
+            "value": "PE"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-postal"
+        },
+        "label": "Postal code *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-postal",
+          "type": "text",
+          "required": "",
+          "inputmode": "text",
+          "autocomplete": "postal-code",
+          "maxlength": "7",
+          "placeholder": "A1A 1A1",
+          "name": "postal_code"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {},
+        "label": "Bin size *"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "10ydSmall reno · 1–2 rooms"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "14ydMost popular · full reno"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "20ydRoofing · big cleanout"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "30ydConstruction debris"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "40ydDemolition · commercial"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "role": "radio",
+          "aria-checked": "false",
+          "class": "qopt ",
+          "data-interactive": "true"
+        },
+        "label": "Not sureWe advise on the call"
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-email"
+        },
+        "label": "Email"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-email",
+          "type": "email",
+          "required": "",
+          "placeholder": "Email (so we can send the locked quote)",
+          "name": "email"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-phone"
+        },
+        "label": "Phone (optional)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "q-phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "placeholder": "Phone (optional — for dispatch alerts)",
+          "name": "phone"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "q-details"
+        },
+        "label": "What do you need? *"
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "q-details",
+          "name": "details",
+          "required": "",
+          "minlength": "10",
+          "rows": "3",
+          "placeholder": "Waste type, how long you need the bin, access notes…"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "btn btn-lg qcta",
+          "data-interactive": "true"
+        },
+        "label": "Get my quote"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

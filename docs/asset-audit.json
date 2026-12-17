@@ -1,0 +1,43 @@
+{
+  "primary": {
+    "page": 1346,
+    "observation": 386,
+    "responsive": 704,
+    "script": 33,
+    "CSS": 1,
+    "font": 20,
+    "original": 103,
+    "redirect": 20,
+    "choice": 388,
+    "versioned": 5,
+    "discovery": 4,
+    "city-size-builder": 600,
+    "slash": 1344
+  },
+  "images": {
+    "responsive default": 704,
+    "responsive browser": 704,
+    "original default": 103,
+    "versioned default": 5
+  },
+  "decoded_images": 1516,
+  "image_hashes": 1098,
+  "files_with_font_tables": 20,
+  "host_checks": 2604,
+  "identical_host_bodies": 2604,
+  "hosts_and_status": {
+    "wastebins.ca 301": 1,
+    "www.wastebins.ca 301": 1,
+    "wastebins.ca 200": 2604,
+    "wastebins.ca 404": 386,
+    "wastebins.ca 308": 19,
+    "wastebins.ca 307": 1,
+    "www.wastebins.ca 200": 2604,
+    "www.wastebins.ca 404": 17,
+    "www.wastebins.ca 308": 19,
+    "www.wastebins.ca 307": 1
+  },
+  "screenshots": 260,
+  "full_height": 200,
+  "rendered_dom": 194
+}

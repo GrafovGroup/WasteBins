@@ -1,0 +1,243 @@
+path,issue,value,candidate
+/alberta/dumpster-rental,language switch,/fr/alberta/location-conteneur-a-dechets,
+/blog/construction-debris-disposal-canada-rules,language switch,/fr,/fr/blogue/disposition-debris-construction-quebec
+/blog/construction-debris-disposal-canada-rules,hreflang pair absent or different, | ,/blog/construction-debris-disposal-canada-rules | /fr/blogue/disposition-debris-construction-quebec
+/blog/how-to-choose-dumpster-size-canada,language switch,/fr,/fr/blogue/comment-choisir-taille-conteneur
+/blog/how-to-choose-dumpster-size-canada,hreflang pair absent or different, | ,/blog/how-to-choose-dumpster-size-canada | /fr/blogue/comment-choisir-taille-conteneur
+/blog/rent-vs-buy-dumpster-contractor-math,language switch,/fr,/fr/blogue/louer-ou-acheter-conteneur-entrepreneur
+/blog/rent-vs-buy-dumpster-contractor-math,hreflang pair absent or different, | ,/blog/rent-vs-buy-dumpster-contractor-math | /fr/blogue/louer-ou-acheter-conteneur-entrepreneur
+/british-columbia/dumpster-rental,language switch,/fr/british-columbia/location-conteneur-a-dechets,
+/compactors,hreflang pair absent or different, | ,/compactors | /fr/compacteurs
+/compare,hreflang pair absent or different, | ,/compare | /fr/comparaison
+/compare/1-800-got-junk,canonical alias,/compare/wastebins-vs-1-800-got-junk,/compare/wastebins-vs-1-800-got-junk
+/compare/1-800-got-junk,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-1-800-got-junk
+/compare/bin-there-dump-that,canonical alias,/compare/wastebins-vs-bin-there-dump-that,/compare/wastebins-vs-bin-there-dump-that
+/compare/bin-there-dump-that,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-bin-there-dump-that
+/compare/budget-dumpster,canonical alias,/compare/wastebins-vs-budget-dumpster,/compare/wastebins-vs-budget-dumpster
+/compare/budget-dumpster,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-budget-dumpster
+/compare/dumpsters-com,canonical alias,/compare/wastebins-vs-dumpsters-com,/compare/wastebins-vs-dumpsters-com
+/compare/dumpsters-com,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-dumpsters-com
+/compare/haul-away,canonical alias,/compare/wastebins-vs-haul-away,/compare/wastebins-vs-haul-away
+/compare/haul-away,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-haul-away
+/compare/junk-king,canonical alias,/compare/wastebins-vs-junk-king,/compare/wastebins-vs-junk-king
+/compare/junk-king,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-junk-king
+/compare/redbox-plus,canonical alias,/compare/wastebins-vs-redbox-plus,/compare/wastebins-vs-redbox-plus
+/compare/redbox-plus,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-redbox-plus
+/compare/waste-management,canonical alias,/compare/wastebins-vs-waste-management,/compare/wastebins-vs-waste-management
+/compare/waste-management,language switch,/fr/comparaison,/fr/comparaison/wastebins-vs-waste-management
+/fr/blogue/comment-choisir-taille-conteneur,language switch,/,/blog/how-to-choose-dumpster-size-canada
+/fr/blogue/comment-choisir-taille-conteneur,hreflang pair absent or different, | ,/blog/how-to-choose-dumpster-size-canada | /fr/blogue/comment-choisir-taille-conteneur
+/fr/blogue/disposition-debris-construction-quebec,language switch,/,/blog/construction-debris-disposal-canada-rules
+/fr/blogue/disposition-debris-construction-quebec,hreflang pair absent or different, | ,/blog/construction-debris-disposal-canada-rules | /fr/blogue/disposition-debris-construction-quebec
+/fr/blogue/louer-ou-acheter-conteneur-entrepreneur,language switch,/,/blog/rent-vs-buy-dumpster-contractor-math
+/fr/blogue/louer-ou-acheter-conteneur-entrepreneur,hreflang pair absent or different, | ,/blog/rent-vs-buy-dumpster-contractor-math | /fr/blogue/louer-ou-acheter-conteneur-entrepreneur
+/fr/compacteurs,hreflang pair absent or different, | ,/compactors | /fr/compacteurs
+/fr/comparaison,hreflang pair absent or different, | ,/compare | /fr/comparaison
+/fr/comparaison/1-800-got-junk,canonical alias,/fr/comparaison/wastebins-vs-1-800-got-junk,/fr/comparaison/wastebins-vs-1-800-got-junk
+/fr/comparaison/1-800-got-junk,language switch,/compare,/compare/wastebins-vs-1-800-got-junk
+/fr/comparaison/bin-there-dump-that,canonical alias,/fr/comparaison/wastebins-vs-bin-there-dump-that,/fr/comparaison/wastebins-vs-bin-there-dump-that
+/fr/comparaison/bin-there-dump-that,language switch,/compare,/compare/wastebins-vs-bin-there-dump-that
+/fr/comparaison/budget-dumpster,canonical alias,/fr/comparaison/wastebins-vs-budget-dumpster,/fr/comparaison/wastebins-vs-budget-dumpster
+/fr/comparaison/budget-dumpster,language switch,/compare,/compare/wastebins-vs-budget-dumpster
+/fr/comparaison/dumpsters-com,canonical alias,/fr/comparaison/wastebins-vs-dumpsters-com,/fr/comparaison/wastebins-vs-dumpsters-com
+/fr/comparaison/dumpsters-com,language switch,/compare,/compare/wastebins-vs-dumpsters-com
+/fr/comparaison/haul-away,canonical alias,/fr/comparaison/wastebins-vs-haul-away,/fr/comparaison/wastebins-vs-haul-away
+/fr/comparaison/haul-away,language switch,/compare,/compare/wastebins-vs-haul-away
+/fr/comparaison/junk-king,canonical alias,/fr/comparaison/wastebins-vs-junk-king,/fr/comparaison/wastebins-vs-junk-king
+/fr/comparaison/junk-king,language switch,/compare,/compare/wastebins-vs-junk-king
+/fr/comparaison/redbox-plus,canonical alias,/fr/comparaison/wastebins-vs-redbox-plus,/fr/comparaison/wastebins-vs-redbox-plus
+/fr/comparaison/redbox-plus,language switch,/compare,/compare/wastebins-vs-redbox-plus
+/fr/comparaison/waste-management,canonical alias,/fr/comparaison/wastebins-vs-waste-management,/fr/comparaison/wastebins-vs-waste-management
+/fr/comparaison/waste-management,language switch,/compare,/compare/wastebins-vs-waste-management
+/fr/provinces,hreflang pair absent or different, | ,/provinces | /fr/provinces
+/fredericton/dumpster-rental,language metadata,fr-CA | fr_CA,en-CA | en_CA
+/fredericton/dumpster-rental,language switch,/,/fr/fredericton/location-conteneur-a-dechets
+/manitoba/dumpster-rental,language switch,/fr/manitoba/location-conteneur-a-dechets,
+/new-brunswick/dumpster-rental,language switch,/fr/new-brunswick/location-conteneur-a-dechets,
+/newfoundland/dumpster-rental,language switch,/fr/newfoundland/location-conteneur-a-dechets,
+/nova-scotia/dumpster-rental,language switch,/fr/nova-scotia/location-conteneur-a-dechets,
+/ontario/dumpster-rental,language switch,/fr/ontario/location-conteneur-a-dechets,
+/prince-edward-island/dumpster-rental,language switch,/fr/prince-edward-island/location-conteneur-a-dechets,
+/quebec/dumpster-rental,language switch,/fr/quebec/location-conteneur-a-dechets,
+/saskatchewan/dumpster-rental,language switch,/fr/saskatchewan/location-conteneur-a-dechets,
+/track,language switch,/fr,
+/alberta/dumpster-rental,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/british-columbia/dumpster-rental,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/alberta/location-conteneur-10-verges,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/fr/alberta/location-conteneur-14-verges,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/fr/alberta/location-conteneur-20-verges,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/fr/alberta/location-conteneur-30-verges,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/fr/alberta/location-conteneur-40-verges,anchor HTTP 404,/fr/alberta/location-conteneur-a-dechets,/fr/provinces
+/fr/british-columbia/location-conteneur-10-verges,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/british-columbia/location-conteneur-14-verges,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/british-columbia/location-conteneur-20-verges,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/british-columbia/location-conteneur-30-verges,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/british-columbia/location-conteneur-40-verges,anchor HTTP 404,/fr/british-columbia/location-conteneur-a-dechets,/fr/provinces
+/fr/manitoba/location-conteneur-10-verges,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/fr/manitoba/location-conteneur-14-verges,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/fr/manitoba/location-conteneur-20-verges,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/fr/manitoba/location-conteneur-30-verges,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/fr/manitoba/location-conteneur-40-verges,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/fr/new-brunswick/location-conteneur-10-verges,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/fr/new-brunswick/location-conteneur-14-verges,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/fr/new-brunswick/location-conteneur-20-verges,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/fr/new-brunswick/location-conteneur-30-verges,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/fr/new-brunswick/location-conteneur-40-verges,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/fr/newfoundland/location-conteneur-10-verges,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/fr/newfoundland/location-conteneur-14-verges,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/fr/newfoundland/location-conteneur-20-verges,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/fr/newfoundland/location-conteneur-30-verges,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/fr/newfoundland/location-conteneur-40-verges,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/fr/nova-scotia/location-conteneur-10-verges,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/fr/nova-scotia/location-conteneur-14-verges,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/fr/nova-scotia/location-conteneur-20-verges,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/fr/nova-scotia/location-conteneur-30-verges,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/fr/nova-scotia/location-conteneur-40-verges,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/fr/ontario/location-conteneur-10-verges,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/fr/ontario/location-conteneur-14-verges,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/fr/ontario/location-conteneur-20-verges,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/fr/ontario/location-conteneur-30-verges,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/fr/ontario/location-conteneur-40-verges,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/fr/prince-edward-island/location-conteneur-10-verges,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/fr/prince-edward-island/location-conteneur-14-verges,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/fr/prince-edward-island/location-conteneur-20-verges,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/fr/prince-edward-island/location-conteneur-30-verges,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/fr/prince-edward-island/location-conteneur-40-verges,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/fr/quebec/location-conteneur-10-verges,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/fr/quebec/location-conteneur-14-verges,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/fr/quebec/location-conteneur-20-verges,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/fr/quebec/location-conteneur-30-verges,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/fr/quebec/location-conteneur-40-verges,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/fr/saskatchewan/location-conteneur-10-verges,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces
+/fr/saskatchewan/location-conteneur-14-verges,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces
+/fr/saskatchewan/location-conteneur-20-verges,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces
+/fr/saskatchewan/location-conteneur-30-verges,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces
+/fr/saskatchewan/location-conteneur-40-verges,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces
+/fr/secteurs/restaurants-restauration/abbotsford,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/ajax,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/barrie,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/brampton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/brantford,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/burlington,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/burnaby,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/calgary,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/cambridge,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/charlottetown,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/clarington,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/coquitlam,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/edmonton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/fredericton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/gatineau,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/guelph,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/halifax,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/hamilton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/kelowna,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/kingston,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/kitchener,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/laval,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/lethbridge,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/levis,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/london-on,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/longueuil,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/markham,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/milton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/mississauga,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/moncton,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/montreal,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/nanaimo,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/niagara-falls,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/oakville,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/oshawa,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/ottawa,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/peterborough,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/quebec-city,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/red-deer,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/regina,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/richmond,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/richmond-hill,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/saguenay,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/saint-john,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/saskatoon,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/sherbrooke,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/st-catharines,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/st-johns,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/sudbury,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/surrey,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/thunder-bay,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/toronto,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/trois-rivieres,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/vancouver,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/vaughan,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/victoria,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/waterloo,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/whitby,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/windsor,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/fr/secteurs/restaurants-restauration/winnipeg,anchor HTTP 404,/fr/location-conteneur-2-verges,/fr/vente-conteneur-commercial/chargement-frontal-2-verges
+/industries/restaurants-foodservice/abbotsford,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/ajax,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/barrie,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/brampton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/brantford,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/burlington,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/burnaby,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/calgary,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/cambridge,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/charlottetown,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/clarington,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/coquitlam,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/edmonton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/fredericton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/gatineau,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/guelph,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/halifax,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/hamilton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/kelowna,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/kingston,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/kitchener,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/laval,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/lethbridge,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/levis,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/london-on,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/longueuil,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/markham,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/milton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/mississauga,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/moncton,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/montreal,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/nanaimo,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/niagara-falls,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/oakville,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/oshawa,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/ottawa,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/peterborough,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/quebec-city,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/red-deer,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/regina,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/richmond,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/richmond-hill,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/saguenay,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/saint-john,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/saskatoon,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/sherbrooke,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/st-catharines,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/st-johns,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/sudbury,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/surrey,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/thunder-bay,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/toronto,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/trois-rivieres,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/vancouver,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/vaughan,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/victoria,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/waterloo,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/whitby,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/windsor,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/industries/restaurants-foodservice/winnipeg,anchor HTTP 404,/2-yard-dumpster-rental,/commercial-bin-sales/2-yard-front-load
+/manitoba/dumpster-rental,anchor HTTP 404,/fr/manitoba/location-conteneur-a-dechets,/fr/provinces
+/new-brunswick/dumpster-rental,anchor HTTP 404,/fr/new-brunswick/location-conteneur-a-dechets,/fr/provinces
+/newfoundland/dumpster-rental,anchor HTTP 404,/fr/newfoundland/location-conteneur-a-dechets,/fr/provinces
+/nova-scotia/dumpster-rental,anchor HTTP 404,/fr/nova-scotia/location-conteneur-a-dechets,/fr/provinces
+/ontario/dumpster-rental,anchor HTTP 404,/fr/ontario/location-conteneur-a-dechets,/fr/provinces
+/prince-edward-island/dumpster-rental,anchor HTTP 404,/fr/prince-edward-island/location-conteneur-a-dechets,/fr/provinces
+/quebec/dumpster-rental,anchor HTTP 404,/fr/quebec/location-conteneur-a-dechets,/fr/provinces
+/saskatchewan/dumpster-rental,anchor HTTP 404,/fr/saskatchewan/location-conteneur-a-dechets,/fr/provinces

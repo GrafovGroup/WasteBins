@@ -1,0 +1,17 @@
+path,canonical,opposite,same_main_text,same_title,same_metadata,same_jsonld,same_body_links,same_media,same_faq,original_switch
+/compare/1-800-got-junk,/compare/wastebins-vs-1-800-got-junk,/fr/comparaison/wastebins-vs-1-800-got-junk,True,True,False,True,True,True,True,/fr/comparaison
+/compare/bin-there-dump-that,/compare/wastebins-vs-bin-there-dump-that,/fr/comparaison/wastebins-vs-bin-there-dump-that,True,True,False,True,True,True,True,/fr/comparaison
+/compare/budget-dumpster,/compare/wastebins-vs-budget-dumpster,/fr/comparaison/wastebins-vs-budget-dumpster,True,True,False,True,True,True,True,/fr/comparaison
+/compare/dumpsters-com,/compare/wastebins-vs-dumpsters-com,/fr/comparaison/wastebins-vs-dumpsters-com,True,True,False,True,True,True,True,/fr/comparaison
+/compare/haul-away,/compare/wastebins-vs-haul-away,/fr/comparaison/wastebins-vs-haul-away,True,True,False,True,True,True,True,/fr/comparaison
+/compare/junk-king,/compare/wastebins-vs-junk-king,/fr/comparaison/wastebins-vs-junk-king,True,True,False,True,True,True,True,/fr/comparaison
+/compare/redbox-plus,/compare/wastebins-vs-redbox-plus,/fr/comparaison/wastebins-vs-redbox-plus,True,True,False,True,True,True,True,/fr/comparaison
+/compare/waste-management,/compare/wastebins-vs-waste-management,/fr/comparaison/wastebins-vs-waste-management,True,True,False,True,True,True,True,/fr/comparaison
+/fr/comparaison/1-800-got-junk,/fr/comparaison/wastebins-vs-1-800-got-junk,/compare/wastebins-vs-1-800-got-junk,True,True,False,True,True,True,True,/compare
+/fr/comparaison/bin-there-dump-that,/fr/comparaison/wastebins-vs-bin-there-dump-that,/compare/wastebins-vs-bin-there-dump-that,True,True,False,True,True,True,True,/compare
+/fr/comparaison/budget-dumpster,/fr/comparaison/wastebins-vs-budget-dumpster,/compare/wastebins-vs-budget-dumpster,True,True,False,True,True,True,True,/compare
+/fr/comparaison/dumpsters-com,/fr/comparaison/wastebins-vs-dumpsters-com,/compare/wastebins-vs-dumpsters-com,True,True,False,True,True,True,True,/compare
+/fr/comparaison/haul-away,/fr/comparaison/wastebins-vs-haul-away,/compare/wastebins-vs-haul-away,True,True,False,True,True,True,True,/compare
+/fr/comparaison/junk-king,/fr/comparaison/wastebins-vs-junk-king,/compare/wastebins-vs-junk-king,True,True,False,True,True,True,True,/compare
+/fr/comparaison/redbox-plus,/fr/comparaison/wastebins-vs-redbox-plus,/compare/wastebins-vs-redbox-plus,True,True,False,True,True,True,True,/compare
+/fr/comparaison/waste-management,/fr/comparaison/wastebins-vs-waste-management,/compare/wastebins-vs-waste-management,True,True,False,True,True,True,True,/compare

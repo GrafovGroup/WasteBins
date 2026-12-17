@@ -1,0 +1,392 @@
+[
+  {
+    "path": "/about",
+    "url": "https://wastebins.ca/about",
+    "language": "en",
+    "type": "company",
+    "source": "site/about/index.html",
+    "seo": {
+      "title": "About — 15-yr Canadian operator | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Family-run since 2009. Five depots, 60 cities, bilingual dispatch. Why we built a transparent-pricing alternative to brokers and franchise systems."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "About — 15-yr Canadian operator | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Family-run since 2009. Five depots, 60 cities, bilingual dispatch. Why we built a transparent-pricing alternative to brokers and franchise systems."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/about"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "About — 15-yr Canadian operator | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Family-run since 2009. Five depots, 60 cities, bilingual dispatch. Why we built a transparent-pricing alternative to brokers and franchise systems."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/about",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/about",
+        "fr-CA": "https://wastebins.ca/fr/a-propos",
+        "x-default": "https://wastebins.ca/about"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "We built the bin rental company we wanted to use."
+        },
+        {
+          "level": 2,
+          "text": "What we've built since 2009."
+        },
+        {
+          "level": 2,
+          "text": "Five recent reviews — one from each region we serve."
+        },
+        {
+          "level": 2,
+          "text": "Common questions about Wastebins.ca."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How fast can you deliver a dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Same-day if you book before 11 AM local time, with deliveries typically landing within 4 hours of confirmation. Our five Canadian depots in Mississauga, Lachine, Calgary, Surrey, and Halifax run a tight morning dispatch — drivers leave between 7 and 8 AM with the day's routes locked. After 11 AM, you're looking at next-day morning delivery, which still beats most national chains by 48-72 hours. For bookings outside our standard 60 cities, expect a 1-2 day lead time as we coordinate the closest depot route. Long-distance flatbed deliveries are quoted separately. Dispatch line answers 7 AM - 7 PM local time, 6 days a week."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a deposit or card on file?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No deposit, no card pre-authorization, no hold on your credit limit. We collect payment when the bin is dropped off or on pickup — your choice. This is intentional: brokers and middleman chains pre-auth $500-$1,500 to pad their margins and lock you in. We own the trucks and depots, so we can afford to invoice on completion instead of holding your money hostage. Net-15 invoicing is the default for commercial accounts with 1+ year of operating history; cash-on-delivery is standard for first-time orders until we build payment history. We never pre-auth your credit card or place a hold against your limit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What size dumpster do I need?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The 10-yard handles a single-room cleanout or small bathroom reno (~3 pickup-truck loads). The 14-yard is our most popular — kitchen renovations, basement cleanouts, mid-size projects (~4-5 truck loads). The 20-yard covers whole-home renovations, roofing tear-offs, and large clutter clearances (~7 truck loads). For demolition or new construction, the 30 and 40-yard absorb structural debris by the ton. Our dumpster sizes guide includes weight caps, footprint dimensions, and material rules. Construction debris projects with concrete or asphalt should size DOWN, not up, because heavy materials hit weight caps before they fill volume. Our dispatch flags these at booking to prevent mid-project overage charges."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 10-yard rental starts at $349 CAD for a 7-day rental. Starting prices by size: $349 (10-yard), $409 (14-yard), $519 (20-yard), $619 (30-yard), $749 (40-yard). Large metros such as Toronto, Vancouver, Montreal, and Calgary run toward the top of each size's band (up to $1,149 for a 40-yard). Every quote includes delivery, pickup, 7 days of rental, and disposal at a licensed transfer station. No fuel surcharges, no admin fees, no after-the-fact tipping fees unless you exceed the weight cap. Quoted prices are all-in: delivery, 7 days of rental, pickup, and disposal up to the weight cap. No fuel surcharges, no environmental fees, no administrative fees. Taxes (HST/GST/QST/PST) are added per province. Net-15 invoicing available for commercial accounts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a permit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only if the bin sits on a public street, sidewalk, or boulevard. A bin on your driveway or private property never requires a permit anywhere in Canada. If you need street placement in Toronto, Vancouver, or Montreal cores, we file the permit on your behalf with 48 hours notice — no upcharge, just adds prep time. The municipalities charge $25-$95 for the permit itself, which passes through to your invoice at cost. Permit timing matters: Toronto, Vancouver, and Montreal cores require 48-hour lead time for street placement. We file the permit on your behalf if you give us notice; municipal fees pass through at cost. Bins on private driveways never require a permit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What can I put in the dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Almost all renovation and household debris: drywall, lumber, plaster, furniture, appliances (with refrigerants removed), flooring, fixtures, yard waste, clean concrete, and shingles. Excluded: hazardous waste, paint, oil, refrigerant gas, propane tanks, tires, lead-acid batteries, asbestos, and electronics — these route through provincial waste streams (Stewardship Ontario, RecycFluo, Encorp BC). See our complete what-goes-in-a-dumpster guide for the line-by-line list and any special-handling fees. For prohibited items, we route through provincial waste streams: Stewardship Ontario (paint, oil), RecycFluo (fluorescent bulbs), ARPE-Quebec (electronics), Encorp BC (beverage containers). We can advise on the closest hazardous-waste depot in your city. Disposal alternatives are documented in our what-goes-in-a-dumpster guide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is your service area?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 Canadian cities across all 10 provinces: Ontario (Toronto, Ottawa, Hamilton, London + 14 more), Quebec (Montreal, Quebec City, Laval, Gatineau + 5 more), BC (Vancouver, Victoria, Surrey, Burnaby + 6 more), Alberta (Calgary, Edmonton + 4 more), plus full coverage of Saskatchewan, Manitoba, New Brunswick, Nova Scotia, PEI, and Newfoundland & Labrador. Our depot network puts most metros within 45 minutes drive-time of a same-day-capable truck. Our five depots position fleet within 4-hour radius of most metros: Mississauga (GTA + southwestern Ontario), Hamilton (Niagara + Brantford), Ottawa (National Capital Region), Lachine (Greater Montreal + Eastern Townships), Calgary (Western Canada). Smaller communities are served via partner haulers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer bilingual service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Dispatch operates in English and French at all hours. All Quebec deliveries are handled by francophone drivers and our Lachine depot — invoices, contracts, and customer service in French by default for Quebec accounts. Outside Quebec, our central dispatch can switch to French on request. The website is fully mirrored at /fr/ with every page, FAQ, guide, and form translated by humans (not machine). The Lachine depot operates entirely in French — dispatch, driver communication, invoicing, and customer service. All Quebec-bound contracts use French by default. For Ontario, Manitoba, New Brunswick, and Nova Scotia customers requesting French service, our central dispatch routes through Lachine staff."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I rent a dumpster long-term?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Standard rental is 7 days, with daily extensions at $25-$45 depending on bin size. Construction projects routinely book monthly ($550-$1,400/month) or quarterly rates — call dispatch for terms. We have customers running the same 30-yard on-site for 6+ months at flat monthly rates. There's no contract minimum: keep it as long as you need, return it when you don't. Long-term construction rentals (6+ months) qualify for flat monthly rates: $550-$1,400/month depending on bin size. We have customers running the same 30-yard at a Calgary infill site for 14 months continuously. No contract minimums, but multi-month bookings get priority dispatch."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you sell dumpsters too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our buy-a-dumpster option sells new roll-off bins to contractors who exceed 14 rentals per year (the break-even point): 10-yard ($5,900), 20-yard ($8,900), 30-yard ($11,400), 40-yard ($13,800). We also sell 2/4/6-yard front-load commercial bins for restaurants, condos, offices, and property managers at $2,400-$4,100 CAD with custom paint colours available at no upcharge on 3+ unit orders. Financing available through LeasingCANADA. Financing through LeasingCANADA: fast decision for established commercial accounts, 24 hours for new accounts. Typical terms 36-60 months, monthly payments $220-$380 for a 20-yard roll-off. Custom paint and branding is no upcharge on 3+ unit orders. Custom paint matching your fleet colour is included on orders of 3 or more units."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What about commercial accounts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Contractors running 10+ rentals per year qualify for tiered pricing (5-12% off list, depending on volume). Property managers ordering 5+ bins get bulk discounts and consolidated monthly invoicing. Restaurants and condos can combine roll-off rental (for renovations) with front-load weekly service (for ongoing waste). Net-15 invoicing standard for established accounts, COD for first-time orders until we build payment history. Multi-location property management groups (REITs, condo boards) get consolidated monthly invoicing across all sites. Restaurant chains can sync bin rotations to franchise schedules. Government and institutional accounts (schools, hospitals, transit) follow MFIPPA-compliant procurement processes. Contact our commercial sales team for tiered pricing and consolidated invoicing terms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How are you priced versus the chains?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Typically 10-15% below national franchise chains on a like-for-like 14-yard rental. We own our trucks and depots — no broker layer, no franchise royalty, no auto-escalation clauses in renewal contracts. Same-day delivery is standard pricing, not a rush upcharge. Where chains charge for fuel, environmental fees, and admin, our quote is the all-in number you'll see on the invoice. The trade-off is geographic: chains cover 200+ cities, we're focused on 60. We do not auto-escalate prices on renewal contracts — month-to-month customers pay the same rate in year 3 as year 1 unless transfer-station fees move materially, in which case we show you the receipt. National chains typically auto-escalate 18-28% annually under multi-year contracts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if I exceed the weight limit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every rental includes a tonnage allowance — 1 ton on the 10-yard up to 4 tons on the 40-yard. If you go over, the overage is billed once at pickup at $95/ton, weighed on a certified scale at the transfer station, and we send you the scale ticket. There is no surprise mid-rental charge and no penalty rate: you pay the same per-ton rate whether you are 100 lbs or 1,000 lbs over. Heavy materials like clean concrete, asphalt, brick, and soil hit the weight cap long before they fill the bin, so for those loads we recommend sizing down to a 10 or 14-yard — our dispatch flags this at booking to keep your invoice predictable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will the dumpster damage my driveway?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our drivers place protective boards under the bin's contact points on request, and the roll-off frame distributes weight across its full length rather than point-loading the surface. On hot summer asphalt we board it by default. If you have interlock pavers, stamped concrete, or a freshly poured driveway, tell dispatch at booking and we plank it automatically. The bin is set down gently and lifted straight up at pickup — it does not drag across your surface. We treat your driveway as if it were our own."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book — by phone or online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Either works. Most customers use the online quote form — four fields, about sixty seconds — and get a texted price back during dispatch hours. You can also call (844) 977 - BINS (2467) to book with a live dispatcher 7 AM to 7 PM local time, six days a week. No account, no card on file, and no deposit is required to reserve a bin: you confirm the drop date and we lock in the truck. Order before 11 AM local time and we deliver same day in most metros."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About",
+              "item": "https://wastebins.ca/about"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/a-propos",
+    "copy": "About · est. 2009 · Canadian-owned\n# We built the bin rental company we wanted to use.\nIn 2009 we ran one truck out of a Mississauga lot. Today it's a fleet of 38 across five depots — Mississauga, Hamilton, Ottawa, Lachine, Calgary — serving every metro from Halifax to Victoria. We're privately held and not part of any franchise system.\nThe reason we exist: brokers and franchise networks treat dumpster rental like a yield-management problem. We treat it like a service business. That means transparent pricing on every page, bilingual dispatch picking up before the third ring, drivers who've been with us 6+ years, and a flat refusal to charge the five hidden fees the industry treats as standard.\nBy the numbers\n## What we've built since 2009.\n15 yrs\nOperating since 2009\n5\nCanadian depots\n60\nCities served\n38\nTrucks in fleet\n$5M\nLiability insured\n5\nDepots, coast to coast\nEN/FR\nBilingual dispatch\nWhat customers say\n## Five recent reviews — one from each region we serve.\n★★★★★\n“On a 14-yard bin landed within three hours of the call. Le chauffeur parle français, le prix a été transparent, no broker BS. We use them on every reno now.”\nMarc Tremblay · General contractor · Montréal\n★★★★★\n“We manage 14 condo buildings in metro Vancouver. Wastebins handles all our quarterly bulk-waste pickups plus one-off renovations. Bilingual dispatch, transparent pricing, no surprise fees.”\nLisa Chen · Property manager · Vancouver\n★★★★★\n“Booked at 9 AM for a basement cleanout, bin arrived by 12:30. The 14-yard was the right call — fit everything from the demo with room to spare. Picked up exactly when they said.”\nDevon Anderson · Homeowner · Calgary\n★★★★★\n“Switched from a national chain to Wastebins for our 4-yard commercial front-load. Same trucks, same pickup schedule, 17% less per month. The painted-to-spec finish matches our exterior.”\nHassan Al-Mahmoud · Restaurant owner · Toronto\n★★★★★\n“I run 20+ rentals a year. Bought a 20-yard roll-off from them after they helped me run the rent-vs-buy math — paid for itself in 9 months. Highly recommend.”\nSarah Okonkwo · Roofing contractor · Ottawa\nFrequently asked\n## Common questions about Wastebins.ca.\nQ. How fast can you deliver a dumpster?\nSame-day if you book before 11 AM local time, with deliveries typically landing within 4 hours of confirmation. Our five Canadian depots in Mississauga, Lachine, Calgary, Surrey, and Halifax run a tight morning dispatch — drivers leave between 7 and 8 AM with the day's routes locked. After 11 AM, you're looking at next-day morning delivery, which still beats most national chains by 48-72 hours. For bookings outside our standard 60 cities, expect a 1-2 day lead time as we coordinate the closest depot route. Long-distance flatbed deliveries are quoted separately. Dispatch line answers 7 AM - 7 PM local time, 6 days a week.\nQ. Do I need a deposit or card on file?\nNo deposit, no card pre-authorization, no hold on your credit limit. We collect payment when the bin is dropped off or on pickup — your choice. This is intentional: brokers and middleman chains pre-auth $500-$1,500 to pad their margins and lock you in. We own the trucks and depots, so we can afford to invoice on completion instead of holding your money hostage. Net-15 invoicing is the default for commercial accounts with 1+ year of operating history; cash-on-delivery is standard for first-time orders until we build payment history. We never pre-auth your credit card or place a hold against your limit.\nQ. What size dumpster do I need?\nThe 10-yard handles a single-room cleanout or small bathroom reno (~3 pickup-truck loads). The 14-yard is our most popular — kitchen renovations, basement cleanouts, mid-size projects (~4-5 truck loads). The 20-yard covers whole-home renovations, roofing tear-offs, and large clutter clearances (~7 truck loads). For demolition or new construction, the 30 and 40-yard absorb structural debris by the ton. Our dumpster sizes guide includes weight caps, footprint dimensions, and material rules. Construction debris projects with concrete or asphalt should size DOWN, not up, because heavy materials hit weight caps before they fill volume. Our dispatch flags these at booking to prevent mid-project overage charges.\nQ. How much does it cost?\nA 10-yard rental starts at $349 CAD for a 7-day rental. Starting prices by size: $349 (10-yard), $409 (14-yard), $519 (20-yard), $619 (30-yard), $749 (40-yard). Large metros such as Toronto, Vancouver, Montreal, and Calgary run toward the top of each size's band (up to $1,149 for a 40-yard). Every quote includes delivery, pickup, 7 days of rental, and disposal at a licensed transfer station. No fuel surcharges, no admin fees, no after-the-fact tipping fees unless you exceed the weight cap. Quoted prices are all-in: delivery, 7 days of rental, pickup, and disposal up to the weight cap. No fuel surcharges, no environmental fees, no administrative fees. Taxes (HST/GST/QST/PST) are added per province. Net-15 invoicing available for commercial accounts.\nQ. Do I need a permit?\nOnly if the bin sits on a public street, sidewalk, or boulevard. A bin on your driveway or private property never requires a permit anywhere in Canada. If you need street placement in Toronto, Vancouver, or Montreal cores, we file the permit on your behalf with 48 hours notice — no upcharge, just adds prep time. The municipalities charge $25-$95 for the permit itself, which passes through to your invoice at cost. Permit timing matters: Toronto, Vancouver, and Montreal cores require 48-hour lead time for street placement. We file the permit on your behalf if you give us notice; municipal fees pass through at cost. Bins on private driveways never require a permit.\nQ. What can I put in the dumpster?\nAlmost all renovation and household debris: drywall, lumber, plaster, furniture, appliances (with refrigerants removed), flooring, fixtures, yard waste, clean concrete, and shingles. Excluded: hazardous waste, paint, oil, refrigerant gas, propane tanks, tires, lead-acid batteries, asbestos, and electronics — these route through provincial waste streams (Stewardship Ontario, RecycFluo, Encorp BC). See our complete what-goes-in-a-dumpster guide for the line-by-line list and any special-handling fees. For prohibited items, we route through provincial waste streams: Stewardship Ontario (paint, oil), RecycFluo (fluorescent bulbs), ARPE-Quebec (electronics), Encorp BC (beverage containers). We can advise on the closest hazardous-waste depot in your city. Disposal alternatives are documented in our what-goes-in-a-dumpster guide.\nQ. What is your service area?\n60 Canadian cities across all 10 provinces: Ontario (Toronto, Ottawa, Hamilton, London + 14 more), Quebec (Montreal, Quebec City, Laval, Gatineau + 5 more), BC (Vancouver, Victoria, Surrey, Burnaby + 6 more), Alberta (Calgary, Edmonton + 4 more), plus full coverage of Saskatchewan, Manitoba, New Brunswick, Nova Scotia, PEI, and Newfoundland & Labrador. Our depot network puts most metros within 45 minutes drive-time of a same-day-capable truck. Our five depots position fleet within 4-hour radius of most metros: Mississauga (GTA + southwestern Ontario), Hamilton (Niagara + Brantford), Ottawa (National Capital Region), Lachine (Greater Montreal + Eastern Townships), Calgary (Western Canada). Smaller communities are served via partner haulers.\nQ. Do you offer bilingual service?\nYes. Dispatch operates in English and French at all hours. All Quebec deliveries are handled by francophone drivers and our Lachine depot — invoices, contracts, and customer service in French by default for Quebec accounts. Outside Quebec, our central dispatch can switch to French on request. The website is fully mirrored at /fr/ with every page, FAQ, guide, and form translated by humans (not machine). The Lachine depot operates entirely in French — dispatch, driver communication, invoicing, and customer service. All Quebec-bound contracts use French by default. For Ontario, Manitoba, New Brunswick, and Nova Scotia customers requesting French service, our central dispatch routes through Lachine staff.\nQ. Can I rent a dumpster long-term?\nYes. Standard rental is 7 days, with daily extensions at $25-$45 depending on bin size. Construction projects routinely book monthly ($550-$1,400/month) or quarterly rates — call dispatch for terms. We have customers running the same 30-yard on-site for 6+ months at flat monthly rates. There's no contract minimum: keep it as long as you need, return it when you don't. Long-term construction rentals (6+ months) qualify for flat monthly rates: $550-$1,400/month depending on bin size. We have customers running the same 30-yard at a Calgary infill site for 14 months continuously. No contract minimums, but multi-month bookings get priority dispatch.\nQ. Do you sell dumpsters too?\nYes. Our buy-a-dumpster option sells new roll-off bins to contractors who exceed 14 rentals per year (the break-even point): 10-yard ($5,900), 20-yard ($8,900), 30-yard ($11,400), 40-yard ($13,800). We also sell 2/4/6-yard front-load commercial bins for restaurants, condos, offices, and property managers at $2,400-$4,100 CAD with custom paint colours available at no upcharge on 3+ unit orders. Financing available through LeasingCANADA. Financing through LeasingCANADA: fast decision for established commercial accounts, 24 hours for new accounts. Typical terms 36-60 months, monthly payments $220-$380 for a 20-yard roll-off. Custom paint and branding is no upcharge on 3+ unit orders. Custom paint matching your fleet colour is included on orders of 3 or more units.\nQ. What about commercial accounts?\nContractors running 10+ rentals per year qualify for tiered pricing (5-12% off list, depending on volume). Property managers ordering 5+ bins get bulk discounts and consolidated monthly invoicing. Restaurants and condos can combine roll-off rental (for renovations) with front-load weekly service (for ongoing waste). Net-15 invoicing standard for established accounts, COD for first-time orders until we build payment history. Multi-location property management groups (REITs, condo boards) get consolidated monthly invoicing across all sites. Restaurant chains can sync bin rotations to franchise schedules. Government and institutional accounts (schools, hospitals, transit) follow MFIPPA-compliant procurement processes. Contact our commercial sales team for tiered pricing and consolidated invoicing terms.\nQ. How are you priced versus the chains?\nTypically 10-15% below national franchise chains on a like-for-like 14-yard rental. We own our trucks and depots — no broker layer, no franchise royalty, no auto-escalation clauses in renewal contracts. Same-day delivery is standard pricing, not a rush upcharge. Where chains charge for fuel, environmental fees, and admin, our quote is the all-in number you'll see on the invoice. The trade-off is geographic: chains cover 200+ cities, we're focused on 60. We do not auto-escalate prices on renewal contracts — month-to-month customers pay the same rate in year 3 as year 1 unless transfer-station fees move materially, in which case we show you the receipt. National chains typically auto-escalate 18-28% annually under multi-year contracts.\nQ. What happens if I exceed the weight limit?\nEvery rental includes a tonnage allowance — 1 ton on the 10-yard up to 4 tons on the 40-yard. If you go over, the overage is billed once at pickup at $95/ton, weighed on a certified scale at the transfer station, and we send you the scale ticket. There is no surprise mid-rental charge and no penalty rate: you pay the same per-ton rate whether you are 100 lbs or 1,000 lbs over. Heavy materials like clean concrete, asphalt, brick, and soil hit the weight cap long before they fill the bin, so for those loads we recommend sizing down to a 10 or 14-yard — our dispatch flags this at booking to keep your invoice predictable.\nQ. Will the dumpster damage my driveway?\nNo. Our drivers place protective boards under the bin's contact points on request, and the roll-off frame distributes weight across its full length rather than point-loading the surface. On hot summer asphalt we board it by default. If you have interlock pavers, stamped concrete, or a freshly poured driveway, tell dispatch at booking and we plank it automatically. The bin is set down gently and lifted straight up at pickup — it does not drag across your surface. We treat your driveway as if it were our own.\nQ. How do I book — by phone or online?\nEither works. Most customers use the online quote form — four fields, about sixty seconds — and get a texted price back during dispatch hours. You can also call (844) 977 - BINS (2467) to book with a live dispatcher 7 AM to 7 PM local time, six days a week. No account, no card on file, and no deposit is required to reserve a bin: you confirm the drop date and we lock in the truck. Order before 11 AM local time and we deliver same day in most metros.",
+    "links": [],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "How fast can you deliver a dumpster?",
+        "answer": "Same-day if you book before 11 AM local time, with deliveries typically landing within 4 hours of confirmation. Our five Canadian depots in Mississauga, Lachine, Calgary, Surrey, and Halifax run a tight morning dispatch — drivers leave between 7 and 8 AM with the day's routes locked. After 11 AM, you're looking at next-day morning delivery, which still beats most national chains by 48-72 hours. For bookings outside our standard 60 cities, expect a 1-2 day lead time as we coordinate the closest depot route. Long-distance flatbed deliveries are quoted separately. Dispatch line answers 7 AM - 7 PM local time, 6 days a week.",
+        "source": "details"
+      },
+      {
+        "question": "Do I need a deposit or card on file?",
+        "answer": "No deposit, no card pre-authorization, no hold on your credit limit. We collect payment when the bin is dropped off or on pickup — your choice. This is intentional: brokers and middleman chains pre-auth $500-$1,500 to pad their margins and lock you in. We own the trucks and depots, so we can afford to invoice on completion instead of holding your money hostage. Net-15 invoicing is the default for commercial accounts with 1+ year of operating history; cash-on-delivery is standard for first-time orders until we build payment history. We never pre-auth your credit card or place a hold against your limit.",
+        "source": "details"
+      },
+      {
+        "question": "What size dumpster do I need?",
+        "answer": "The 10-yard handles a single-room cleanout or small bathroom reno (~3 pickup-truck loads). The 14-yard is our most popular — kitchen renovations, basement cleanouts, mid-size projects (~4-5 truck loads). The 20-yard covers whole-home renovations, roofing tear-offs, and large clutter clearances (~7 truck loads). For demolition or new construction, the 30 and 40-yard absorb structural debris by the ton. Our dumpster sizes guide includes weight caps, footprint dimensions, and material rules. Construction debris projects with concrete or asphalt should size DOWN, not up, because heavy materials hit weight caps before they fill volume. Our dispatch flags these at booking to prevent mid-project overage charges.",
+        "source": "details"
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "A 10-yard rental starts at $349 CAD for a 7-day rental. Starting prices by size: $349 (10-yard), $409 (14-yard), $519 (20-yard), $619 (30-yard), $749 (40-yard). Large metros such as Toronto, Vancouver, Montreal, and Calgary run toward the top of each size's band (up to $1,149 for a 40-yard). Every quote includes delivery, pickup, 7 days of rental, and disposal at a licensed transfer station. No fuel surcharges, no admin fees, no after-the-fact tipping fees unless you exceed the weight cap. Quoted prices are all-in: delivery, 7 days of rental, pickup, and disposal up to the weight cap. No fuel surcharges, no environmental fees, no administrative fees. Taxes (HST/GST/QST/PST) are added per province. Net-15 invoicing available for commercial accounts.",
+        "source": "details"
+      },
+      {
+        "question": "Do I need a permit?",
+        "answer": "Only if the bin sits on a public street, sidewalk, or boulevard. A bin on your driveway or private property never requires a permit anywhere in Canada. If you need street placement in Toronto, Vancouver, or Montreal cores, we file the permit on your behalf with 48 hours notice — no upcharge, just adds prep time. The municipalities charge $25-$95 for the permit itself, which passes through to your invoice at cost. Permit timing matters: Toronto, Vancouver, and Montreal cores require 48-hour lead time for street placement. We file the permit on your behalf if you give us notice; municipal fees pass through at cost. Bins on private driveways never require a permit.",
+        "source": "details"
+      },
+      {
+        "question": "What can I put in the dumpster?",
+        "answer": "Almost all renovation and household debris: drywall, lumber, plaster, furniture, appliances (with refrigerants removed), flooring, fixtures, yard waste, clean concrete, and shingles. Excluded: hazardous waste, paint, oil, refrigerant gas, propane tanks, tires, lead-acid batteries, asbestos, and electronics — these route through provincial waste streams (Stewardship Ontario, RecycFluo, Encorp BC). See our complete what-goes-in-a-dumpster guide for the line-by-line list and any special-handling fees. For prohibited items, we route through provincial waste streams: Stewardship Ontario (paint, oil), RecycFluo (fluorescent bulbs), ARPE-Quebec (electronics), Encorp BC (beverage containers). We can advise on the closest hazardous-waste depot in your city. Disposal alternatives are documented in our what-goes-in-a-dumpster guide.",
+        "source": "details"
+      },
+      {
+        "question": "What is your service area?",
+        "answer": "60 Canadian cities across all 10 provinces: Ontario (Toronto, Ottawa, Hamilton, London + 14 more), Quebec (Montreal, Quebec City, Laval, Gatineau + 5 more), BC (Vancouver, Victoria, Surrey, Burnaby + 6 more), Alberta (Calgary, Edmonton + 4 more), plus full coverage of Saskatchewan, Manitoba, New Brunswick, Nova Scotia, PEI, and Newfoundland & Labrador. Our depot network puts most metros within 45 minutes drive-time of a same-day-capable truck. Our five depots position fleet within 4-hour radius of most metros: Mississauga (GTA + southwestern Ontario), Hamilton (Niagara + Brantford), Ottawa (National Capital Region), Lachine (Greater Montreal + Eastern Townships), Calgary (Western Canada). Smaller communities are served via partner haulers.",
+        "source": "details"
+      },
+      {
+        "question": "Do you offer bilingual service?",
+        "answer": "Yes. Dispatch operates in English and French at all hours. All Quebec deliveries are handled by francophone drivers and our Lachine depot — invoices, contracts, and customer service in French by default for Quebec accounts. Outside Quebec, our central dispatch can switch to French on request. The website is fully mirrored at /fr/ with every page, FAQ, guide, and form translated by humans (not machine). The Lachine depot operates entirely in French — dispatch, driver communication, invoicing, and customer service. All Quebec-bound contracts use French by default. For Ontario, Manitoba, New Brunswick, and Nova Scotia customers requesting French service, our central dispatch routes through Lachine staff.",
+        "source": "details"
+      },
+      {
+        "question": "Can I rent a dumpster long-term?",
+        "answer": "Yes. Standard rental is 7 days, with daily extensions at $25-$45 depending on bin size. Construction projects routinely book monthly ($550-$1,400/month) or quarterly rates — call dispatch for terms. We have customers running the same 30-yard on-site for 6+ months at flat monthly rates. There's no contract minimum: keep it as long as you need, return it when you don't. Long-term construction rentals (6+ months) qualify for flat monthly rates: $550-$1,400/month depending on bin size. We have customers running the same 30-yard at a Calgary infill site for 14 months continuously. No contract minimums, but multi-month bookings get priority dispatch.",
+        "source": "details"
+      },
+      {
+        "question": "Do you sell dumpsters too?",
+        "answer": "Yes. Our buy-a-dumpster option sells new roll-off bins to contractors who exceed 14 rentals per year (the break-even point): 10-yard ($5,900), 20-yard ($8,900), 30-yard ($11,400), 40-yard ($13,800). We also sell 2/4/6-yard front-load commercial bins for restaurants, condos, offices, and property managers at $2,400-$4,100 CAD with custom paint colours available at no upcharge on 3+ unit orders. Financing available through LeasingCANADA. Financing through LeasingCANADA: fast decision for established commercial accounts, 24 hours for new accounts. Typical terms 36-60 months, monthly payments $220-$380 for a 20-yard roll-off. Custom paint and branding is no upcharge on 3+ unit orders. Custom paint matching your fleet colour is included on orders of 3 or more units.",
+        "source": "details"
+      },
+      {
+        "question": "What about commercial accounts?",
+        "answer": "Contractors running 10+ rentals per year qualify for tiered pricing (5-12% off list, depending on volume). Property managers ordering 5+ bins get bulk discounts and consolidated monthly invoicing. Restaurants and condos can combine roll-off rental (for renovations) with front-load weekly service (for ongoing waste). Net-15 invoicing standard for established accounts, COD for first-time orders until we build payment history. Multi-location property management groups (REITs, condo boards) get consolidated monthly invoicing across all sites. Restaurant chains can sync bin rotations to franchise schedules. Government and institutional accounts (schools, hospitals, transit) follow MFIPPA-compliant procurement processes. Contact our commercial sales team for tiered pricing and consolidated invoicing terms.",
+        "source": "details"
+      },
+      {
+        "question": "How are you priced versus the chains?",
+        "answer": "Typically 10-15% below national franchise chains on a like-for-like 14-yard rental. We own our trucks and depots — no broker layer, no franchise royalty, no auto-escalation clauses in renewal contracts. Same-day delivery is standard pricing, not a rush upcharge. Where chains charge for fuel, environmental fees, and admin, our quote is the all-in number you'll see on the invoice. The trade-off is geographic: chains cover 200+ cities, we're focused on 60. We do not auto-escalate prices on renewal contracts — month-to-month customers pay the same rate in year 3 as year 1 unless transfer-station fees move materially, in which case we show you the receipt. National chains typically auto-escalate 18-28% annually under multi-year contracts.",
+        "source": "details"
+      },
+      {
+        "question": "What happens if I exceed the weight limit?",
+        "answer": "Every rental includes a tonnage allowance — 1 ton on the 10-yard up to 4 tons on the 40-yard. If you go over, the overage is billed once at pickup at $95/ton, weighed on a certified scale at the transfer station, and we send you the scale ticket. There is no surprise mid-rental charge and no penalty rate: you pay the same per-ton rate whether you are 100 lbs or 1,000 lbs over. Heavy materials like clean concrete, asphalt, brick, and soil hit the weight cap long before they fill the bin, so for those loads we recommend sizing down to a 10 or 14-yard — our dispatch flags this at booking to keep your invoice predictable.",
+        "source": "details"
+      },
+      {
+        "question": "Will the dumpster damage my driveway?",
+        "answer": "No. Our drivers place protective boards under the bin's contact points on request, and the roll-off frame distributes weight across its full length rather than point-loading the surface. On hot summer asphalt we board it by default. If you have interlock pavers, stamped concrete, or a freshly poured driveway, tell dispatch at booking and we plank it automatically. The bin is set down gently and lifted straight up at pickup — it does not drag across your surface. We treat your driveway as if it were our own.",
+        "source": "details"
+      },
+      {
+        "question": "How do I book — by phone or online?",
+        "answer": "Either works. Most customers use the online quote form — four fields, about sixty seconds — and get a texted price back during dispatch hours. You can also call (844) 977 - BINS (2467) to book with a live dispatcher 7 AM to 7 PM local time, six days a week. No account, no card on file, and no deposit is required to reserve a bin: you confirm the drop date and we lock in the truck. Order before 11 AM local time and we deliver same day in most metros.",
+        "source": "details"
+      }
+    ],
+    "reviews": [
+      {
+        "quote": "“On a 14-yard bin landed within three hours of the call. Le chauffeur parle français, le prix a été transparent, no broker BS. We use them on every reno now.”",
+        "attribution": "Marc Tremblay · General contractor · Montréal",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "“We manage 14 condo buildings in metro Vancouver. Wastebins handles all our quarterly bulk-waste pickups plus one-off renovations. Bilingual dispatch, transparent pricing, no surprise fees.”",
+        "attribution": "Lisa Chen · Property manager · Vancouver",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "“Booked at 9 AM for a basement cleanout, bin arrived by 12:30. The 14-yard was the right call — fit everything from the demo with room to spare. Picked up exactly when they said.”",
+        "attribution": "Devon Anderson · Homeowner · Calgary",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "“Switched from a national chain to Wastebins for our 4-yard commercial front-load. Same trucks, same pickup schedule, 17% less per month. The painted-to-spec finish matches our exterior.”",
+        "attribution": "Hassan Al-Mahmoud · Restaurant owner · Toronto",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "“I run 20+ rentals a year. Bought a 20-yard roll-off from them after they helped me run the rent-vs-buy math — paid for itself in 9 months. Highly recommend.”",
+        "attribution": "Sarah Okonkwo · Roofing contractor · Ottawa",
+        "stars": "★★★★★"
+      }
+    ],
+    "dynamic": {},
+    "cards": []
+  }
+]

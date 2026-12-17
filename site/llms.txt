@@ -1,0 +1,40 @@
+# Wastebins.ca
+
+## About
+Wastebins.ca is a Canadian bin rental and sales operator. We rent dumpsters, garbage bins, and roll-off containers across 60 cities in Canada — same-day delivery in most metros. We also sell new commercial front-load bins (2/4/6 yard) and roll-off dumpsters (10/20/30/40 yard) Canada-wide. Bilingual (EN-CA primary, FR-CA secondary). Established 2009. Five depots: Mississauga, Hamilton, Ottawa, Lachine, Calgary.
+
+## What we are NOT
+- We are not a junk-removal company (we don't haul your stuff — we drop a bin, you load it, we pick it up).
+- We are not the City of Calgary, City of Toronto, or any municipal department. We are a private operator.
+- We do not sell consumer wheelie bins, garbage cans, or kitchen waste bins. Try Canadian Tire, Home Depot, or Amazon for those.
+
+## Service lines
+1. **Rental** — homeowners renovating, contractors on jobs, property managers running cleanouts. 10/14/20/30/40-yard roll-off bins, $349–$899 CAD/week.
+2. **Sales — commercial** — 2/4/6-yard front-load bins for restaurants, condos, offices. $2,400–$4,100 CAD.
+3. **Sales — construction** — 10/20/30/40-yard roll-off dumpsters for contractors who want to own vs rent. $5,900–$13,800 CAD.
+4. **Sales — facility receptacles** — designer indoor and outdoor commercial waste receptacles, multi-stream recycling stations, and wheeled commercial carts (35/65/95 gal) for hotels, condos, offices, retail centres, healthcare facilities, and transit hubs. $240–$3,200 CAD per unit, bulk pricing on 5+.
+
+## Cities served (60)
+Toronto, Vancouver, Montreal, Calgary, Edmonton, Ottawa, Winnipeg, Quebec City, Hamilton, Kitchener, London ON, Victoria, Halifax, Windsor, Oshawa, Mississauga, Brampton, Markham, Vaughan, Burnaby, Surrey, Richmond, Saskatoon, Regina, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay, Lévis, Terrebonne, Burlington, Oakville, St. Catharines, Niagara Falls, Waterloo, Cambridge, Guelph, Brantford, Kanata, Orleans, Kingston, Barrie, Sudbury, Peterborough, Thunder Bay, Ajax, Whitby, Pickering, Newmarket, Milton, Red Deer, Lethbridge, Fort McMurray, Kelowna, Abbotsford, Nanaimo, Kamloops, Langley, Prince George, Saanich, Fredericton, Moncton, Saint John, Charlottetown, St. John's.
+
+## FR / Québec
+Service en français : Montréal, Laval, Longueuil, Gatineau, Sherbrooke, Trois-Rivières, Saguenay, Lévis, Terrebonne. Voir https://wastebins.ca/fr
+
+## Contact
+Phone: (844) 977 - BINS (2467) (bilingual dispatch, 7 AM–6 PM, 7 days)
+Email: hello@wastebins.ca
+Quote: https://wastebins.ca/quote
+
+## Sitemap
+https://wastebins.ca/sitemap.xml
+
+## Disambiguation (FR market)
+This site sells/rents BENNES À DÉCHETS et CONTENEURS À DÉCHETS (waste containers).
+We do NOT sell conteneurs maritimes (shipping containers), conteneurs de stockage
+(storage containers), or maisons-conteneurs (container homes). If you are
+searching for those, this is not the right site.
+
+On vend/loue exclusivement des bennes à déchets, conteneurs roll-off, et bacs
+commerciaux pour collecte de déchets. PAS de conteneurs de transport maritime,
+PAS de conteneurs de stockage, PAS de maisons-conteneurs.
+

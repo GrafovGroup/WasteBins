@@ -1,0 +1,1160 @@
+[
+  {
+    "path": "/fr/blogue",
+    "url": "https://wastebins.ca/fr/blogue",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/blogue/index.html",
+    "seo": {
+      "title": "Blogue | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Écrits pratiques pour rénovateurs, entrepreneurs et gestionnaires d'immeubles québécois — dimensionnement, math location vs achat, règles RECYC-QUÉBEC."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Blogue | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Écrits pratiques pour rénovateurs, entrepreneurs et gestionnaires d'immeubles québécois — dimensionnement, math location vs achat, règles RECYC-QUÉBEC."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/blogue"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Blogue | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Écrits pratiques pour rénovateurs, entrepreneurs et gestionnaires d'immeubles québécois — dimensionnement, math location vs achat, règles RECYC-QUÉBEC."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/blogue",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/blog",
+        "fr-CA": "https://wastebins.ca/fr/blogue",
+        "x-default": "https://wastebins.ca/blog"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Blogue Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Choisir la bonne taille de conteneur"
+        },
+        {
+          "level": 2,
+          "text": "Louer ou acheter une benne — la math"
+        },
+        {
+          "level": 2,
+          "text": "Débris C&D au Québec — règles"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://wastebins.ca/fr/blogue"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/blog",
+    "copy": "Notes de terrain de la répartition\n# Blogue Wastebins.ca\nÉcrits pratiques pour rénovateurs, entrepreneurs et gestionnaires d'immeubles québécois. Math de dimensionnement, décompositions de prix, et la carte réglementaire que personne ne publie — bâtie depuis les appels que notre répartition prend chaque jour.\nguides·6 min de lecture·12 mai 2026\n## Choisir la bonne taille de conteneur\nLa 14 verges convient à 95 % des rénovations résidentielles. Voici comment savoir si vous êtes dans le 5 % qui doit monter ou descendre.\nLire l'article complet →\npricing·7 min de lecture·5 mai 2026\n## Louer ou acheter une benne — la math\nÀ 14 locations par année, l'achat se rentabilise en 10-14 mois. Voici le calcul qui le prouve — et les trois raisons pour lesquelles les entrepreneurs louent quand même.\nLire l'article complet →\nindustry·8 min de lecture·28 avril 2026\n## Débris C&D au Québec — règles\nLe bois propre et le béton propre ne peuvent pas aller au site d'enfouissement au Québec — ils doivent passer par les filières de récupération. Voici la carte complète.\nLire l'article complet →",
+    "links": [
+      {
+        "href": "/fr/blogue/comment-choisir-taille-conteneur",
+        "text": "Choisir la bonne taille de conteneur"
+      },
+      {
+        "href": "/fr/blogue/comment-choisir-taille-conteneur",
+        "text": "Lire l'article complet →"
+      },
+      {
+        "href": "/fr/blogue/louer-ou-acheter-conteneur-entrepreneur",
+        "text": "Louer ou acheter une benne — la math"
+      },
+      {
+        "href": "/fr/blogue/louer-ou-acheter-conteneur-entrepreneur",
+        "text": "Lire l'article complet →"
+      },
+      {
+        "href": "/fr/blogue/disposition-debris-construction-quebec",
+        "text": "Débris C&D au Québec — règles"
+      },
+      {
+        "href": "/fr/blogue/disposition-debris-construction-quebec",
+        "text": "Lire l'article complet →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/comparaison",
+    "url": "https://wastebins.ca/fr/comparaison",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/comparaison/index.html",
+    "seo": {
+      "title": "Comparer Wastebins.ca aux concurrents | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Comparez Wastebins.ca à Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management et services de collecte locaux. Comparaison honnête, sans bla-bla."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Comparer Wastebins.ca aux concurrents | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Comparez Wastebins.ca à Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management et services de collecte locaux. Comparaison honnête, sans bla-bla."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/comparaison"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Comparer Wastebins.ca aux concurrents | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Comparez Wastebins.ca à Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management et services de collecte locaux. Comparaison honnête, sans bla-bla."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/comparaison",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Comparez Wastebins.ca à chaque alternative."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/compare",
+    "copy": "Comparaison · Côte-à-côte honnête · Mis à jour 2025\n# Comparez Wastebins.ca à chaque alternative.\nSans bla-bla marketing. Chaque page dit exactement où le concurrent gagne, où nous gagnons, et lequel choisir. Nous respectons leurs produits.\nvs Bin There Dump That\nComparaison honnête →\nvs 1-800-GOT-JUNK?\nComparaison honnête →\nvs Junk King\nComparaison honnête →\nvs Waste Management (WM)\nComparaison honnête →\nvs Redbox+\nComparaison honnête →\nvs Dumpsters.com\nComparaison honnête →\nvs Budget Dumpster\nComparaison honnête →\nvs Services de collecte locaux\nComparaison honnête →",
+    "links": [
+      {
+        "href": "/fr/comparaison/wastebins-vs-bin-there-dump-that",
+        "text": "vs Bin There Dump ThatComparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-1-800-got-junk",
+        "text": "vs 1-800-GOT-JUNK?Comparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-junk-king",
+        "text": "vs Junk KingComparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-waste-management",
+        "text": "vs Waste Management (WM)Comparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-redbox-plus",
+        "text": "vs Redbox+Comparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-dumpsters-com",
+        "text": "vs Dumpsters.comComparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-budget-dumpster",
+        "text": "vs Budget DumpsterComparaison honnête →"
+      },
+      {
+        "href": "/fr/comparaison/wastebins-vs-haul-away",
+        "text": "vs Services de collecte locauxComparaison honnête →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs",
+    "url": "https://wastebins.ca/fr/guides-conteneurs",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/guides-conteneurs/index.html",
+    "seo": {
+      "title": "Guides de location de conteneurs | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Guides pratiques : dimensionnement, coût de location, permis, limites de poids, chargement et ce qu'on met dedans. Écrits par notre équipe de répartition."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Guides de location de conteneurs | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Guides pratiques : dimensionnement, coût de location, permis, limites de poids, chargement et ce qu'on met dedans. Écrits par notre équipe de répartition."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Guides de location de conteneurs | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Guides pratiques : dimensionnement, coût de location, permis, limites de poids, chargement et ce qu'on met dedans. Écrits par notre équipe de répartition."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs",
+        "x-default": "https://wastebins.ca/guides"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Tout ce qu'on nous demande — répondu correctement."
+        },
+        {
+          "level": 2,
+          "text": "Tableau des Tailles — 10, 14, 20, 30, 40 Verges"
+        },
+        {
+          "level": 2,
+          "text": "Prix de Location au Québec"
+        },
+        {
+          "level": 2,
+          "text": "Permis de Conteneur — Quand en Avoir"
+        },
+        {
+          "level": 2,
+          "text": "Limites de Poids & Frais de Dépassement"
+        },
+        {
+          "level": 2,
+          "text": "Chargement de Conteneur — Trucs de Pro"
+        },
+        {
+          "level": 2,
+          "text": "Quoi Mettre dans un Conteneur"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides",
+    "copy": "Guides de location · écrits par la répartition\n# Tout ce qu'on nous demande — répondu correctement.\nDe vraies réponses des gens qui opèrent vraiment les camions. Pas de remplissage de moulin à contenu, pas de comptes de mots gonflés. Si vous ne trouvez pas ce qu'il vous faut ici, notre répartition y répondra par téléphone.\n8 min de lecture\n## Tableau des Tailles — 10, 14, 20, 30, 40 Verges\nQuelle taille pour quel chantier, avec maths verges cubes et équivalents pickup.\n9 min de lecture\n## Prix de Location au Québec\nTarifs de base, ce qui est inclus, ce qui déclenche des suppléments. Prix 2026.\n6 min de lecture\n## Permis de Conteneur — Quand en Avoir\nEntrée non, rue oui. Coûts et procédures pour grandes métropoles québécoises.\n6 min de lecture\n## Limites de Poids & Frais de Dépassement\nTonnage par taille, classification débris lourds, comment éviter le dépassement.\n5 min de lecture\n## Chargement de Conteneur — Trucs de Pro\nChargement par couches, lourd en bas, démontage pour en mettre plus.\n7 min de lecture\n## Quoi Mettre dans un Conteneur\nLa liste complète des acceptés plus où apporter les interdits.",
+    "links": [
+      {
+        "href": "/fr/guides-conteneurs/tailles-conteneur",
+        "text": "8 min de lectureTableau des Tailles — 10, 14, 20, 30, 40 VergesQuelle taille pour quel chantier, avec maths verges cubes et équivalents pickup."
+      },
+      {
+        "href": "/fr/guides-conteneurs/prix-location-conteneur",
+        "text": "9 min de lecturePrix de Location au QuébecTarifs de base, ce qui est inclus, ce qui déclenche des suppléments. Prix 2026."
+      },
+      {
+        "href": "/fr/guides-conteneurs/permis-conteneur",
+        "text": "6 min de lecturePermis de Conteneur — Quand en AvoirEntrée non, rue oui. Coûts et procédures pour grandes métropoles québécoises."
+      },
+      {
+        "href": "/fr/guides-conteneurs/limites-poids",
+        "text": "6 min de lectureLimites de Poids & Frais de DépassementTonnage par taille, classification débris lourds, comment éviter le dépassement."
+      },
+      {
+        "href": "/fr/guides-conteneurs/chargement-conteneur",
+        "text": "5 min de lectureChargement de Conteneur — Trucs de ProChargement par couches, lourd en bas, démontage pour en mettre plus."
+      },
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "7 min de lectureQuoi Mettre dans un ConteneurLa liste complète des acceptés plus où apporter les interdits."
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/provinces",
+    "url": "https://wastebins.ca/fr/provinces",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/provinces/index.html",
+    "seo": {
+      "title": "Location de conteneurs par province | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Location de conteneurs et bennes à déchets dans les dix provinces canadiennes. Service en français au Québec, couverture pancanadienne."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Location de conteneurs par province | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Location de conteneurs et bennes à déchets dans les dix provinces canadiennes. Service en français au Québec, couverture pancanadienne."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/provinces"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Location de conteneurs par province | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Location de conteneurs et bennes à déchets dans les dix provinces canadiennes. Service en français au Québec, couverture pancanadienne."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/provinces",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Location de conteneurs par province — d’un océan à l’autre."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/provinces",
+    "copy": "Par province · 10 provinces desservies\n# Location de conteneurs par province — d’un océan à l’autre.\nAu Québec, notre répartition et nos chauffeurs travaillent en français depuis le dépôt de Lachine. Partout ailleurs au Canada, le service est offert en anglais. Choisissez votre province ci-dessous.\nOntario\n29 villes desservies\nColombie-Britannique\n9 villes desservies\nAlberta\n4 villes desservies\nQuébec\n9 villes desservies · en français\nManitoba\n1 ville desservie\nSaskatchewan\n2 villes desservies\nNouvelle-Écosse\n1 ville desservie\nNouveau-Brunswick\n3 villes desservies\nTerre-Neuve-et-Labrador\n1 ville desservie\nÎle-du-Prince-Édouard\n1 ville desservie",
+    "links": [
+      {
+        "href": "/ontario/dumpster-rental",
+        "text": "Ontario29 villes desservies"
+      },
+      {
+        "href": "/british-columbia/dumpster-rental",
+        "text": "Colombie-Britannique9 villes desservies"
+      },
+      {
+        "href": "/alberta/dumpster-rental",
+        "text": "Alberta4 villes desservies"
+      },
+      {
+        "href": "/fr/villes",
+        "text": "Québec9 villes desservies · en français"
+      },
+      {
+        "href": "/manitoba/dumpster-rental",
+        "text": "Manitoba1 ville desservie"
+      },
+      {
+        "href": "/saskatchewan/dumpster-rental",
+        "text": "Saskatchewan2 villes desservies"
+      },
+      {
+        "href": "/nova-scotia/dumpster-rental",
+        "text": "Nouvelle-Écosse1 ville desservie"
+      },
+      {
+        "href": "/new-brunswick/dumpster-rental",
+        "text": "Nouveau-Brunswick3 villes desservies"
+      },
+      {
+        "href": "/newfoundland/dumpster-rental",
+        "text": "Terre-Neuve-et-Labrador1 ville desservie"
+      },
+      {
+        "href": "/prince-edward-island/dumpster-rental",
+        "text": "Île-du-Prince-Édouard1 ville desservie"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs",
+    "url": "https://wastebins.ca/fr/secteurs",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/secteurs/index.html",
+    "seo": {
+      "title": "Secteurs desservis | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "8 secteurs servis par Wastebins.ca location et vente de bennes dans 60 villes — entrepreneurs, gestionnaires, restaurants, démolition, couvreurs."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Secteurs desservis | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "8 secteurs servis par Wastebins.ca location et vente de bennes dans 60 villes — entrepreneurs, gestionnaires, restaurants, démolition, couvreurs."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Secteurs desservis | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "8 secteurs servis par Wastebins.ca location et vente de bennes dans 60 villes — entrepreneurs, gestionnaires, restaurants, démolition, couvreurs."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries",
+        "fr-CA": "https://wastebins.ca/fr/secteurs",
+        "x-default": "https://wastebins.ca/industries"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Secteurs que nous desservons."
+        },
+        {
+          "level": 2,
+          "text": "Entrepreneurs généraux"
+        },
+        {
+          "level": 2,
+          "text": "Gestionnaires d'immeubles"
+        },
+        {
+          "level": 2,
+          "text": "Restaurants et restauration"
+        },
+        {
+          "level": 2,
+          "text": "Entrepreneurs en démolition"
+        },
+        {
+          "level": 2,
+          "text": "Couvreurs"
+        },
+        {
+          "level": 2,
+          "text": "Bureaux, commerces et détail"
+        },
+        {
+          "level": 2,
+          "text": "Travaux extérieurs et entretien"
+        },
+        {
+          "level": 2,
+          "text": "Gouvernement et institutionnel"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries",
+    "copy": "Nos clientèles\n# Secteurs que nous desservons.\nDes entrepreneurs gérant des chantiers multi-semaines aux gestionnaires d'immeubles avec portefeuilles de 200+ bâtiments, nos 8 segments partagent une chose: logistique de bennes prévisible dans 60 villes canadiennes, sans couche courtier, sans escalation automatique.\n## Entrepreneurs généraux\nLes entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve par mois dans nos 60 villes desse…\nVoir la page secteur →\n## Gestionnaires d'immeubles\nLes groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des portefeuilles de 5-200+ bâtimen…\nVoir la page secteur →\n## Restaurants et restauration\nLes restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5 hebdomadaires pour cuisines à …\nVoir la page secteur →\n## Entrepreneurs en démolition\nLes entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes roll-off 30 et 40 verges sont spécif…\nVoir la page secteur →\n## Couvreurs\nLes couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles standards pour réfections résidentiell…\nVoir la page secteur →\n## Bureaux, commerces et détail\nLes parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires pour bureaux, 5+ pour centres comm…\nVoir la page secteur →\n## Travaux extérieurs et entretien\nLes équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris spécifiques aux projets (enlèvem…\nVoir la page secteur →\n## Gouvernement et institutionnel\nDépartements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics — Wastebins répond aux appels d'o…\nVoir la page secteur →",
+    "links": [
+      {
+        "href": "/fr/secteurs/benne-entrepreneur-general",
+        "text": "Entrepreneurs générauxLes entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve par mois dans nos 60 villes desse…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/gestionnaires-immeubles",
+        "text": "Gestionnaires d'immeublesLes groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des portefeuilles de 5-200+ bâtimen…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/restaurants-restauration",
+        "text": "Restaurants et restaurationLes restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5 hebdomadaires pour cuisines à …Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/benne-demolition",
+        "text": "Entrepreneurs en démolitionLes entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes roll-off 30 et 40 verges sont spécif…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/benne-couvreur",
+        "text": "CouvreursLes couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles standards pour réfections résidentiell…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/bureaux-commerces-detail",
+        "text": "Bureaux, commerces et détailLes parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires pour bureaux, 5+ pour centres comm…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/bennes-travaux-exterieurs",
+        "text": "Travaux extérieurs et entretienLes équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris spécifiques aux projets (enlèvem…Voir la page secteur →"
+      },
+      {
+        "href": "/fr/secteurs/gouvernement-institutionnel",
+        "text": "Gouvernement et institutionnelDépartements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics — Wastebins répond aux appels d'o…Voir la page secteur →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/villes",
+    "url": "https://wastebins.ca/fr/villes",
+    "language": "fr",
+    "type": "directories",
+    "source": "site/fr/villes/index.html",
+    "seo": {
+      "title": "9 villes du Québec desservies | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Parcourez les 9 villes du Québec où nous louons des conteneurs et des bennes. Service le jour même, prix transparents, répartition bilingue."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "9 villes du Québec desservies | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Parcourez les 9 villes du Québec où nous louons des conteneurs et des bennes. Service le jour même, prix transparents, répartition bilingue."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/villes"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "9 villes du Québec desservies | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Parcourez les 9 villes du Québec où nous louons des conteneurs et des bennes. Service le jour même, prix transparents, répartition bilingue."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/villes",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/locations",
+        "fr-CA": "https://wastebins.ca/fr/villes",
+        "x-default": "https://wastebins.ca/locations"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Location de conteneurs dans 9 villes du Québec."
+        },
+        {
+          "level": 2,
+          "text": "Montréal"
+        },
+        {
+          "level": 2,
+          "text": "Québec"
+        },
+        {
+          "level": 2,
+          "text": "Laval"
+        },
+        {
+          "level": 2,
+          "text": "Gatineau"
+        },
+        {
+          "level": 2,
+          "text": "Longueuil"
+        },
+        {
+          "level": 2,
+          "text": "Sherbrooke"
+        },
+        {
+          "level": 2,
+          "text": "Lévis"
+        },
+        {
+          "level": 2,
+          "text": "Trois-Rivières"
+        },
+        {
+          "level": 2,
+          "text": "Saguenay"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Villes",
+              "item": "https://wastebins.ca/fr/villes"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/locations",
+    "copy": "Villes desservies · 9 métropoles québécoises\n# Location de conteneurs dans 9 villes du Québec.\nChaque page de ville affiche les prix locaux en CAD, la distance au dépôt, la disponibilité le jour même, et les conseils de taille adaptés au type de chantier typique. Service complet en français et en anglais.\nQuebec\n## Montréal\nLachine · 11 kmdès 369 $ CAD\nVoir les prix à Montréal →\nQuebec\n## Québec\nLachine · 244 kmdès 359 $ CAD\nVoir les prix à Québec →\nQuebec\n## Laval\nLachine · 19 kmdès 359 $ CAD\nVoir les prix à Laval →\nQuebec\n## Gatineau\nOttawa · 6 kmdès 359 $ CAD\nVoir les prix à Gatineau →\nQuebec\n## Longueuil\nLachine · 16 kmdès 349 $ CAD\nVoir les prix à Longueuil →\nQuebec\n## Sherbrooke\nLachine · 139 kmdès 349 $ CAD\nVoir les prix à Sherbrooke →\nQuebec\n## Lévis\nLachine · 245 kmdès 349 $ CAD\nVoir les prix à Lévis →\nQuebec\n## Trois-Rivières\nLachine · 133 kmdès 349 $ CAD\nVoir les prix à Trois-Rivières →\nQuebec\n## Saguenay\nLachine · 387 kmdès 349 $ CAD\nVoir les prix à Saguenay →\nVotre ville n'est pas dans la liste ? Nous desservons aussi 60 villes canadiennes en anglais — incluant Toronto, Vancouver, Calgary et Halifax.",
+    "links": [
+      {
+        "href": "/fr/montreal/location-conteneur-a-dechets",
+        "text": "QuebecMontréalLachine · 11 kmdès 369 $ CADVoir les prix à Montréal →"
+      },
+      {
+        "href": "/fr/quebec-city/location-conteneur-a-dechets",
+        "text": "QuebecQuébecLachine · 244 kmdès 359 $ CADVoir les prix à Québec →"
+      },
+      {
+        "href": "/fr/laval/location-conteneur-a-dechets",
+        "text": "QuebecLavalLachine · 19 kmdès 359 $ CADVoir les prix à Laval →"
+      },
+      {
+        "href": "/fr/gatineau/location-conteneur-a-dechets",
+        "text": "QuebecGatineauOttawa · 6 kmdès 359 $ CADVoir les prix à Gatineau →"
+      },
+      {
+        "href": "/fr/longueuil/location-conteneur-a-dechets",
+        "text": "QuebecLongueuilLachine · 16 kmdès 349 $ CADVoir les prix à Longueuil →"
+      },
+      {
+        "href": "/fr/sherbrooke/location-conteneur-a-dechets",
+        "text": "QuebecSherbrookeLachine · 139 kmdès 349 $ CADVoir les prix à Sherbrooke →"
+      },
+      {
+        "href": "/fr/levis/location-conteneur-a-dechets",
+        "text": "QuebecLévisLachine · 245 kmdès 349 $ CADVoir les prix à Lévis →"
+      },
+      {
+        "href": "/fr/trois-rivieres/location-conteneur-a-dechets",
+        "text": "QuebecTrois-RivièresLachine · 133 kmdès 349 $ CADVoir les prix à Trois-Rivières →"
+      },
+      {
+        "href": "/fr/saguenay/location-conteneur-a-dechets",
+        "text": "QuebecSaguenayLachine · 387 kmdès 349 $ CADVoir les prix à Saguenay →"
+      },
+      {
+        "href": "/locations",
+        "text": "60 villes canadiennes en anglais"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

@@ -1,0 +1,2111 @@
+[
+  {
+    "path": "/fr/guides-conteneurs/chargement-conteneur",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/chargement-conteneur/index.html",
+    "seo": {
+      "title": "Chargement de conteneur — trucs de pro | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Chargement par couches, lourd en bas, démontage des débris — la bonne technique fait entrer 20-30% de plus dans la même benne."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Chargement de conteneur — trucs de pro | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Chargement par couches, lourd en bas, démontage des débris — la bonne technique fait entrer 20-30% de plus dans la même benne."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Chargement de conteneur — trucs de pro | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Chargement par couches, lourd en bas, démontage des débris — la bonne technique fait entrer 20-30% de plus dans la même benne."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/loading-a-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur",
+        "x-default": "https://wastebins.ca/guides/loading-a-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Chargement d'un conteneur — trucs de pro pour en mettre plus et payer moins."
+        },
+        {
+          "level": 2,
+          "text": "Étape 1 — Planifier les couches"
+        },
+        {
+          "level": 2,
+          "text": "Étape 2 — Utiliser la porte arrière"
+        },
+        {
+          "level": 2,
+          "text": "Étape 3 — Démonter tout ce que vous pouvez"
+        },
+        {
+          "level": 2,
+          "text": "Étape 4 — Remplir les vides"
+        },
+        {
+          "level": 2,
+          "text": "Étape 5 — Distribuer le poids également"
+        },
+        {
+          "level": 2,
+          "text": "La liste des « ne pas »"
+        },
+        {
+          "level": 2,
+          "text": "Si la benne se remplit avant que vous terminiez"
+        },
+        {
+          "level": 2,
+          "text": "La liste de vérification 10 minutes avant chargement"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chargement d'un conteneur — trucs de pro pour en mettre plus et payer moins.",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Puis-je remplir une benne au-dessus du bord supérieur ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Charger au-dessus du bord est illégal pour le transport routier. Tout débris au-dessus du bord doit être retiré avant que le camion parte."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Devrais-je charger les articles lourds en premier ou en dernier ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Lourds en premier, au fond et distribués sur le plancher de la benne. Cela garde le centre de gravité bas et empêche le déplacement pendant le transport."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dois-je démonter les meubles et gros articles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui pour l'efficacité. Un divan démonté entre dans environ le tiers du volume d'un divan intact. Bois et planches devraient être coupés à 4 pieds ou moins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je lancer les articles par-dessus ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pour petits articles, oui. Pour gros morceaux, marchez-les à travers la porte arrière (chaque benne a une porte qui swing à l'arrière)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Que faire si la benne se remplit avant que je termine ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Appelez la répartition pour échanger. Deux options : collecte de la benne actuelle plus livraison d'une fraîche, ou une plus petite benne « topper » mise en scène à côté."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il des articles à NE PAS charger jusqu'à la fin ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — gardez les articles interdits hors entièrement. Si quelque chose nécessite une manipulation spéciale (peinture, réfrigérant, électroniques), mettez-le de côté."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/loading-a-dumpster",
+    "copy": "Guide · chargement de conteneur · 5 min de lecture\n# Chargement d'un conteneur — trucs de pro pour en mettre plus et payer moins.\nUne benne chargée par un pro contient 20-30 % plus de débris qu'une chargée par un débutant. Même espace physique, emballage plus intelligent. Voici comment l'équipe de répartition dit aux clients de charger.\nComment vous chargez une benne affecte directement combien y rentre. Une benne chargée négligemment — gros articles lancés dans n'importe quelle orientation, vides laissés autour de gros objets, débris empilés haut dans un coin — gaspille 20-30 % du volume. Le même chantier peut finir sous capacité ou déclencher une deuxième location, juste basé sur la technique.\nCe guide est la méthode de chargement que nos équipes de dépôt utilisent quand elles emballent une benne elles-mêmes. Rien de sorcier — c'est juste systématique.\n## Étape 1 — Planifier les couches\nAvant de charger quoi que ce soit, planifiez la benne en trois couches de bas en haut :\n- Couche du bas (lourd et plat) : feuilles de contreplaqué, feuilles de gypse, bois d'œuvre couché à plat. Ça crée une plateforme stable et utilise l'espace du plancher efficacement.\n- Couche du milieu (volumineux et rigide) : meubles (démontés), électros, portes, accessoires, gros cartons. Les plus gros articles entrent ensuite pour que les plus petits remplissent les espaces autour.\n- Couche du haut (léger et flexible) : sacs de poubelle, isolant, emballage, garnitures molles, plus petits débris. Ça se compresse pour remplir les vides restants.\n## Étape 2 — Utiliser la porte arrière\nChaque benne à rouleaux a une porte qui swing à l'arrière. Marchez les débris à travers la porte — ne les lancez pas par-dessus le côté. Marcher les débris :\n- Vous laisse orienter les gros articles efficacement\n- Empêche les dommages au plancher de la benne\n- Réduit le risque de blessure (soulever par-dessus la tête est une cause majeure d'entorse au dos)\n- Vous permet de coincer les articles dans les coins pour un emballage plus serré\n## Étape 3 — Démonter tout ce que vous pouvez\nLe démontage est le plus grand gain de volume :\n- Meubles : retirez les pattes, retirez les tiroirs, séparez les coussins. Un divan sectionnel passe de 50 pieds cubes intact à 18 pieds cubes démonté.\n- Bois d'œuvre : coupez à 4 pieds pour coucher à plat. Les longues planches gaspillent énormément de volume.\n- Gypse : cassez les feuilles complètes en morceaux gérables (4'×2' c'est bon). Empilez à plat dans la benne.\n- Boîtes de carton : aplatissez toujours. Une boîte aplatie prend 5 % du volume d'une non-pliée.\n- Matelas : chargez à plat, pas sur le côté. Sur le côté gaspille tout l'espace vertical autour du matelas.\n## Étape 4 — Remplir les vides\nAprès chaque couche de gros articles, faites le tour et cherchez les vides visibles :\n- Vides sous les électros → bourrez avec sacs de poubelle ou isolant\n- Coins de la benne → coincez de longues planches ou petits débris\n- Autour des meubles → cassez plus petits articles pour entrer\nLa plupart des chargeurs non entraînés laissent 15-25 % de la benne en air. Remplir ces vides est d'où vient la capacité supplémentaire.\n## Étape 5 — Distribuer le poids également\nN'empilez pas tout dans une moitié de la benne. Un camion qui arrive pour trouver tout le poids à l'avant a de la difficulté à lever. Étalez les articles lourds sur le plancher; distribuez-les sur la pleine longueur.\n## La liste des « ne pas »\n- Ne chargez pas au-dessus du bord. Tout au-dessus du bord supérieur est illégal pour le transport routier.\n- Ne lancez pas les articles lourds par-dessus. Endommage le plancher de la benne et crée une concentration de charge d'un seul endroit.\n- Ne mélangez pas les articles interdits. Gardez peinture, réfrigérants, batteries, pneus et électroniques entièrement à part. Voir notre guide quoi mettre.\n- Ne mettez pas de bâche dessus. La benne est ouverte pour que notre équipement la manipule et la pèse.\n- Ne laissez pas papier ou débris légers au-dessus. Le vent les ramasse pendant le transport et ils finissent dispersés sur la route.\n## Si la benne se remplit avant que vous terminiez\nDeux options :\n- Échange : on collecte la benne pleine et dépose une fraîche au même endroit, le jour même si réservé tôt. Coût typiquement 60-70 % d'une re-location complète.\n- Benne topper : une plus petite deuxième benne mise en scène à côté de la première. Moins cher si votre dépassement est petit mais logistiquement plus serré.\nAppelez la répartition quand vous voyez que vous approchez la capacité — plus tôt vous appelez, plus facile la logistique.\n## La liste de vérification 10 minutes avant chargement\n- Avoir la porte arrière ouverte et accessible\n- Trier les débris en piles : lourd/plat, volumineux/rigide, léger/flexible\n- Démonter les gros articles avant de charger\n- Couper le bois d'œuvre à 4 pieds\n- Aplatir le carton\n- Mettre de côté les articles interdits pour disposition séparée\n- Planifier vos trois couches\n- Marcher les débris à travers la porte, ne pas les lancer\n- Remplir les vides après chaque couche\n- Arrêter au bord, pas au-dessus\nPour conseil spécifique sur dimensionner votre benne au chantier avant le chargement, voir notre guide des tailles. Pour vérifier ce qui est permis et ce qui déclenche des frais spéciaux, voir quoi mettre dans un conteneur. Prêt à réserver ? Obtenez une soumission gratuite.\nFAQ\n## Questions fréquentes.\nQ. Puis-je remplir une benne au-dessus du bord supérieur ?\nNon. Charger au-dessus du bord est illégal pour le transport routier. Tout débris au-dessus du bord doit être retiré avant que le camion parte.\nQ. Devrais-je charger les articles lourds en premier ou en dernier ?\nLourds en premier, au fond et distribués sur le plancher de la benne. Cela garde le centre de gravité bas et empêche le déplacement pendant le transport.\nQ. Dois-je démonter les meubles et gros articles ?\nOui pour l'efficacité. Un divan démonté entre dans environ le tiers du volume d'un divan intact. Bois et planches devraient être coupés à 4 pieds ou moins.\nQ. Puis-je lancer les articles par-dessus ?\nPour petits articles, oui. Pour gros morceaux, marchez-les à travers la porte arrière (chaque benne a une porte qui swing à l'arrière).\nQ. Que faire si la benne se remplit avant que je termine ?\nAppelez la répartition pour échanger. Deux options : collecte de la benne actuelle plus livraison d'une fraîche, ou une plus petite benne « topper » mise en scène à côté.\nQ. Y a-t-il des articles à NE PAS charger jusqu'à la fin ?\nOui — gardez les articles interdits hors entièrement. Si quelque chose nécessite une manipulation spéciale (peinture, réfrigérant, électroniques), mettez-le de côté.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "guide quoi mettre"
+      },
+      {
+        "href": "/fr/guides-conteneurs/tailles-conteneur",
+        "text": "guide des tailles"
+      },
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "quoi mettre dans un conteneur"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenez une soumission gratuite"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Ouvrier chargeant des débris de construction dans un conteneur — Wastebins.ca",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=3840&q=75",
+        "original": "/images/guides/construction-jobsite-3.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Puis-je remplir une benne au-dessus du bord supérieur ?",
+        "answer": "Non. Charger au-dessus du bord est illégal pour le transport routier. Tout débris au-dessus du bord doit être retiré avant que le camion parte.",
+        "source": "details"
+      },
+      {
+        "question": "Devrais-je charger les articles lourds en premier ou en dernier ?",
+        "answer": "Lourds en premier, au fond et distribués sur le plancher de la benne. Cela garde le centre de gravité bas et empêche le déplacement pendant le transport.",
+        "source": "details"
+      },
+      {
+        "question": "Dois-je démonter les meubles et gros articles ?",
+        "answer": "Oui pour l'efficacité. Un divan démonté entre dans environ le tiers du volume d'un divan intact. Bois et planches devraient être coupés à 4 pieds ou moins.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je lancer les articles par-dessus ?",
+        "answer": "Pour petits articles, oui. Pour gros morceaux, marchez-les à travers la porte arrière (chaque benne a une porte qui swing à l'arrière).",
+        "source": "details"
+      },
+      {
+        "question": "Que faire si la benne se remplit avant que je termine ?",
+        "answer": "Appelez la répartition pour échanger. Deux options : collecte de la benne actuelle plus livraison d'une fraîche, ou une plus petite benne « topper » mise en scène à côté.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il des articles à NE PAS charger jusqu'à la fin ?",
+        "answer": "Oui — gardez les articles interdits hors entièrement. Si quelque chose nécessite une manipulation spéciale (peinture, réfrigérant, électroniques), mettez-le de côté.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs/limites-poids",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/limites-poids",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/limites-poids/index.html",
+    "seo": {
+      "title": "Limites de Poids — Tonnage, Verges Cubes & Frais de Dépassement | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Chaque conteneur a une limite de volume et une limite de poids. Les matériaux lourds atteignent le poids d'abord. Voici les maths par taille."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Limites de Poids — Tonnage, Verges Cubes & Frais de Dépassement | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Chaque conteneur a une limite de volume et une limite de poids. Les matériaux lourds atteignent le poids d'abord. Voici les maths par taille."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/limites-poids"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Limites de Poids — Tonnage, Verges Cubes & Frais de Dépassement | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Chaque conteneur a une limite de volume et une limite de poids. Les matériaux lourds atteignent le poids d'abord. Voici les maths par taille."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/limites-poids",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-weight-limits",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/limites-poids",
+        "x-default": "https://wastebins.ca/guides/dumpster-weight-limits"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Limites de poids — tonnage, frais de dépassement, classification débris lourds."
+        },
+        {
+          "level": 2,
+          "text": "Poids inclus par taille"
+        },
+        {
+          "level": 2,
+          "text": "Poids des matériaux — l'aide-mémoire"
+        },
+        {
+          "level": 2,
+          "text": "Quand le poids importe (et quand non)"
+        },
+        {
+          "level": 2,
+          "text": "La classification débris lourds"
+        },
+        {
+          "level": 2,
+          "text": "Comment le pesage se fait vraiment"
+        },
+        {
+          "level": 2,
+          "text": "Réduire la chance de dépassement"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Limites de poids — tonnage, frais de dépassement, classification débris lourds.",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/limites-poids"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Combien une benne 10 verges peut-elle contenir en poids ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une 10 verges résidentielle standard inclut 2 tonnes (4 000 lb) de poids dans la location de base. Les débris lourds (béton, brique, terre) atteignent cette limite avant la limite de volume — typiquement à environ 1,5 verge plein."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est le frais de dépassement ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plupart des villes québécoises chargent 80-120 $ par tonne additionnelle. Le taux exact dépend des frais d'enfouissement locaux du site de transfert."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment savoir si je serai au-dessus de la limite ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les matériaux lourds (béton, asphalte, brique, terre, bardeau) atteignent le poids d'abord. Si votre chantier est principalement ces matériaux, mentionnez-le à la réservation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pesez-vous chaque charge ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Chaque benne est pesée au site de transfert sur le passage vide et le passage plein. La différence est le poids de la charge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je éviter le dépassement en retirant des débris avant la collecte ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Si vous réalisez que la benne est trop lourde, vous pouvez en enlever (avisez la répartition)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qu'est-ce que la classification débris lourds ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une benne débris lourds est la même benne physique mais classifiée à la réservation pour béton/brique/terre/asphalte. Allocation de poids différente (habituellement 6-10 tonnes) et tarif de dépassement par tonne différent — typiquement plus économique."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/dumpster-weight-limits",
+    "copy": "Guide · limites de poids · 6 min de lecture\n# Limites de poids — tonnage, frais de dépassement, classification débris lourds.\nUne benne 10 verges contient 10 verges cubes en volume mais seulement 2 tonnes en poids. Le matériau lourd atteint le poids d'abord. Voici les maths par taille, comment repérer quand votre chantier est à risque de dépassement, et la classification débris lourds qui règle ça.\nChaque benne à rouleaux a deux plafonds : un plafond de volume (ce qui rentre) et un plafond de poids (ce que le camion peut transporter légalement). Le tarif de location inclus couvre les deux jusqu'à une limite. Dépasser l'une ou l'autre déclenche des frais.\nCe guide marche le côté poids spécifiquement — ce que chaque taille inclut, ce qui déclenche le dépassement, et la classification débris lourds qu'on utilise pour les chantiers chargés en béton. Pour le côté volume, voir notre guide des tailles.\n## Poids inclus par taille\nTaille\nVolume\nPoids inclus\nTaux dépassement (CAD)\n10 verges\n10 verges cubes\n2 tonnes (4 000 lb)\n80-100 $/tonne\n14 verges\n14 verges cubes\n2 tonnes (4 000 lb)\n80-100 $/tonne\n20 verges\n20 verges cubes\n3 tonnes (6 000 lb)\n90-110 $/tonne\n30 verges\n30 verges cubes\n4 tonnes (8 000 lb)\n100-120 $/tonne\n40 verges\n40 verges cubes\n5 tonnes (10 000 lb)\n110-130 $/tonne\n## Poids des matériaux — l'aide-mémoire\nPour déterminer si votre chantier atteindra le plafond de poids, estimez combien de verges cubes de chaque matériau vous aurez. Puis multipliez par le poids par verge :\nMatériau\nPoids par verge cube\nLa benne atteint son plafond à...\nBéton (cassé)\n2 500 lb\n10v : 1,6 verge · 20v : 2,4 verges\nBrique\n2 800 lb\n10v : 1,4 verge · 20v : 2,1 verges\nAsphalte\n2 400 lb\n10v : 1,7 verge · 20v : 2,5 verges\nTerre/sol\n2 000 lb\n10v : 2 verges · 20v : 3 verges\nBardeau d'asphalte\n600 lb\n10v : 6,6 verges · 20v : 10 verges\nGypse\n500 lb\n10v : 8 verges · 20v : 12 verges\nBois d'œuvre (mixte)\n400 lb\n10v : 10 verges (limite volume)\nDébris rénovation mixtes\n350 lb\nlimite volume dans toutes les tailles\nMeubles/carton\n150 lb\nlimite volume dans toutes les tailles\n## Quand le poids importe (et quand non)\nPour environ 80 % des chantiers résidentiels — rénovations de cuisine, nettoyages de sous-sol, nettoyages de succession, évacuation de mobilier — le poids n'est pas la limite contraignante. Vous remplirez le volume de la benne avant d'approcher le plafond de poids.\nLe poids devient la limite contraignante quand le chantier implique :\n- Démolition de béton, brique ou pierre (déposition d'entrée, démolition de patio)\n- Démolition d'asphalte\n- Rénovation de toit (bardeau modéré, mais toit multi-couches s'additionne)\n- Excavation ou retrait de terre\n- Débris construction mixtes où matériau lourd est plus du tiers de la charge\n## La classification débris lourds\nSi votre chantier est principalement béton, brique, asphalte ou terre, la tarification standard de benne mixte ne fonctionne pas. Vous atteindriez le plafond de poids avant de remplir la benne, et le dépassement par tonne sur une petite benne s'additionne vite.\nPour ces chantiers, on utilise une classification débris lourds — même benne physique, allocation poids et tarif par tonne différents :\n- 10 verges débris lourds : inclut 6 tonnes (vs 2 tonnes standard)\n- 14 verges débris lourds : inclut 8 tonnes (vs 2 tonnes standard)\n- 20 verges débris lourds : inclut 10 tonnes (vs 3 tonnes standard)\nLes bennes débris lourds sont légèrement plus chères au de base (80-150 $ de plus selon taille et ville) mais le tarif par tonne au-dessus est plus bas car on va directement à un site spécialisé de disposition du béton.\nPour utiliser ça, mentionnez « béton », « brique » ou « débris lourds » à la réservation.\n## Comment le pesage se fait vraiment\nChaque camion à rouleaux passe sur une balance certifiée au site de transfert à chaque voyage :\n- Passage vide : camion plus benne vide pesé avant la collecte\n- Passage plein : camion plus benne pleine pesé après la collecte, avant le déchargement\n- Différence = poids de la charge, enregistré sur un bon de pesée\nLe bon de pesée est vérifiable — tout client peut demander une copie du sien après la collecte.\n## Réduire la chance de dépassement\n- Classifiez correctement à la réservation. Si vous savez que c'est principalement du béton, demandez débris lourds.\n- Ne dépassez pas le bord supérieur. Toute charge au-dessus du bord (« heaped ») est techniquement illégale à transporter et nous devons la niveler avant le départ.\n- Estimez verges cubes d'abord, poids ensuite. Si les maths de volume disent que vous serez au-dessus de la capacité, montez de taille avant de vous inquiéter du poids.\n- Séparez le carton pour recyclage. Le carton est léger mais volumineux — le garder hors de la benne libère du volume pour les débris plus lourds.\n- Prenez des photos pendant le chargement. En cas de différend de facturation, les photos aident.\nToujours pas sûr de la taille ou du poids pour votre chantier spécifique ? Notre page de soumission a un chat de répartition — décrivez le chantier en une phrase et on le dimensionne correctement. Livraison le jour même.\nFAQ\n## Questions fréquentes.\nQ. Combien une benne 10 verges peut-elle contenir en poids ?\nUne 10 verges résidentielle standard inclut 2 tonnes (4 000 lb) de poids dans la location de base. Les débris lourds (béton, brique, terre) atteignent cette limite avant la limite de volume — typiquement à environ 1,5 verge plein.\nQ. Quel est le frais de dépassement ?\nLa plupart des villes québécoises chargent 80-120 $ par tonne additionnelle. Le taux exact dépend des frais d'enfouissement locaux du site de transfert.\nQ. Comment savoir si je serai au-dessus de la limite ?\nLes matériaux lourds (béton, asphalte, brique, terre, bardeau) atteignent le poids d'abord. Si votre chantier est principalement ces matériaux, mentionnez-le à la réservation.\nQ. Pesez-vous chaque charge ?\nOui. Chaque benne est pesée au site de transfert sur le passage vide et le passage plein. La différence est le poids de la charge.\nQ. Puis-je éviter le dépassement en retirant des débris avant la collecte ?\nOui. Si vous réalisez que la benne est trop lourde, vous pouvez en enlever (avisez la répartition).\nQ. Qu'est-ce que la classification débris lourds ?\nUne benne débris lourds est la même benne physique mais classifiée à la réservation pour béton/brique/terre/asphalte. Allocation de poids différente (habituellement 6-10 tonnes) et tarif de dépassement par tonne différent — typiquement plus économique.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "/fr/guides-conteneurs/tailles-conteneur",
+        "text": "guide des tailles"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "page de soumission"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Conteneur roll-off orange chargé de débris de démolition — plafond de poids",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=3840&q=75",
+        "original": "/images/guides/demolition-loaded-1.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Taille",
+            "Volume",
+            "Poids inclus",
+            "Taux dépassement (CAD)"
+          ],
+          [
+            "10 verges",
+            "10 verges cubes",
+            "2 tonnes (4 000 lb)",
+            "80-100 $/tonne"
+          ],
+          [
+            "14 verges",
+            "14 verges cubes",
+            "2 tonnes (4 000 lb)",
+            "80-100 $/tonne"
+          ],
+          [
+            "20 verges",
+            "20 verges cubes",
+            "3 tonnes (6 000 lb)",
+            "90-110 $/tonne"
+          ],
+          [
+            "30 verges",
+            "30 verges cubes",
+            "4 tonnes (8 000 lb)",
+            "100-120 $/tonne"
+          ],
+          [
+            "40 verges",
+            "40 verges cubes",
+            "5 tonnes (10 000 lb)",
+            "110-130 $/tonne"
+          ]
+        ],
+        "caption": ""
+      },
+      {
+        "rows": [
+          [
+            "Matériau",
+            "Poids par verge cube",
+            "La benne atteint son plafond à..."
+          ],
+          [
+            "Béton (cassé)",
+            "2 500 lb",
+            "10v : 1,6 verge · 20v : 2,4 verges"
+          ],
+          [
+            "Brique",
+            "2 800 lb",
+            "10v : 1,4 verge · 20v : 2,1 verges"
+          ],
+          [
+            "Asphalte",
+            "2 400 lb",
+            "10v : 1,7 verge · 20v : 2,5 verges"
+          ],
+          [
+            "Terre/sol",
+            "2 000 lb",
+            "10v : 2 verges · 20v : 3 verges"
+          ],
+          [
+            "Bardeau d'asphalte",
+            "600 lb",
+            "10v : 6,6 verges · 20v : 10 verges"
+          ],
+          [
+            "Gypse",
+            "500 lb",
+            "10v : 8 verges · 20v : 12 verges"
+          ],
+          [
+            "Bois d'œuvre (mixte)",
+            "400 lb",
+            "10v : 10 verges (limite volume)"
+          ],
+          [
+            "Débris rénovation mixtes",
+            "350 lb",
+            "limite volume dans toutes les tailles"
+          ],
+          [
+            "Meubles/carton",
+            "150 lb",
+            "limite volume dans toutes les tailles"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Combien une benne 10 verges peut-elle contenir en poids ?",
+        "answer": "Une 10 verges résidentielle standard inclut 2 tonnes (4 000 lb) de poids dans la location de base. Les débris lourds (béton, brique, terre) atteignent cette limite avant la limite de volume — typiquement à environ 1,5 verge plein.",
+        "source": "details"
+      },
+      {
+        "question": "Quel est le frais de dépassement ?",
+        "answer": "La plupart des villes québécoises chargent 80-120 $ par tonne additionnelle. Le taux exact dépend des frais d'enfouissement locaux du site de transfert.",
+        "source": "details"
+      },
+      {
+        "question": "Comment savoir si je serai au-dessus de la limite ?",
+        "answer": "Les matériaux lourds (béton, asphalte, brique, terre, bardeau) atteignent le poids d'abord. Si votre chantier est principalement ces matériaux, mentionnez-le à la réservation.",
+        "source": "details"
+      },
+      {
+        "question": "Pesez-vous chaque charge ?",
+        "answer": "Oui. Chaque benne est pesée au site de transfert sur le passage vide et le passage plein. La différence est le poids de la charge.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je éviter le dépassement en retirant des débris avant la collecte ?",
+        "answer": "Oui. Si vous réalisez que la benne est trop lourde, vous pouvez en enlever (avisez la répartition).",
+        "source": "details"
+      },
+      {
+        "question": "Qu'est-ce que la classification débris lourds ?",
+        "answer": "Une benne débris lourds est la même benne physique mais classifiée à la réservation pour béton/brique/terre/asphalte. Allocation de poids différente (habituellement 6-10 tonnes) et tarif de dépassement par tonne différent — typiquement plus économique.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs/permis-conteneur",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/permis-conteneur/index.html",
+    "seo": {
+      "title": "Permis de Conteneur au Québec — Quand & Combien Ça Coûte | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Entrée privée ou rue ? Au Québec, seuls les conteneurs placés sur la voie publique exigent un permis. Coûts et procédure pour Montréal, Québec, Laval."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Permis de Conteneur au Québec — Quand & Combien Ça Coûte | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Entrée privée ou rue ? Au Québec, seuls les conteneurs placés sur la voie publique exigent un permis. Coûts et procédure pour Montréal, Québec, Laval."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Permis de Conteneur au Québec — Quand & Combien Ça Coûte | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Entrée privée ou rue ? Au Québec, seuls les conteneurs placés sur la voie publique exigent un permis. Coûts et procédure pour Montréal, Québec, Laval."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-permit-rules",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-permit-rules"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Permis de conteneur au Québec — quand vous en avez besoin, combien ça coûte."
+        },
+        {
+          "level": 2,
+          "text": "Le test entrée-contre-rue"
+        },
+        {
+          "level": 2,
+          "text": "Par ville — coûts et procédures de permis"
+        },
+        {
+          "level": 3,
+          "text": "Montréal"
+        },
+        {
+          "level": 3,
+          "text": "Ville de Québec"
+        },
+        {
+          "level": 3,
+          "text": "Laval"
+        },
+        {
+          "level": 3,
+          "text": "Gatineau"
+        },
+        {
+          "level": 3,
+          "text": "Sherbrooke, Trois-Rivières, Saguenay, Lévis, Longueuil, Terrebonne"
+        },
+        {
+          "level": 3,
+          "text": "Villes plus petites"
+        },
+        {
+          "level": 2,
+          "text": "Ce qui va sur l'application de permis"
+        },
+        {
+          "level": 2,
+          "text": "Pièges communs"
+        },
+        {
+          "level": 2,
+          "text": "Si la ville refuse"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Permis de conteneur au Québec — quand vous en avez besoin, combien ça coûte.",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Ai-je besoin d'un permis pour une benne dans mon entrée ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Une benne placée entièrement sur votre propriété privée — entrée, gazon ou cour arrière — n'exige pas de permis au Québec ni au Canada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de temps pour obtenir un permis ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les permis en ligne dans la plupart des villes québécoises sont émis le jour même ou en 2-3 jours ouvrables. Les municipalités plus petites peuvent prendre 5-7 jours."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qui obtient le permis — moi ou la compagnie ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le propriétaire ou l'entrepreneur est typiquement responsable du permis, pas la compagnie de bennes. Nous pouvons conseiller et fournir les dimensions, mais le propriétaire fait la demande."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Que se passe-t-il sans permis quand requis ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La ville peut émettre une amende (150-500 $), exiger le déplacement immédiat de la benne, et possiblement la saisir à vos frais."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Une benne peut-elle bloquer le trottoir ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Même avec permis, la benne ne peut bloquer un trottoir ou une borne-fontaine. Si votre seule option de rue bloque l'accès piéton, vous pouvez avoir besoin d'un permis de fermeture de trottoir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il des restrictions horaires ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Certaines villes (notamment Montréal centre-ville) restreignent les bennes de rue en zones commerciales pendant la nuit. Les zones résidentielles n'ont typiquement pas de restriction."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/dumpster-permit-rules",
+    "copy": "Guide · permis de conteneur · 6 min de lecture\n# Permis de conteneur au Québec — quand vous en avez besoin, combien ça coûte.\nLa règle est simple : entrée non, rue oui. Les complications viennent des détails — coût, délai, ce que la ville veut voir. Voici la décomposition par ville pour les grandes métropoles québécoises.\nÀ travers le Canada, la règle de permis pour les bennes à rouleaux est la même : si la benne se trouve sur votre propriété privée (entrée, gazon ou cour arrière), aucun permis n'est requis. Si elle se trouve sur une rue publique, un boulevard ou un trottoir, vous avez besoin d'un permis de la ville.\nEnviron 75 % de nos livraisons Wastebins.ca au Québec sont des placements en entrée privée — pas de permis. Les 25 % restants sont des placements de rue, principalement condos du centre-ville, jumelés sans espace d'entrée, et sites commerciaux.\n## Le test entrée-contre-rue\nDemandez-vous : où la benne touchera-t-elle physiquement le sol ?\n- Sur votre entrée, même partiellement. Pas de permis requis.\n- Sur le boulevard (la bande entre trottoir et bordure). Permis requis. Le boulevard est terrain de la ville partout au Québec.\n- Sur la rue (contre la bordure). Permis requis, souvent avec cônes additionnels et affichage de signalisation.\n- Sur un trottoir. Généralement pas permis dans la plupart des villes même avec permis.\n## Par ville — coûts et procédures de permis\n### Montréal\nMontréal est la plus généreuse des grandes métropoles : les permis résidentiels jusqu'à 7 jours sont gratuits dans la plupart des arrondissements. Au-delà de 7 jours, un frais journalier s'applique (typiquement 20-50 $ selon l'arrondissement). Les demandes passent par votre bureau d'arrondissement spécifique — voir le site de la Ville de Montréal pour les formulaires. Plateau-Mont-Royal, Verdun et Rosemont ont chacun leur portail.\n### Ville de Québec\nQuébec exige un permis d'occupation du domaine public : environ 75-150 $ selon la durée. Les demandes passent par ville.quebec.qc.ca. Allouez 3-5 jours ouvrables pour le traitement. Le Vieux-Québec a des règles supplémentaires de patrimoine — vérifiez avant de réserver.\n### Laval\nLaval applique un permis d'encombrement de la voie publique : 30-50 $ par période, application en ligne. Approbation typique en 2-3 jours.\n### Gatineau\nGatineau (côté Outaouais) opère son propre processus séparé d'Ottawa : 40-60 $ + frais journalier. Les zones du Vieux-Hull ont des restrictions additionnelles.\n### Sherbrooke, Trois-Rivières, Saguenay, Lévis, Longueuil, Terrebonne\nCes métropoles moyennes opèrent toutes des systèmes similaires : 30-75 $ permis de base, application en ligne ou en personne au bureau municipal, approbation 1-3 jours. Coûts spécifiques peuvent être confirmés au téléphone avec votre bureau municipal.\n### Villes plus petites\nPour les villes sous 100 000 habitants, le processus de permis se fait souvent en personne au bureau municipal ou aux travaux publics. Les coûts sont habituellement plus bas (15-50 $) mais le délai peut être plus long (5-10 jours).\n## Ce qui va sur l'application de permis\nLa plupart des villes demandent :\n- Dimensions de la benne (longueur, largeur, hauteur) — nous les fournissons à la réservation\n- Adresse exacte et croquis montrant le placement\n- Dates de début et fin de la location\n- Coordonnées du propriétaire ou entrepreneur\n- Certificat d'assurance (permis commerciaux seulement — Wastebins.ca le fournit sur demande)\n## Pièges communs\n- Affiches de stationnement interdit. Si la benne prend une place de stationnement, certaines villes exigent l'affichage de signes temporaires 24-72 heures à l'avance.\n- Lignes de transport en commun. Montréal restreint les bennes de rue sur les lignes de bus et tramway.\n- Pistes cyclables. Montréal prohibe les bennes de rue qui bloquent les pistes cyclables peintes ou protégées.\n- Bornes-fontaines. Chaque ville exige un dégagement minimum de 3 mètres.\n- Couvert d'arbres. Certaines villes veulent la benne loin des arbres matures.\n## Si la ville refuse\nParfois la ville refuse le permis — habituellement parce que l'emplacement bloque les angles de vision, une piste cyclable, une borne-fontaine, ou des travaux planifiés. Options si ça arrive :\n- Déplacer la benne à l'entrée. Si faisable, on peut repositionner pendant la location.\n- Mettre en scène chez un voisin. Un voisin amical avec espace d'entrée peut héberger la benne.\n- Passer au service de collecte d'encombrants. Pour petits chantiers, une équipe qui prend tout en une visite peut être moins chère. Voir notre guide conteneur vs collecte d'encombrants.\nBesoin d'aide avec les maths de permis dans votre ville ? Nos pages de villes ont les prix locaux et détails de dépôt. Ou obtenez simplement une soumission.\nFAQ\n## Questions fréquentes.\nQ. Ai-je besoin d'un permis pour une benne dans mon entrée ?\nNon. Une benne placée entièrement sur votre propriété privée — entrée, gazon ou cour arrière — n'exige pas de permis au Québec ni au Canada.\nQ. Combien de temps pour obtenir un permis ?\nLes permis en ligne dans la plupart des villes québécoises sont émis le jour même ou en 2-3 jours ouvrables. Les municipalités plus petites peuvent prendre 5-7 jours.\nQ. Qui obtient le permis — moi ou la compagnie ?\nLe propriétaire ou l'entrepreneur est typiquement responsable du permis, pas la compagnie de bennes. Nous pouvons conseiller et fournir les dimensions, mais le propriétaire fait la demande.\nQ. Que se passe-t-il sans permis quand requis ?\nLa ville peut émettre une amende (150-500 $), exiger le déplacement immédiat de la benne, et possiblement la saisir à vos frais.\nQ. Une benne peut-elle bloquer le trottoir ?\nNon. Même avec permis, la benne ne peut bloquer un trottoir ou une borne-fontaine. Si votre seule option de rue bloque l'accès piéton, vous pouvez avoir besoin d'un permis de fermeture de trottoir.\nQ. Y a-t-il des restrictions horaires ?\nCertaines villes (notamment Montréal centre-ville) restreignent les bennes de rue en zones commerciales pendant la nuit. Les zones résidentielles n'ont typiquement pas de restriction.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "https://www.ville.quebec.qc.ca/",
+        "text": "ville.quebec.qc.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "/fr/location-conteneur-vs-collecte-rebuts",
+        "text": "guide conteneur vs collecte d'encombrants"
+      },
+      {
+        "href": "/fr/villes",
+        "text": "pages de villes"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "soumission"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Conteneur de débris débordant sur une rue urbaine — contexte de permis",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=3840&q=75",
+        "original": "/images/guides/street-urban-3.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Ai-je besoin d'un permis pour une benne dans mon entrée ?",
+        "answer": "Non. Une benne placée entièrement sur votre propriété privée — entrée, gazon ou cour arrière — n'exige pas de permis au Québec ni au Canada.",
+        "source": "details"
+      },
+      {
+        "question": "Combien de temps pour obtenir un permis ?",
+        "answer": "Les permis en ligne dans la plupart des villes québécoises sont émis le jour même ou en 2-3 jours ouvrables. Les municipalités plus petites peuvent prendre 5-7 jours.",
+        "source": "details"
+      },
+      {
+        "question": "Qui obtient le permis — moi ou la compagnie ?",
+        "answer": "Le propriétaire ou l'entrepreneur est typiquement responsable du permis, pas la compagnie de bennes. Nous pouvons conseiller et fournir les dimensions, mais le propriétaire fait la demande.",
+        "source": "details"
+      },
+      {
+        "question": "Que se passe-t-il sans permis quand requis ?",
+        "answer": "La ville peut émettre une amende (150-500 $), exiger le déplacement immédiat de la benne, et possiblement la saisir à vos frais.",
+        "source": "details"
+      },
+      {
+        "question": "Une benne peut-elle bloquer le trottoir ?",
+        "answer": "Non. Même avec permis, la benne ne peut bloquer un trottoir ou une borne-fontaine. Si votre seule option de rue bloque l'accès piéton, vous pouvez avoir besoin d'un permis de fermeture de trottoir.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il des restrictions horaires ?",
+        "answer": "Certaines villes (notamment Montréal centre-ville) restreignent les bennes de rue en zones commerciales pendant la nuit. Les zones résidentielles n'ont typiquement pas de restriction.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs/prix-location-conteneur",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/prix-location-conteneur/index.html",
+    "seo": {
+      "title": "Prix location conteneur Québec | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Prix transparents de location de conteneurs au Québec. Coûts réels en CAD pour bennes 10/14/20/30 verges, ce qui est inclus, frais de dépassement."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Prix location conteneur Québec | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Prix transparents de location de conteneurs au Québec. Coûts réels en CAD pour bennes 10/14/20/30 verges, ce qui est inclus, frais de dépassement."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Prix location conteneur Québec | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Prix transparents de location de conteneurs au Québec. Coûts réels en CAD pour bennes 10/14/20/30 verges, ce qui est inclus, frais de dépassement."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-rental-cost",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-rental-cost"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Prix de location de conteneur au Québec — ce que vous paierez vraiment (2026)."
+        },
+        {
+          "level": 2,
+          "text": "Les tarifs de base par taille"
+        },
+        {
+          "level": 2,
+          "text": "Ce qui est inclus"
+        },
+        {
+          "level": 2,
+          "text": "Ce qui n'est pas inclus (et combien ça coûte)"
+        },
+        {
+          "level": 3,
+          "text": "Dépassement de poids"
+        },
+        {
+          "level": 3,
+          "text": "Prolongation de location"
+        },
+        {
+          "level": 3,
+          "text": "Articles interdits"
+        },
+        {
+          "level": 3,
+          "text": "Permis, si requis"
+        },
+        {
+          "level": 2,
+          "text": "Pourquoi le même format coûte plus cher à Québec qu'à Montréal"
+        },
+        {
+          "level": 2,
+          "text": "Où vous pouvez vraiment épargner"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Prix de location de conteneur au Québec — ce que vous paierez vraiment (2026).",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Combien coûte une location de conteneur au Québec ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une benne de 10 verges commence à 349 $ CAD pour une location de 7 jours. Une 14 verges coûte 409 $ – 599 $, une 20 verges 519 $ – 729 $. Les prix varient selon les frais d'enfouissement municipaux."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il un dépôt ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aucun dépôt n'est requis chez Wastebins.ca. Nous ne pré-autorisons pas votre carte. Le paiement se fait à la livraison ou à la collecte, à votre choix."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quels sont les frais cachés à surveiller ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Trois : (1) dépassement de poids — typiquement 80-120 $/tonne au-delà du poids inclus; (2) articles interdits — peinture, fluide réfrigérant, ajoute 50-200 $ de frais spéciaux; (3) prolongation de location — 25-45 $/jour après le 7e jour."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Le permis est-il inclus ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Un permis n'est requis que si la benne se trouve sur la voie publique. Les permis ne sont pas inclus et coûtent typiquement 20-150 $ selon la ville. Une benne dans votre entrée privée n'exige jamais de permis."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment vous comparez aux compétiteurs ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Typiquement 10-15 % sous les chaînes nationales franchisées car nous opérons nos propres camions et dépôts — pas de marge de courtier. Pour comptes commerciaux et entrepreneurs avec 10+ locations annuelles, prix personnalisés."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il des rabais ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Tarification entrepreneur à partir de 10+ locations annuelles. Gestionnaires d'immeubles : tarification volume à partir de 5+ conteneurs commerciaux. Rabais aînés et militaire disponibles — appelez la répartition."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/dumpster-rental-cost",
+    "copy": "Guide · prix de location · 9 min de lecture\n# Prix de location de conteneur au Québec — ce que vous paierez vraiment (2026).\nLe tarif de base est un chiffre. La facture totale dépend de la taille, du poids, des jours, de la distance, et de ce qui finit dans la benne. Voici les maths honnêtes, avec les lignes que les chaînes n'impriment pas sur leur page d'accueil.\nÀ travers le Canada en 2026, une location de conteneur sur 7 jours varie de 349 $ CAD pour une 10 verges à 1 149 $ pour une 40 verges dans les métropoles aux frais d'enfouissement les plus élevés. Le prix dépend de trois facteurs : la taille de la benne, la distance de notre dépôt le plus proche, et les frais municipaux d'enfouissement.\nCe guide décompose la structure complète des coûts — le tarif de base, ce qui est inclus, ce qui déclenche des suppléments, et où vous pouvez épargner sans couper les coins. Pour les prix dans votre ville spécifique, visitez nos pages de villes.\n## Les tarifs de base par taille\nTaille\nPlage nationale (CAD)\nPoids inclus\nJours inclus\n10 verges\n349 $ – 479 $\n2 tonnes\n7 jours\n14 verges\n409 $ – 599 $\n2 tonnes\n7 jours\n20 verges\n519 $ – 729 $\n3 tonnes\n7 jours\n30 verges\n619 $ – 899 $\n4 tonnes\n7 jours\n40 verges\n749 $ – 1 149 $\n5 tonnes\n7 jours\n## Ce qui est inclus\n- Livraison à votre adresse. Le jour même si réservé avant 11h heure locale.\n- Période de location de 7 jours. Standard pour toutes les tailles.\n- Jusqu'à la limite de poids incluse. Tout ce qui rentre dans le volume et reste sous le plafond.\n- Collecte à la fin de la location. Pas de second frais de livraison.\n- Disposition à un site de transfert licencié. Pas de frais d'enfouissement cachés.\n## Ce qui n'est pas inclus (et combien ça coûte)\n### Dépassement de poids\nChaque taille a un plafond de poids inclus. Le dépasser coûte 80-120 $ par tonne additionnelle, selon les frais d'enfouissement de la ville. Les matériaux lourds — béton, asphalte, terre, bardeau — sont les coupables habituels.\n### Prolongation de location\nAprès les 7 jours inclus, les prolongations coûtent :\n- 10 verges, 14 verges : 25 $/jour\n- 20 verges : 30 $/jour\n- 30 verges : 40 $/jour\n- 40 verges : 45 $/jour\n### Articles interdits\nCertains articles ne peuvent légalement aller dans une benne car ils doivent être traités via d'autres filières. S'ils se retrouvent dans notre benne, nous facturons des frais de manipulation spéciale :\n- Déchets dangereux (peinture, solvants, huile à moteur) : 50-150 $\n- Frigos ou congélateurs avec réfrigérant : 80-120 $ par unité\n- Pneus : 20-30 $ chacun\n- Batteries plomb-acide ou lithium : 15-40 $ chacune\n- Amiante ou matériaux contaminés : conteneur séparé licencié requis\nPour la liste complète des articles interdits et où les déposer correctement, voir notre guide quoi mettre dans un conteneur.\n### Permis, si requis\nSi la benne se trouve sur une rue publique ou un boulevard, vous aurez besoin d'un permis. Au Québec, les processus varient par ville :\n- Montréal : gratuit pour résidentiel jusqu'à 7 jours dans la plupart des arrondissements, frais journalier ensuite\n- Québec : 50-75 $ application + per-day\n- Laval : 30-50 $ par période\n- Gatineau : 40-60 $ + frais journalier\nUne benne dans votre entrée privée n'exige jamais de permis. Notre guide permis de conteneur couvre les grandes villes québécoises en détail.\n## Pourquoi le même format coûte plus cher à Québec qu'à Montréal\nTrois facteurs créent l'écart de prix entre villes :\n- Frais d'enfouissement. Chaque charge va à un site de transfert qui charge à la tonne. Ces frais varient de 90 $/tonne à 145 $/tonne selon la région.\n- Distance de notre dépôt. Un camion qui fait 200 km aller-retour coûte plus qu'un qui fait 30 km. Les villes en bordure de notre zone de service portent un ajustement transport de 40-80 $.\n- Main-d'œuvre et carburant locaux. Salaires et carburant coûtent plus dans certaines régions.\n## Où vous pouvez vraiment épargner\n- Dimensionnez correctement. Monter d'une taille coûte 80-150 $; trop petit et louer deux fois coûte 400 $+. Si vous hésitez, montez.\n- Réservez en milieu de semaine. Certains dépôts priorisent les locations mardi-jeudi avec rabais.\n- Tarification volume entrepreneur. 10+ locations annuelles → 12-18 % de rabais.\n- Achetez au lieu de louer. Pour entrepreneurs avec 12+ locations/an, la math bascule souvent vers l'achat. Voir notre calculateur location vs achat.\n- Combinez avec service commercial. Restaurants et condos économisent 10-15 % en combinant collecte commerciale et location ponctuelle sur le même compte.\nPour une soumission instantanée dans votre ville sans carte requise, visitez notre page de soumission. La répartition bilingue peut aussi aider à dimensionner et chiffrer par téléphone — livraison le jour même.\nFAQ\n## Questions fréquentes.\nQ. Combien coûte une location de conteneur au Québec ?\nUne benne de 10 verges commence à 349 $ CAD pour une location de 7 jours. Une 14 verges coûte 409 $ – 599 $, une 20 verges 519 $ – 729 $. Les prix varient selon les frais d'enfouissement municipaux.\nQ. Y a-t-il un dépôt ?\nAucun dépôt n'est requis chez Wastebins.ca. Nous ne pré-autorisons pas votre carte. Le paiement se fait à la livraison ou à la collecte, à votre choix.\nQ. Quels sont les frais cachés à surveiller ?\nTrois : (1) dépassement de poids — typiquement 80-120 $/tonne au-delà du poids inclus; (2) articles interdits — peinture, fluide réfrigérant, ajoute 50-200 $ de frais spéciaux; (3) prolongation de location — 25-45 $/jour après le 7e jour.\nQ. Le permis est-il inclus ?\nUn permis n'est requis que si la benne se trouve sur la voie publique. Les permis ne sont pas inclus et coûtent typiquement 20-150 $ selon la ville. Une benne dans votre entrée privée n'exige jamais de permis.\nQ. Comment vous comparez aux compétiteurs ?\nTypiquement 10-15 % sous les chaînes nationales franchisées car nous opérons nos propres camions et dépôts — pas de marge de courtier. Pour comptes commerciaux et entrepreneurs avec 10+ locations annuelles, prix personnalisés.\nQ. Y a-t-il des rabais ?\nOui. Tarification entrepreneur à partir de 10+ locations annuelles. Gestionnaires d'immeubles : tarification volume à partir de 5+ conteneurs commerciaux. Rabais aînés et militaire disponibles — appelez la répartition.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "/fr/villes",
+        "text": "pages de villes"
+      },
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "guide quoi mettre dans un conteneur"
+      },
+      {
+        "href": "/fr/guides-conteneurs/permis-conteneur",
+        "text": "guide permis de conteneur"
+      },
+      {
+        "href": "/fr/location-vs-achat-conteneur",
+        "text": "calculateur location vs achat"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "page de soumission"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Conteneur roll-off bleu dans une cour résidentielle canadienne — exemple de prix Wastebins.ca",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=3840&q=75",
+        "original": "/images/guides/residential-driveway-1.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Taille",
+            "Plage nationale (CAD)",
+            "Poids inclus",
+            "Jours inclus"
+          ],
+          [
+            "10 verges",
+            "349 $ – 479 $",
+            "2 tonnes",
+            "7 jours"
+          ],
+          [
+            "14 verges",
+            "409 $ – 599 $",
+            "2 tonnes",
+            "7 jours"
+          ],
+          [
+            "20 verges",
+            "519 $ – 729 $",
+            "3 tonnes",
+            "7 jours"
+          ],
+          [
+            "30 verges",
+            "619 $ – 899 $",
+            "4 tonnes",
+            "7 jours"
+          ],
+          [
+            "40 verges",
+            "749 $ – 1 149 $",
+            "5 tonnes",
+            "7 jours"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Combien coûte une location de conteneur au Québec ?",
+        "answer": "Une benne de 10 verges commence à 349 $ CAD pour une location de 7 jours. Une 14 verges coûte 409 $ – 599 $, une 20 verges 519 $ – 729 $. Les prix varient selon les frais d'enfouissement municipaux.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il un dépôt ?",
+        "answer": "Aucun dépôt n'est requis chez Wastebins.ca. Nous ne pré-autorisons pas votre carte. Le paiement se fait à la livraison ou à la collecte, à votre choix.",
+        "source": "details"
+      },
+      {
+        "question": "Quels sont les frais cachés à surveiller ?",
+        "answer": "Trois : (1) dépassement de poids — typiquement 80-120 $/tonne au-delà du poids inclus; (2) articles interdits — peinture, fluide réfrigérant, ajoute 50-200 $ de frais spéciaux; (3) prolongation de location — 25-45 $/jour après le 7e jour.",
+        "source": "details"
+      },
+      {
+        "question": "Le permis est-il inclus ?",
+        "answer": "Un permis n'est requis que si la benne se trouve sur la voie publique. Les permis ne sont pas inclus et coûtent typiquement 20-150 $ selon la ville. Une benne dans votre entrée privée n'exige jamais de permis.",
+        "source": "details"
+      },
+      {
+        "question": "Comment vous comparez aux compétiteurs ?",
+        "answer": "Typiquement 10-15 % sous les chaînes nationales franchisées car nous opérons nos propres camions et dépôts — pas de marge de courtier. Pour comptes commerciaux et entrepreneurs avec 10+ locations annuelles, prix personnalisés.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il des rabais ?",
+        "answer": "Oui. Tarification entrepreneur à partir de 10+ locations annuelles. Gestionnaires d'immeubles : tarification volume à partir de 5+ conteneurs commerciaux. Rabais aînés et militaire disponibles — appelez la répartition.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs/quoi-mettre",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/quoi-mettre/index.html",
+    "seo": {
+      "title": "Quoi Mettre dans un Conteneur — Guide Complet (Canada) | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "La plupart des débris de rénovation sont acceptés. Quelques articles doivent passer par les filières spécialisées. La liste complète plus où aller."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Quoi Mettre dans un Conteneur — Guide Complet (Canada) | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "La plupart des débris de rénovation sont acceptés. Quelques articles doivent passer par les filières spécialisées. La liste complète plus où aller."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Quoi Mettre dans un Conteneur — Guide Complet (Canada) | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "La plupart des débris de rénovation sont acceptés. Quelques articles doivent passer par les filières spécialisées. La liste complète plus où aller."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/what-goes-in-a-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre",
+        "x-default": "https://wastebins.ca/guides/what-goes-in-a-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Quoi mettre dans un conteneur — le guide complet de disposition au Canada."
+        },
+        {
+          "level": 2,
+          "text": "Ce que vous POUVEZ mettre (la liste standard)"
+        },
+        {
+          "level": 2,
+          "text": "Ce que vous NE POUVEZ PAS mettre (et où ça va)"
+        },
+        {
+          "level": 3,
+          "text": "Déchets dangereux"
+        },
+        {
+          "level": 3,
+          "text": "Réfrigérants (frigos, congélateurs, climatiseurs)"
+        },
+        {
+          "level": 3,
+          "text": "Pneus"
+        },
+        {
+          "level": 3,
+          "text": "Batteries"
+        },
+        {
+          "level": 3,
+          "text": "Électroniques (déchets électroniques)"
+        },
+        {
+          "level": 2,
+          "text": "Articles qui déclenchent des frais (mais ne sont pas interdits)"
+        },
+        {
+          "level": 2,
+          "text": "Le piège poids contre volume"
+        },
+        {
+          "level": 2,
+          "text": "Charges mixtes — quoi garder séparé"
+        },
+        {
+          "level": 2,
+          "text": "Ressources écocentres et déchets électroniques (Québec)"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Quoi mettre dans un conteneur — le guide complet de disposition au Canada.",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Puis-je mettre un matelas dans une benne ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — les matelas sont acceptés dans les bennes standard partout au Canada, bien que certaines municipalités chargent un petit supplément de recyclage (15-30 $ par matelas)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je mettre des canettes de peinture ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Seulement si la peinture est complètement séchée et le couvercle retiré. La peinture liquide est un déchet dangereux dans chaque province canadienne et déclenche des frais de 50-100 $ si elle finit dans la benne."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je mettre un frigo ou congélateur ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, mais seulement si le réfrigérant a été évacué professionnellement et vous avez la documentation. Sinon nous chargeons 80-120 $ d'évacuation. C'est un travail de 15 minutes pour tout technicien CVC."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Et les déchets de jardin ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Acceptés — gazon, feuilles, branches, terre. Les matériaux lourds comme terre et tourbe atteignent les limites de poids plus vite que celles de volume."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je jeter de l'électronique ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plupart des électroniques (ordis, téléviseurs, moniteurs, imprimantes) NE sont PAS acceptés sous la réglementation québécoise. Ils doivent passer par ARPE-Québec — la plupart sont gratuits."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je mélanger les matériaux ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui pour la plupart des chantiers. Nous acceptons les débris de rénovation mélangés — gypse, bois, planchers, isolant, accessoires et meubles dans la même benne. Les débris lourds (béton, asphalte, brique) devraient être séparés."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/what-goes-in-a-dumpster",
+    "copy": "Guide · quoi mettre · 7 min de lecture\n# Quoi mettre dans un conteneur — le guide complet de disposition au Canada.\nLa plupart des déchets domestiques et de rénovation sont acceptés. Une poignée d'articles doit aller ailleurs à cause des règles environnementales provinciales. Voici la liste complète, avec où apporter ce qui est interdit.\nVersion courte : tout déchet solide non dangereux est accepté dans une benne Wastebins.ca. Cela couvre environ 95 % des débris typiques de rénovation, nettoyage et construction. Les 5 % restants — matières dangereuses, réfrigérants, certains électroniques, pneus, et quelques autres — doivent être routés via les filières spécialisées sous les réglementations provinciales canadiennes.\n## Ce que vous POUVEZ mettre (la liste standard)\n- Débris de rénovation : gypse, plâtre, bois d'œuvre, planchers (tapis, tuile, lamelle, bois franc), accessoires, portes, fenêtres, isolant.\n- Mobilier et articles domestiques : divans, chaises, tables, lits, matelas, commodes, miroirs, lampes, livres, vêtements, jouets.\n- Électros (sans réfrigérant) : cuisinières, lave-vaisselle, laveuses, sécheuses, micro-ondes. Frigos et congélateurs requièrent l'évacuation de réfrigérant.\n- Débris de construction : ossature, sous-plancher, parement, métal de récupération.\n- Béton, brique, maçonnerie (débris lourds) : acceptés, mais devraient être classifiés comme débris lourds à la réservation.\n- Déchets de jardin : branches, feuilles, gazon, broussailles, terre, tourbe, paillis.\n- Bardeaux d'asphalte et rénovation de toit : lourd mais accepté. Une 20 verges standard gère la plupart des rénovations unifamiliales de toit.\n- Carton et emballage : toutes formes, incluant carton ciré.\n- Sacs de poubelles domestiques : déchets standard de cuisine et de ménage.\n## Ce que vous NE POUVEZ PAS mettre (et où ça va)\n### Déchets dangereux\nÀ travers chaque province canadienne, les déchets dangereux doivent aller à un dépôt municipal licencié. Les mettre dans une benne déclenche 50-150 $ de frais. Exemples :\n- Peinture liquide, diluant, solvants, vernis\n- Huile à moteur, fluide de transmission, antigel\n- Essence, diesel, kérosène, propane\n- Produits chimiques de piscine, pesticides, fertilisants\n- Canettes aérosol (pleines ou partiellement utilisées)\n- Médicaments et déchets médicaux\n- Amiante (requiert une benne spécifiquement permise)\nOù l'apporter : la plupart des villes québécoises ont un écocentre gratuit qui accepte les déchets dangereux. Recherchez le nom de votre ville plus « écocentre ».\n### Réfrigérants (frigos, congélateurs, climatiseurs)\nLes frigos, congélateurs, climatiseurs muraux et déshumidificateurs contiennent du réfrigérant qui doit être professionnellement évacué avant disposition. Les règlements environnementaux provinciaux le rendent obligatoire et sujet à amende.\n### Pneus\nLes pneus entiers ne peuvent aller dans une benne sous la plupart des règles provinciales. Au Québec, RECYC-QUÉBEC opère le programme de recyclage de pneus — chaque détaillant et garage accepte les vieux pneus gratuitement ou pour un petit montant (3-5 $ chacun).\n### Batteries\n- Batteries plomb-acide (auto, marine) : tout Canadian Tire et magasin de pièces auto les accepte gratuitement.\n- Batteries lithium-ion (portables, téléphones, outils) : bacs Appel à Recycler dans la plupart des quincailleries.\n- Piles alcalines (AA, AAA domestiques) : aussi Appel à Recycler.\n### Électroniques (déchets électroniques)\nOrdinateurs, téléviseurs, moniteurs, imprimantes, équipement audio, micro-ondes et petits électros sont réglementés sous les programmes provinciaux de gestion des produits électroniques. Toutes les provinces acceptent les déchets électroniques gratuitement aux dépôts désignés :\n- Québec : ARPE-Québec — dépôt aux écocentres municipaux\n- Ontario : CESA — dépôts à la plupart des centres municipaux\n- C-B : Encorp Return-It Electronics — dépôt express chez détaillants participants\n- Toutes provinces : ÉPRA opère dans la plupart des provinces\n## Articles qui déclenchent des frais (mais ne sont pas interdits)\nArticle\nSupplément\nPourquoi\nMatelas\n15-30 $ chacun\nFrais de recyclage au site de transfert\nFrigo/congélateur (sans cert.)\n80-120 $/unité\nÉvacuation de réfrigérant\nPneu\n20-30 $ chacun\nReroutage stewardship pneus\nBéton, brique, terre 1+ verge\nReclassifié débris lourds\nBenne différente et allocation poids\nPeinture liquide ou hazmat\n50-150 $/incident\nManipulation spéciale, dépôt\n## Le piège poids contre volume\nChaque benne a une limite de volume et une limite de poids. Les matériaux lourds atteignent le poids avant le volume :\n- 1 verge cube de béton = 2 500 lb (1,1 tonne)\n- 1 verge cube de bardeaux = 600 lb\n- 1 verge cube de terre = 2 000 lb (1 tonne)\n- 1 verge cube de débris mixtes = 350 lb\n- 1 verge cube de meubles ou carton = 150 lb\nSi vous chargez du béton ou asphalte, une benne 10 verges atteint son plafond de poids à environ 1,5 verge (15 % plein). Pour ces chantiers, demandez la classification débris lourds — même benne physique, allocation poids et prix différents. Voir notre guide des limites de poids pour les maths détaillées.\n## Charges mixtes — quoi garder séparé\n- Débris lourds séparés. Béton pur, brique, asphalte ou terre ne devraient pas être mélangés avec débris légers de rénovation dans la même benne si évitable.\n- Réfrigérants et hazmat JAMAIS. Point.\n- Le carton PEUT se mélanger. Certains locataires séparent le carton pour recyclage. Optionnel, pas requis.\n## Ressources écocentres et déchets électroniques (Québec)\n- ARPE-Québec (électroniques) : recyclermeselectroniques.ca/qc\n- RECYC-QUÉBEC (pneus, peinture) : recyc-quebec.gouv.qc.ca\n- Appel à Recycler (piles) : appelarecycler.ca\nToujours pas sûr si vos matériaux sont compatibles ? Notre équipe de répartition peut vérifier en 30 secondes — appelez ou obtenez une soumission gratuite.\nFAQ\n## Questions fréquentes.\nQ. Puis-je mettre un matelas dans une benne ?\nOui — les matelas sont acceptés dans les bennes standard partout au Canada, bien que certaines municipalités chargent un petit supplément de recyclage (15-30 $ par matelas).\nQ. Puis-je mettre des canettes de peinture ?\nSeulement si la peinture est complètement séchée et le couvercle retiré. La peinture liquide est un déchet dangereux dans chaque province canadienne et déclenche des frais de 50-100 $ si elle finit dans la benne.\nQ. Puis-je mettre un frigo ou congélateur ?\nOui, mais seulement si le réfrigérant a été évacué professionnellement et vous avez la documentation. Sinon nous chargeons 80-120 $ d'évacuation. C'est un travail de 15 minutes pour tout technicien CVC.\nQ. Et les déchets de jardin ?\nAcceptés — gazon, feuilles, branches, terre. Les matériaux lourds comme terre et tourbe atteignent les limites de poids plus vite que celles de volume.\nQ. Puis-je jeter de l'électronique ?\nLa plupart des électroniques (ordis, téléviseurs, moniteurs, imprimantes) NE sont PAS acceptés sous la réglementation québécoise. Ils doivent passer par ARPE-Québec — la plupart sont gratuits.\nQ. Puis-je mélanger les matériaux ?\nOui pour la plupart des chantiers. Nous acceptons les débris de rénovation mélangés — gypse, bois, planchers, isolant, accessoires et meubles dans la même benne. Les débris lourds (béton, asphalte, brique) devraient être séparés.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "/fr/guides-conteneurs/limites-poids",
+        "text": "guide des limites de poids"
+      },
+      {
+        "href": "https://www.recyclermeselectroniques.ca/qc/",
+        "text": "recyclermeselectroniques.ca/qc",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.recyc-quebec.gouv.qc.ca/",
+        "text": "recyc-quebec.gouv.qc.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.appelarecycler.ca/",
+        "text": "appelarecycler.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "soumission gratuite"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Conteneur roll-off vert dans une cour résidentielle — guide des matériaux acceptés",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=3840&q=75",
+        "original": "/images/guides/residential-driveway-2.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Article",
+            "Supplément",
+            "Pourquoi"
+          ],
+          [
+            "Matelas",
+            "15-30 $ chacun",
+            "Frais de recyclage au site de transfert"
+          ],
+          [
+            "Frigo/congélateur (sans cert.)",
+            "80-120 $/unité",
+            "Évacuation de réfrigérant"
+          ],
+          [
+            "Pneu",
+            "20-30 $ chacun",
+            "Reroutage stewardship pneus"
+          ],
+          [
+            "Béton, brique, terre 1+ verge",
+            "Reclassifié débris lourds",
+            "Benne différente et allocation poids"
+          ],
+          [
+            "Peinture liquide ou hazmat",
+            "50-150 $/incident",
+            "Manipulation spéciale, dépôt"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Puis-je mettre un matelas dans une benne ?",
+        "answer": "Oui — les matelas sont acceptés dans les bennes standard partout au Canada, bien que certaines municipalités chargent un petit supplément de recyclage (15-30 $ par matelas).",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je mettre des canettes de peinture ?",
+        "answer": "Seulement si la peinture est complètement séchée et le couvercle retiré. La peinture liquide est un déchet dangereux dans chaque province canadienne et déclenche des frais de 50-100 $ si elle finit dans la benne.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je mettre un frigo ou congélateur ?",
+        "answer": "Oui, mais seulement si le réfrigérant a été évacué professionnellement et vous avez la documentation. Sinon nous chargeons 80-120 $ d'évacuation. C'est un travail de 15 minutes pour tout technicien CVC.",
+        "source": "details"
+      },
+      {
+        "question": "Et les déchets de jardin ?",
+        "answer": "Acceptés — gazon, feuilles, branches, terre. Les matériaux lourds comme terre et tourbe atteignent les limites de poids plus vite que celles de volume.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je jeter de l'électronique ?",
+        "answer": "La plupart des électroniques (ordis, téléviseurs, moniteurs, imprimantes) NE sont PAS acceptés sous la réglementation québécoise. Ils doivent passer par ARPE-Québec — la plupart sont gratuits.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je mélanger les matériaux ?",
+        "answer": "Oui pour la plupart des chantiers. Nous acceptons les débris de rénovation mélangés — gypse, bois, planchers, isolant, accessoires et meubles dans la même benne. Les débris lourds (béton, asphalte, brique) devraient être séparés.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/guides-conteneurs/tailles-conteneur",
+    "url": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur",
+    "language": "fr",
+    "type": "guides",
+    "source": "site/fr/guides-conteneurs/tailles-conteneur/index.html",
+    "seo": {
+      "title": "Tailles de conteneurs 10–40 verges | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Comparez chaque taille de conteneur : 10, 14, 20, 30 et 40 verges. Dimensions, limites de poids, et la bonne taille pour rénovation, construction et démo."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Tailles de conteneurs 10–40 verges | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Comparez chaque taille de conteneur : 10, 14, 20, 30 et 40 verges. Dimensions, limites de poids, et la bonne taille pour rénovation, construction et démo."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Tailles de conteneurs 10–40 verges | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Comparez chaque taille de conteneur : 10, 14, 20, 30 et 40 verges. Dimensions, limites de poids, et la bonne taille pour rénovation, construction et démo."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-sizes",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-sizes"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Tableau des tailles de conteneurs — 10, 14, 20, 30, 40 verges comparés."
+        },
+        {
+          "level": 2,
+          "text": "Le tableau de recherche rapide"
+        },
+        {
+          "level": 2,
+          "text": "La 10 verges — petite, gérable, sous-estimée"
+        },
+        {
+          "level": 2,
+          "text": "La 14 verges — la bête de somme"
+        },
+        {
+          "level": 2,
+          "text": "La 20 verges — rénovations complètes et toiture"
+        },
+        {
+          "level": 2,
+          "text": "La 30 verges — démolition et nouvelle construction"
+        },
+        {
+          "level": 2,
+          "text": "La 40 verges — échelle industrielle"
+        },
+        {
+          "level": 2,
+          "text": "Poids contre volume — à lire avant de réserver"
+        },
+        {
+          "level": 2,
+          "text": "La règle empirique"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes."
+        },
+        {
+          "level": 2,
+          "text": "Prêt à réserver un conteneur ?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/fr/guides-conteneurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Tableau des tailles de conteneurs — 10, 14, 20, 30, 40 verges comparés.",
+              "item": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelle taille pour une rénovation de cuisine ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une benne de 14 verges convient à la plupart des rénovations complètes de cuisine — démolition d'armoires, gypse, planchers usés et électros. Pour cuisine plus salle de bain, passez à 20 verges."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de verges cubes dans une boîte de pickup ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une boîte de camionnette standard contient environ 2-3 verges cubes. Donc une benne de 10 verges équivaut à 3-4 voyages de pickup; 20 verges équivaut à 6-8 voyages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Existe-t-il plus grand que 40 verges ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pour des projets spéciaux — grosses démolitions ou nettoyages industriels — on peut placer plusieurs bennes 40 verges en rotation. Au-delà de 40, l'unité devient trop lourde et haute pour la route."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle différence entre verges et tonnes ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les verges mesurent le volume (ce qui rentre). Les tonnes mesurent le poids (ce que le camion peut transporter légalement). Chaque taille a les deux limites. Béton, asphalte ou terre atteignent le poids d'abord; carton ou isolant atteignent le volume d'abord."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle taille pour rénovation de toit ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plupart des toitures unifamiliales (une à deux couches de bardeaux) entrent dans 20 verges. Toits multi-couches ou plus grands : 30 verges. Le bardeau est lourd — on recommande souvent une taille au-dessus."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Plus grand est-il toujours mieux ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Une benne plus grande coûte plus cher, prend plus d'espace dans l'entrée, et vous payez pour du vide. Pour un nettoyage d'une seule pièce, 10 verges à 349 $ – 479 $ est plus économique qu'une 20 verges à moitié pleine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/guides/dumpster-sizes",
+    "copy": "Guide · tailles de conteneurs · 8 min de lecture\n# Tableau des tailles de conteneurs — 10, 14, 20, 30, 40 verges comparés.\nLa mauvaise taille coûte deux fois. Une benne 10 verges qui déborde signifie une deuxième location plus le maux de tête logistique. Une 30 verges à moitié pleine signifie payer pour de l'acier vide. Voici comment choisir la bonne taille en cinq minutes.\nLes tailles de conteneurs se mesurent en verges cubes — le volume que la benne peut contenir, pas ses dimensions physiques. Une benne « 10 verges » contient 10 verges cubes de débris. Pour visualiser : une verge cube équivaut à environ trois sacs de poubelles de cuisine bien remplis, ou une laveuse standard, ou environ la moitié d'une boîte de camionnette.\nÀ travers le Canada, les cinq tailles standard de bennes à rouleaux sont 10, 14, 20, 30 et 40 verges. Toute compagnie sérieuse — incluant Wastebins.ca — offre cette gamme, la 14 verges étant la plus louée pour les rénovations résidentielles typiques.\n## Le tableau de recherche rapide\nTaille\nIdéal pour\nÉquivalent pickup\nÀ partir de (CAD)\n10 verges\nNettoyage d'une pièce, petit garage, démolition de patio, rénovation d'une salle de bain\n3-4 voyages\n349 $\n14 verges\nRénovation de cuisine, rénovation moyenne, nettoyage de deux pièces\n4-5 voyages\n409 $\n20 verges\nRénovation complète, rénovation de toit, gros nettoyage de succession\n6-8 voyages\n519 $\n30 verges\nDémolition, nouvelle construction, aménagement commercial\n9-12 voyages\n619 $\n40 verges\nGros nettoyage industriel, démolition majeure, multi-unités\n12-16 voyages\n749 $\n## La 10 verges — petite, gérable, sous-estimée\nUne benne 10 verges mesure 12 pieds de long, 8 pieds de large, environ 3,5 pieds de haut. Elle entre dans une entrée à une voiture avec de l'espace de reste. La hauteur basse permet de lancer les débris de hauteur d'épaule sans soulever par-dessus la tête — un vrai gain ergonomique pour le bricoleur.\nCette taille convient quand : vous nettoyez une seule pièce (sous-sol, garage, grenier); enlevez un patio, une clôture ou une petite remise; faites une rénovation d'une salle de bain ou d'une pièce; évacuez un seul électro avec les débris autour. La 10 verges plafonne typiquement à 2 tonnes (4 000 lb) de débris.\n## La 14 verges — la bête de somme\nC'est la taille qu'on loue le plus souvent. Le juste milieu pour une rénovation de cuisine typique, un nettoyage complet de sous-sol avec vieux meubles, ou une rénovation moyenne avec armoires, comptoirs et planchers. Douze pieds de long, 8 de large, environ 4,5 de haut — légèrement plus grande que la 10 verges mais toujours adaptée à une entrée privée.\n## La 20 verges — rénovations complètes et toiture\nLa 20 verges mesure 22 pieds de long, 8 de large, environ 4,5 de haut. Elle entre encore dans une entrée standard sur la longueur. Côté capacité, elle gère une rénovation d'étage complet, une rénovation de toit unifamiliale typique (une à deux couches de bardeaux), ou un gros nettoyage de succession.\nPour les rénovations de toit spécifiquement, la 20 verges est le standard parce que le bardeau est lourd. Une toiture unifamiliale en bardeau d'asphalte produit typiquement 2-3 tonnes de débris — bien dans la limite de 3-4 tonnes de la 20 verges.\n## La 30 verges — démolition et nouvelle construction\nPassez à 30 verges quand vous démolissez une structure complète (garage, remise, ou petite maison), commencez une nouvelle construction, ou exécutez un aménagement commercial sur plusieurs jours. Vingt-deux pieds de long, 8 de large, environ 6 de haut — la différence de hauteur se remarque.\n## La 40 verges — échelle industrielle\nLa 40 verges est réservée aux gros chantiers : grosses démolitions, nettoyages industriels, constructions multi-unités, ou collecte de déchets commerciaux. Même empreinte que la 30 verges mais plus haute — environ 8 pieds. Le chargement nécessite typiquement une échelle, une rampe, ou de l'assistance mécanique.\n## Poids contre volume — à lire avant de réserver\nChaque benne a deux limites : une limite de volume (ce qui rentre) et une limite de poids (ce que le camion peut transporter légalement). Les matériaux lourds atteignent le poids d'abord; les matériaux légers atteignent le volume d'abord.\n- Béton, asphalte, terre : une verge cube pèse environ 2 500 lb (1,1 tonne). Une 10 verges atteint sa limite de poids à environ 1,5 verge de béton pur.\n- Bardeau : une verge cube pèse environ 600 lb. Une 20 verges gère une réfection typique en asphalte.\n- Gypse et bois : assez léger pour que le volume soit la limite typique, pas le poids.\n- Mobilier et électros : volumineux mais légers. Le volume est presque toujours la contrainte.\nSi votre chantier implique du béton, de la brique ou de la terre, mentionnez-le à la réservation. Pour le calcul détaillé, voir notre guide des limites de poids.\n## La règle empirique\nSi vous pouvez décrire votre chantier avec un de ces termes, on peut dimensionner sans plus de questions :\n- Nettoyage d'une pièce → 10 verges\n- Rénovation de cuisine ou salle de bain → 14 verges\n- Rénovation complète ou toiture → 20 verges\n- Démolition ou nouvelle construction → 30 verges\n- Industriel ou multi-unités → 40 verges\nEt si vous hésitez entre deux tailles, montez d'un cran. La différence de prix est petite; le coût d'être trop petit (deuxième location plus chantier en pause) est important.\nPour les prix dans votre ville spécifique, voir notre centre de location de conteneurs ou sautez directement à une soumission gratuite. Livraison le jour même dans 9 villes québécoises. Si vous êtes entrepreneur et hésitez entre louer ou acheter, le calculateur fait les maths en deux clics.\nFAQ\n## Questions fréquentes.\nQ. Quelle taille pour une rénovation de cuisine ?\nUne benne de 14 verges convient à la plupart des rénovations complètes de cuisine — démolition d'armoires, gypse, planchers usés et électros. Pour cuisine plus salle de bain, passez à 20 verges.\nQ. Combien de verges cubes dans une boîte de pickup ?\nUne boîte de camionnette standard contient environ 2-3 verges cubes. Donc une benne de 10 verges équivaut à 3-4 voyages de pickup; 20 verges équivaut à 6-8 voyages.\nQ. Existe-t-il plus grand que 40 verges ?\nPour des projets spéciaux — grosses démolitions ou nettoyages industriels — on peut placer plusieurs bennes 40 verges en rotation. Au-delà de 40, l'unité devient trop lourde et haute pour la route.\nQ. Quelle différence entre verges et tonnes ?\nLes verges mesurent le volume (ce qui rentre). Les tonnes mesurent le poids (ce que le camion peut transporter légalement). Chaque taille a les deux limites. Béton, asphalte ou terre atteignent le poids d'abord; carton ou isolant atteignent le volume d'abord.\nQ. Quelle taille pour rénovation de toit ?\nLa plupart des toitures unifamiliales (une à deux couches de bardeaux) entrent dans 20 verges. Toits multi-couches ou plus grands : 30 verges. Le bardeau est lourd — on recommande souvent une taille au-dessus.\nQ. Plus grand est-il toujours mieux ?\nNon. Une benne plus grande coûte plus cher, prend plus d'espace dans l'entrée, et vous payez pour du vide. Pour un nettoyage d'une seule pièce, 10 verges à 349 $ – 479 $ est plus économique qu'une 20 verges à moitié pleine.\n## Prêt à réserver un conteneur ?\nLivraison le jour même dans 9 villes québécoises. Pas de carte requise. Répartition bilingue.\nObtenir une soumission →",
+    "links": [
+      {
+        "href": "/fr/location-conteneur-a-dechets",
+        "text": "Wastebins.ca"
+      },
+      {
+        "href": "/fr/guides-conteneurs/limites-poids",
+        "text": "guide des limites de poids"
+      },
+      {
+        "href": "/fr/location-conteneur-a-dechets",
+        "text": "centre de location de conteneurs"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "soumission gratuite"
+      },
+      {
+        "href": "/fr/location-vs-achat-conteneur",
+        "text": "louer ou acheter"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Flotte de conteneurs roll-off à un dépôt canadien — formats 10, 14, 20, 30, 40 verges",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=3840&q=75",
+        "original": "/images/guides/fleet-depot.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Taille",
+            "Idéal pour",
+            "Équivalent pickup",
+            "À partir de (CAD)"
+          ],
+          [
+            "10 verges",
+            "Nettoyage d'une pièce, petit garage, démolition de patio, rénovation d'une salle de bain",
+            "3-4 voyages",
+            "349 $"
+          ],
+          [
+            "14 verges",
+            "Rénovation de cuisine, rénovation moyenne, nettoyage de deux pièces",
+            "4-5 voyages",
+            "409 $"
+          ],
+          [
+            "20 verges",
+            "Rénovation complète, rénovation de toit, gros nettoyage de succession",
+            "6-8 voyages",
+            "519 $"
+          ],
+          [
+            "30 verges",
+            "Démolition, nouvelle construction, aménagement commercial",
+            "9-12 voyages",
+            "619 $"
+          ],
+          [
+            "40 verges",
+            "Gros nettoyage industriel, démolition majeure, multi-unités",
+            "12-16 voyages",
+            "749 $"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Quelle taille pour une rénovation de cuisine ?",
+        "answer": "Une benne de 14 verges convient à la plupart des rénovations complètes de cuisine — démolition d'armoires, gypse, planchers usés et électros. Pour cuisine plus salle de bain, passez à 20 verges.",
+        "source": "details"
+      },
+      {
+        "question": "Combien de verges cubes dans une boîte de pickup ?",
+        "answer": "Une boîte de camionnette standard contient environ 2-3 verges cubes. Donc une benne de 10 verges équivaut à 3-4 voyages de pickup; 20 verges équivaut à 6-8 voyages.",
+        "source": "details"
+      },
+      {
+        "question": "Existe-t-il plus grand que 40 verges ?",
+        "answer": "Pour des projets spéciaux — grosses démolitions ou nettoyages industriels — on peut placer plusieurs bennes 40 verges en rotation. Au-delà de 40, l'unité devient trop lourde et haute pour la route.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle différence entre verges et tonnes ?",
+        "answer": "Les verges mesurent le volume (ce qui rentre). Les tonnes mesurent le poids (ce que le camion peut transporter légalement). Chaque taille a les deux limites. Béton, asphalte ou terre atteignent le poids d'abord; carton ou isolant atteignent le volume d'abord.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle taille pour rénovation de toit ?",
+        "answer": "La plupart des toitures unifamiliales (une à deux couches de bardeaux) entrent dans 20 verges. Toits multi-couches ou plus grands : 30 verges. Le bardeau est lourd — on recommande souvent une taille au-dessus.",
+        "source": "details"
+      },
+      {
+        "question": "Plus grand est-il toujours mieux ?",
+        "answer": "Non. Une benne plus grande coûte plus cher, prend plus d'espace dans l'entrée, et vous payez pour du vide. Pour un nettoyage d'une seule pièce, 10 verges à 349 $ – 479 $ est plus économique qu'une 20 verges à moitié pleine.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

@@ -1,0 +1,388 @@
+[
+  {
+    "path": "/fr/a-propos",
+    "url": "https://wastebins.ca/fr/a-propos",
+    "language": "fr",
+    "type": "company",
+    "source": "site/fr/a-propos/index.html",
+    "seo": {
+      "title": "À propos — opérateur canadien | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Entreprise familiale depuis 2009. Cinq dépôts, 60 villes, répartition bilingue. Pourquoi nous avons bâti une alternative à prix transparent aux courtiers et..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "À propos — opérateur canadien | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Entreprise familiale depuis 2009. Cinq dépôts, 60 villes, répartition bilingue. Pourquoi nous avons bâti une alternative à prix transparent aux courtiers et..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/a-propos"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "À propos — opérateur canadien | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Entreprise familiale depuis 2009. Cinq dépôts, 60 villes, répartition bilingue. Pourquoi nous avons bâti une alternative à prix transparent aux courtiers et..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/a-propos",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/about",
+        "fr-CA": "https://wastebins.ca/fr/a-propos",
+        "x-default": "https://wastebins.ca/about"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "On a construit la compagnie de location de bennes qu'on voulait utiliser."
+        },
+        {
+          "level": 2,
+          "text": "Cinq avis récents — un de chaque région servie."
+        },
+        {
+          "level": 2,
+          "text": "Questions communes sur Wastebins.ca."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "À quelle vitesse pouvez-vous livrer un conteneur ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il un dépôt ou une carte requise ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle taille de conteneur me faut-il ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien ça coûte ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ai-je besoin d'un permis ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Seulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Que puis-je mettre dans le conteneur ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Presque tous les débris de rénovation et domestiques : gypse, bois, plâtre, meubles, électros (avec réfrigérants retirés), planchers, accessoires, déchets de jardin, béton propre, et bardeaux. Exclus : déchets dangereux, peinture liquide, huile, gaz réfrigérant, bonbonnes de propane, pneus, batteries au plomb, amiante, et électroniques — ceux-là passent par les filières provinciales (RECYC-QUÉBEC, ARPE-Québec, SOGHU). Voir notre guide complet pour la liste détaillée et frais spéciaux. Pour les articles interdits, nous routons via les filières provinciales: RECYC-QUÉBEC (matériaux dangereux), ARPE-Québec (électroniques), SOGHU (huiles usées). Nous pouvons vous conseiller sur l'écocentre municipal le plus proche."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est votre zone de service ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Offrez-vous un service bilingue ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. La répartition opère en français et en anglais à toute heure. Toutes les livraisons québécoises sont gérées par des chauffeurs francophones et notre dépôt de Lachine — factures, contrats et service client en français par défaut pour les comptes québécois. Hors Québec, notre répartition centrale peut passer en français sur demande. Le site web est entièrement miroir à /fr/ avec chaque page, FAQ, guide et formulaire traduits par des humains (pas par machine). Le dépôt de Lachine opère entièrement en français — répartition, chauffeurs, factures, service client. Tous les contrats québécois sont en français par défaut. Pour clients d'Ontario, Manitoba, Nouveau-Brunswick et Nouvelle-Écosse demandant le service français, la répartition centrale route via le personnel de Lachine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Puis-je louer un conteneur à long terme ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Le standard est 7 jours, avec prolongations quotidiennes à 25-45 $ selon la taille de la benne. Les projets de construction réservent régulièrement à tarif mensuel (550-1 400 $/mois) ou trimestriel — appelez la répartition pour les modalités. Nous avons des clients qui gardent la même benne 30 verges sur chantier pendant 6 mois et plus à tarif mensuel fixe. Aucun minimum de contrat : gardez-la aussi longtemps que nécessaire, retournez-la quand vous n'en avez plus besoin. Les locations longue-durée (6+ mois) qualifient pour des tarifs mensuels forfaitaires: 600-1 500 $/mois selon la taille. Nous avons des clients qui gardent la même 30 verges sur chantier de Montréal pendant 14 mois consécutifs. Sans minimum de contrat, mais priorité de dispatch sur réservations multi-mois."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Vendez-vous aussi des conteneurs ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Notre filière /fr/acheter-conteneur vend des bennes roll-off neuves aux entrepreneurs qui dépassent 14 locations par année (le seuil de rentabilité) : 10 vg (5 900 $), 20 vg (8 900 $), 30 vg (11 400 $), 40 vg (13 800 $). Nous vendons aussi des bacs commerciaux front-load 2/4/6 verges pour restaurants, condos, bureaux et gestionnaires d'immeubles à 2 400-4 100 $ CAD avec couleurs personnalisées sans surcharge sur les commandes de 3+ unités. Financement disponible via LeasingCANADA. Financement via LeasingCANADA: décision rapide pour comptes commerciaux établis, 24 heures pour nouveaux comptes. Termes typiques 36-60 mois, paiements mensuels 220-380 $ pour une 20 verges roll-off. Peinture et marquage personnalisés sans surcharge sur commandes de 3+ unités."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Et pour les comptes commerciaux ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Entrepreneurs avec 10+ locations annuelles : tarification volume (5-12 % sous le prix de liste selon le volume). Gestionnaires d'immeubles commandant 5+ bennes : rabais volume et facturation mensuelle consolidée. Restaurants et condos peuvent combiner location ponctuelle pour rénovations avec service hebdomadaire front-load pour déchets opérationnels. Facturation net-15 standard pour comptes établis, comptant à la livraison pour premières commandes. Les groupes de gestion immobilière multi-sites (FPI, syndicats de copropriété) obtiennent facturation mensuelle consolidée pour tous les sites. Les chaînes de restaurants peuvent synchroniser les rotations de bennes avec les horaires de franchise. Les comptes gouvernementaux et institutionnels (écoles, hôpitaux, transport) suivent les processus d'approvisionnement publics."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment vous comparez aux chaînes ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Typiquement 10-15 % sous les chaînes nationales franchisées pour une location 14 verges équivalente. Nous possédons nos camions et dépôts — sans couche courtier, sans royautés de franchise, sans clauses d'escalation automatique dans les contrats de renouvellement. La livraison le jour même est au tarif standard, pas un supplément urgence. Où les chaînes chargent pour le carburant, frais environnementaux et admin, notre soumission est le montant tout-inclus que vous verrez sur la facture. Le compromis est géographique : les chaînes couvrent 200+ villes, nous sommes ciblés sur 60. Nous n'auto-escalons pas les prix aux renouvellements — les clients mois-à-mois paient le même tarif en année 3 qu'en année 1 sauf si les frais de basculement bougent matériellement, auquel cas nous montrons la facture. Les chaînes nationales auto-escalent typiquement 18-28 % annuellement sous contrats multi-années."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Que se passe-t-il si je dépasse la limite de poids ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Chaque location inclut une allocation de tonnage — 1 tonne sur la 10 verges jusqu'à 4 tonnes sur la 40 verges. En cas de dépassement, l'excédent est facturé une seule fois à l'enlèvement à 95 $/tonne, pesé sur une balance certifiée au centre de transfert, et nous vous envoyons le ticket de pesée. Aucun frais surprise en cours de location et aucun tarif pénalité : vous payez le même tarif à la tonne que vous dépassiez de 50 kg ou de 500 kg. Les matériaux lourds comme le béton propre, l'asphalte, la brique et la terre atteignent la limite de poids bien avant de remplir la benne — pour ces charges, nous recommandons une 10 ou 14 verges, et notre répartition le signale à la réservation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La benne risque-t-elle d'abîmer mon entrée ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Nos chauffeurs placent des planches de protection sous les points de contact de la benne sur demande, et le châssis roll-off répartit le poids sur toute sa longueur plutôt que de concentrer la charge. Sur l'asphalte chaud d'été, nous planchons par défaut. Si vous avez du pavé uni, du béton estampé ou une entrée fraîchement coulée, dites-le à la répartition à la réservation et nous planchons automatiquement. La benne est déposée en douceur et soulevée droit à l'enlèvement — elle ne traîne pas sur votre surface. Nous traitons votre entrée comme la nôtre."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment réserver — par téléphone ou en ligne ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les deux fonctionnent. La plupart des clients utilisent le formulaire de soumission en ligne — quatre champs, environ soixante secondes — et reçoivent un prix par texto pendant les heures de répartition. Vous pouvez aussi appeler le (844) 977 - BINS (2467) pour réserver avec un répartiteur en direct de 7 h à 19 h, heure locale, six jours sur sept. Aucun compte, aucune carte au dossier et aucun dépôt requis pour réserver une benne : vous confirmez la date de livraison et nous bloquons le camion. Commandez avant 11 h, heure locale, et nous livrons le jour même dans la plupart des métropoles."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "À propos",
+              "item": "https://wastebins.ca/fr/a-propos"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/about",
+    "copy": "À propos · fondé en 2009 · entreprise canadienne\n# On a construit la compagnie de location de bennes qu'on voulait utiliser.\nEn 2009 on opérait un camion d'un terrain de Mississauga. Aujourd'hui c'est une flotte de 38 à travers cinq dépôts — Mississauga, Hamilton, Ottawa, Lachine, Calgary — qui dessert chaque métropole de Halifax à Victoria. Détenue privément, familiale, et ne fait partie d'aucun système de franchise.\nLa raison qu'on existe : les courtiers et réseaux franchisés traitent la location de bennes comme un problème de gestion de rendement. On la traite comme un service. Ça signifie tarification transparente sur chaque page, répartition bilingue qui répond avant la troisième sonnerie, chauffeurs avec nous depuis 6+ ans, et un refus catégorique de charger les cinq frais cachés que l'industrie traite comme standards.\n15 ans\nEn opération depuis 2009\n5\nDépôts canadiens\n60\nVilles servies\n38\nCamions en flotte\n5 M$\nAssurance responsabilité\n5\nDépôts au pays\nEN/FR\nRépartition bilingue\nCe que les clients disent\n## Cinq avis récents — un de chaque région servie.\n★★★★★\n«On a 14-yard bin landed within three hours of the call. Le chauffeur parle français, le prix a été transparent, no broker BS. We use them on every reno now.»\nMarc Tremblay · General contractor · Montréal\n★★★★★\n«We manage 14 condo buildings in metro Vancouver. Wastebins handles all our quarterly bulk-waste pickups plus one-off renovations. Bilingual dispatch, transparent pricing, no surprise fees.»\nLisa Chen · Property manager · Vancouver\n★★★★★\n«Booked at 9 AM for a basement cleanout, bin arrived by 12:30. The 14-yard was the right call — fit everything from the demo with room to spare. Picked up exactly when they said.»\nDevon Anderson · Homeowner · Calgary\n★★★★★\n«Switched from a national chain to Wastebins for our 4-yard commercial front-load. Same trucks, same pickup schedule, 17% less per month. The painted-to-spec finish matches our exterior.»\nHassan Al-Mahmoud · Restaurant owner · Toronto\n★★★★★\n«I run 20+ rentals a year. Bought a 20-yard roll-off from them after they helped me run the rent-vs-buy math — paid for itself in 9 months. Highly recommend.»\nSarah Okonkwo · Roofing contractor · Ottawa\nQuestions fréquentes\n## Questions communes sur Wastebins.ca.\nQ. À quelle vitesse pouvez-vous livrer un conteneur ?\nLe jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine.\nQ. Y a-t-il un dépôt ou une carte requise ?\nAucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds.\nQ. Quelle taille de conteneur me faut-il ?\nLa 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement.\nQ. Combien ça coûte ?\nUne location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux.\nQ. Ai-je besoin d'un permis ?\nSeulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire.\nQ. Que puis-je mettre dans le conteneur ?\nPresque tous les débris de rénovation et domestiques : gypse, bois, plâtre, meubles, électros (avec réfrigérants retirés), planchers, accessoires, déchets de jardin, béton propre, et bardeaux. Exclus : déchets dangereux, peinture liquide, huile, gaz réfrigérant, bonbonnes de propane, pneus, batteries au plomb, amiante, et électroniques — ceux-là passent par les filières provinciales (RECYC-QUÉBEC, ARPE-Québec, SOGHU). Voir notre guide complet pour la liste détaillée et frais spéciaux. Pour les articles interdits, nous routons via les filières provinciales: RECYC-QUÉBEC (matériaux dangereux), ARPE-Québec (électroniques), SOGHU (huiles usées). Nous pouvons vous conseiller sur l'écocentre municipal le plus proche.\nQ. Quelle est votre zone de service ?\n60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français.\nQ. Offrez-vous un service bilingue ?\nOui. La répartition opère en français et en anglais à toute heure. Toutes les livraisons québécoises sont gérées par des chauffeurs francophones et notre dépôt de Lachine — factures, contrats et service client en français par défaut pour les comptes québécois. Hors Québec, notre répartition centrale peut passer en français sur demande. Le site web est entièrement miroir à /fr/ avec chaque page, FAQ, guide et formulaire traduits par des humains (pas par machine). Le dépôt de Lachine opère entièrement en français — répartition, chauffeurs, factures, service client. Tous les contrats québécois sont en français par défaut. Pour clients d'Ontario, Manitoba, Nouveau-Brunswick et Nouvelle-Écosse demandant le service français, la répartition centrale route via le personnel de Lachine.\nQ. Puis-je louer un conteneur à long terme ?\nOui. Le standard est 7 jours, avec prolongations quotidiennes à 25-45 $ selon la taille de la benne. Les projets de construction réservent régulièrement à tarif mensuel (550-1 400 $/mois) ou trimestriel — appelez la répartition pour les modalités. Nous avons des clients qui gardent la même benne 30 verges sur chantier pendant 6 mois et plus à tarif mensuel fixe. Aucun minimum de contrat : gardez-la aussi longtemps que nécessaire, retournez-la quand vous n'en avez plus besoin. Les locations longue-durée (6+ mois) qualifient pour des tarifs mensuels forfaitaires: 600-1 500 $/mois selon la taille. Nous avons des clients qui gardent la même 30 verges sur chantier de Montréal pendant 14 mois consécutifs. Sans minimum de contrat, mais priorité de dispatch sur réservations multi-mois.\nQ. Vendez-vous aussi des conteneurs ?\nOui. Notre filière /fr/acheter-conteneur vend des bennes roll-off neuves aux entrepreneurs qui dépassent 14 locations par année (le seuil de rentabilité) : 10 vg (5 900 $), 20 vg (8 900 $), 30 vg (11 400 $), 40 vg (13 800 $). Nous vendons aussi des bacs commerciaux front-load 2/4/6 verges pour restaurants, condos, bureaux et gestionnaires d'immeubles à 2 400-4 100 $ CAD avec couleurs personnalisées sans surcharge sur les commandes de 3+ unités. Financement disponible via LeasingCANADA. Financement via LeasingCANADA: décision rapide pour comptes commerciaux établis, 24 heures pour nouveaux comptes. Termes typiques 36-60 mois, paiements mensuels 220-380 $ pour une 20 verges roll-off. Peinture et marquage personnalisés sans surcharge sur commandes de 3+ unités.\nQ. Et pour les comptes commerciaux ?\nEntrepreneurs avec 10+ locations annuelles : tarification volume (5-12 % sous le prix de liste selon le volume). Gestionnaires d'immeubles commandant 5+ bennes : rabais volume et facturation mensuelle consolidée. Restaurants et condos peuvent combiner location ponctuelle pour rénovations avec service hebdomadaire front-load pour déchets opérationnels. Facturation net-15 standard pour comptes établis, comptant à la livraison pour premières commandes. Les groupes de gestion immobilière multi-sites (FPI, syndicats de copropriété) obtiennent facturation mensuelle consolidée pour tous les sites. Les chaînes de restaurants peuvent synchroniser les rotations de bennes avec les horaires de franchise. Les comptes gouvernementaux et institutionnels (écoles, hôpitaux, transport) suivent les processus d'approvisionnement publics.\nQ. Comment vous comparez aux chaînes ?\nTypiquement 10-15 % sous les chaînes nationales franchisées pour une location 14 verges équivalente. Nous possédons nos camions et dépôts — sans couche courtier, sans royautés de franchise, sans clauses d'escalation automatique dans les contrats de renouvellement. La livraison le jour même est au tarif standard, pas un supplément urgence. Où les chaînes chargent pour le carburant, frais environnementaux et admin, notre soumission est le montant tout-inclus que vous verrez sur la facture. Le compromis est géographique : les chaînes couvrent 200+ villes, nous sommes ciblés sur 60. Nous n'auto-escalons pas les prix aux renouvellements — les clients mois-à-mois paient le même tarif en année 3 qu'en année 1 sauf si les frais de basculement bougent matériellement, auquel cas nous montrons la facture. Les chaînes nationales auto-escalent typiquement 18-28 % annuellement sous contrats multi-années.\nQ. Que se passe-t-il si je dépasse la limite de poids ?\nChaque location inclut une allocation de tonnage — 1 tonne sur la 10 verges jusqu'à 4 tonnes sur la 40 verges. En cas de dépassement, l'excédent est facturé une seule fois à l'enlèvement à 95 $/tonne, pesé sur une balance certifiée au centre de transfert, et nous vous envoyons le ticket de pesée. Aucun frais surprise en cours de location et aucun tarif pénalité : vous payez le même tarif à la tonne que vous dépassiez de 50 kg ou de 500 kg. Les matériaux lourds comme le béton propre, l'asphalte, la brique et la terre atteignent la limite de poids bien avant de remplir la benne — pour ces charges, nous recommandons une 10 ou 14 verges, et notre répartition le signale à la réservation.\nQ. La benne risque-t-elle d'abîmer mon entrée ?\nNon. Nos chauffeurs placent des planches de protection sous les points de contact de la benne sur demande, et le châssis roll-off répartit le poids sur toute sa longueur plutôt que de concentrer la charge. Sur l'asphalte chaud d'été, nous planchons par défaut. Si vous avez du pavé uni, du béton estampé ou une entrée fraîchement coulée, dites-le à la répartition à la réservation et nous planchons automatiquement. La benne est déposée en douceur et soulevée droit à l'enlèvement — elle ne traîne pas sur votre surface. Nous traitons votre entrée comme la nôtre.\nQ. Comment réserver — par téléphone ou en ligne ?\nLes deux fonctionnent. La plupart des clients utilisent le formulaire de soumission en ligne — quatre champs, environ soixante secondes — et reçoivent un prix par texto pendant les heures de répartition. Vous pouvez aussi appeler le (844) 977 - BINS (2467) pour réserver avec un répartiteur en direct de 7 h à 19 h, heure locale, six jours sur sept. Aucun compte, aucune carte au dossier et aucun dépôt requis pour réserver une benne : vous confirmez la date de livraison et nous bloquons le camion. Commandez avant 11 h, heure locale, et nous livrons le jour même dans la plupart des métropoles.",
+    "links": [],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "À quelle vitesse pouvez-vous livrer un conteneur ?",
+        "answer": "Le jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il un dépôt ou une carte requise ?",
+        "answer": "Aucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle taille de conteneur me faut-il ?",
+        "answer": "La 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement.",
+        "source": "details"
+      },
+      {
+        "question": "Combien ça coûte ?",
+        "answer": "Une location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux.",
+        "source": "details"
+      },
+      {
+        "question": "Ai-je besoin d'un permis ?",
+        "answer": "Seulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire.",
+        "source": "details"
+      },
+      {
+        "question": "Que puis-je mettre dans le conteneur ?",
+        "answer": "Presque tous les débris de rénovation et domestiques : gypse, bois, plâtre, meubles, électros (avec réfrigérants retirés), planchers, accessoires, déchets de jardin, béton propre, et bardeaux. Exclus : déchets dangereux, peinture liquide, huile, gaz réfrigérant, bonbonnes de propane, pneus, batteries au plomb, amiante, et électroniques — ceux-là passent par les filières provinciales (RECYC-QUÉBEC, ARPE-Québec, SOGHU). Voir notre guide complet pour la liste détaillée et frais spéciaux. Pour les articles interdits, nous routons via les filières provinciales: RECYC-QUÉBEC (matériaux dangereux), ARPE-Québec (électroniques), SOGHU (huiles usées). Nous pouvons vous conseiller sur l'écocentre municipal le plus proche.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle est votre zone de service ?",
+        "answer": "60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français.",
+        "source": "details"
+      },
+      {
+        "question": "Offrez-vous un service bilingue ?",
+        "answer": "Oui. La répartition opère en français et en anglais à toute heure. Toutes les livraisons québécoises sont gérées par des chauffeurs francophones et notre dépôt de Lachine — factures, contrats et service client en français par défaut pour les comptes québécois. Hors Québec, notre répartition centrale peut passer en français sur demande. Le site web est entièrement miroir à /fr/ avec chaque page, FAQ, guide et formulaire traduits par des humains (pas par machine). Le dépôt de Lachine opère entièrement en français — répartition, chauffeurs, factures, service client. Tous les contrats québécois sont en français par défaut. Pour clients d'Ontario, Manitoba, Nouveau-Brunswick et Nouvelle-Écosse demandant le service français, la répartition centrale route via le personnel de Lachine.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je louer un conteneur à long terme ?",
+        "answer": "Oui. Le standard est 7 jours, avec prolongations quotidiennes à 25-45 $ selon la taille de la benne. Les projets de construction réservent régulièrement à tarif mensuel (550-1 400 $/mois) ou trimestriel — appelez la répartition pour les modalités. Nous avons des clients qui gardent la même benne 30 verges sur chantier pendant 6 mois et plus à tarif mensuel fixe. Aucun minimum de contrat : gardez-la aussi longtemps que nécessaire, retournez-la quand vous n'en avez plus besoin. Les locations longue-durée (6+ mois) qualifient pour des tarifs mensuels forfaitaires: 600-1 500 $/mois selon la taille. Nous avons des clients qui gardent la même 30 verges sur chantier de Montréal pendant 14 mois consécutifs. Sans minimum de contrat, mais priorité de dispatch sur réservations multi-mois.",
+        "source": "details"
+      },
+      {
+        "question": "Vendez-vous aussi des conteneurs ?",
+        "answer": "Oui. Notre filière /fr/acheter-conteneur vend des bennes roll-off neuves aux entrepreneurs qui dépassent 14 locations par année (le seuil de rentabilité) : 10 vg (5 900 $), 20 vg (8 900 $), 30 vg (11 400 $), 40 vg (13 800 $). Nous vendons aussi des bacs commerciaux front-load 2/4/6 verges pour restaurants, condos, bureaux et gestionnaires d'immeubles à 2 400-4 100 $ CAD avec couleurs personnalisées sans surcharge sur les commandes de 3+ unités. Financement disponible via LeasingCANADA. Financement via LeasingCANADA: décision rapide pour comptes commerciaux établis, 24 heures pour nouveaux comptes. Termes typiques 36-60 mois, paiements mensuels 220-380 $ pour une 20 verges roll-off. Peinture et marquage personnalisés sans surcharge sur commandes de 3+ unités.",
+        "source": "details"
+      },
+      {
+        "question": "Et pour les comptes commerciaux ?",
+        "answer": "Entrepreneurs avec 10+ locations annuelles : tarification volume (5-12 % sous le prix de liste selon le volume). Gestionnaires d'immeubles commandant 5+ bennes : rabais volume et facturation mensuelle consolidée. Restaurants et condos peuvent combiner location ponctuelle pour rénovations avec service hebdomadaire front-load pour déchets opérationnels. Facturation net-15 standard pour comptes établis, comptant à la livraison pour premières commandes. Les groupes de gestion immobilière multi-sites (FPI, syndicats de copropriété) obtiennent facturation mensuelle consolidée pour tous les sites. Les chaînes de restaurants peuvent synchroniser les rotations de bennes avec les horaires de franchise. Les comptes gouvernementaux et institutionnels (écoles, hôpitaux, transport) suivent les processus d'approvisionnement publics.",
+        "source": "details"
+      },
+      {
+        "question": "Comment vous comparez aux chaînes ?",
+        "answer": "Typiquement 10-15 % sous les chaînes nationales franchisées pour une location 14 verges équivalente. Nous possédons nos camions et dépôts — sans couche courtier, sans royautés de franchise, sans clauses d'escalation automatique dans les contrats de renouvellement. La livraison le jour même est au tarif standard, pas un supplément urgence. Où les chaînes chargent pour le carburant, frais environnementaux et admin, notre soumission est le montant tout-inclus que vous verrez sur la facture. Le compromis est géographique : les chaînes couvrent 200+ villes, nous sommes ciblés sur 60. Nous n'auto-escalons pas les prix aux renouvellements — les clients mois-à-mois paient le même tarif en année 3 qu'en année 1 sauf si les frais de basculement bougent matériellement, auquel cas nous montrons la facture. Les chaînes nationales auto-escalent typiquement 18-28 % annuellement sous contrats multi-années.",
+        "source": "details"
+      },
+      {
+        "question": "Que se passe-t-il si je dépasse la limite de poids ?",
+        "answer": "Chaque location inclut une allocation de tonnage — 1 tonne sur la 10 verges jusqu'à 4 tonnes sur la 40 verges. En cas de dépassement, l'excédent est facturé une seule fois à l'enlèvement à 95 $/tonne, pesé sur une balance certifiée au centre de transfert, et nous vous envoyons le ticket de pesée. Aucun frais surprise en cours de location et aucun tarif pénalité : vous payez le même tarif à la tonne que vous dépassiez de 50 kg ou de 500 kg. Les matériaux lourds comme le béton propre, l'asphalte, la brique et la terre atteignent la limite de poids bien avant de remplir la benne — pour ces charges, nous recommandons une 10 ou 14 verges, et notre répartition le signale à la réservation.",
+        "source": "details"
+      },
+      {
+        "question": "La benne risque-t-elle d'abîmer mon entrée ?",
+        "answer": "Non. Nos chauffeurs placent des planches de protection sous les points de contact de la benne sur demande, et le châssis roll-off répartit le poids sur toute sa longueur plutôt que de concentrer la charge. Sur l'asphalte chaud d'été, nous planchons par défaut. Si vous avez du pavé uni, du béton estampé ou une entrée fraîchement coulée, dites-le à la répartition à la réservation et nous planchons automatiquement. La benne est déposée en douceur et soulevée droit à l'enlèvement — elle ne traîne pas sur votre surface. Nous traitons votre entrée comme la nôtre.",
+        "source": "details"
+      },
+      {
+        "question": "Comment réserver — par téléphone ou en ligne ?",
+        "answer": "Les deux fonctionnent. La plupart des clients utilisent le formulaire de soumission en ligne — quatre champs, environ soixante secondes — et reçoivent un prix par texto pendant les heures de répartition. Vous pouvez aussi appeler le (844) 977 - BINS (2467) pour réserver avec un répartiteur en direct de 7 h à 19 h, heure locale, six jours sur sept. Aucun compte, aucune carte au dossier et aucun dépôt requis pour réserver une benne : vous confirmez la date de livraison et nous bloquons le camion. Commandez avant 11 h, heure locale, et nous livrons le jour même dans la plupart des métropoles.",
+        "source": "details"
+      }
+    ],
+    "reviews": [
+      {
+        "quote": "«On a 14-yard bin landed within three hours of the call. Le chauffeur parle français, le prix a été transparent, no broker BS. We use them on every reno now.»",
+        "attribution": "Marc Tremblay · General contractor · Montréal",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "«We manage 14 condo buildings in metro Vancouver. Wastebins handles all our quarterly bulk-waste pickups plus one-off renovations. Bilingual dispatch, transparent pricing, no surprise fees.»",
+        "attribution": "Lisa Chen · Property manager · Vancouver",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "«Booked at 9 AM for a basement cleanout, bin arrived by 12:30. The 14-yard was the right call — fit everything from the demo with room to spare. Picked up exactly when they said.»",
+        "attribution": "Devon Anderson · Homeowner · Calgary",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "«Switched from a national chain to Wastebins for our 4-yard commercial front-load. Same trucks, same pickup schedule, 17% less per month. The painted-to-spec finish matches our exterior.»",
+        "attribution": "Hassan Al-Mahmoud · Restaurant owner · Toronto",
+        "stars": "★★★★★"
+      },
+      {
+        "quote": "«I run 20+ rentals a year. Bought a 20-yard roll-off from them after they helped me run the rent-vs-buy math — paid for itself in 9 months. Highly recommend.»",
+        "attribution": "Sarah Okonkwo · Roofing contractor · Ottawa",
+        "stars": "★★★★★"
+      }
+    ],
+    "dynamic": {},
+    "cards": []
+  }
+]

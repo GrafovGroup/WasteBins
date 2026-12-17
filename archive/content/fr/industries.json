@@ -1,0 +1,1450 @@
+[
+  {
+    "path": "/fr/secteurs/benne-couvreur",
+    "url": "https://wastebins.ca/fr/secteurs/benne-couvreur",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/benne-couvreur/index.html",
+    "seo": {
+      "title": "Couvreurs — location et vente de bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Couvreurs"
+        },
+        {
+          "property": "og:description",
+          "content": "Les couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/benne-couvreur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Residential roof tear-off in progress with a 20-yard roll-off dumpster in the driveway"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Couvreurs"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Residential roof tear-off in progress with a 20-yard roll-off dumpster in the driveway"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/benne-couvreur",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/roofing-dumpster-rental",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/benne-couvreur",
+        "x-default": "https://wastebins.ca/industries/roofing-dumpster-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Couvreurs"
+        },
+        {
+          "level": 2,
+          "text": "Comment couvreurs utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Couvreurs",
+              "item": "https://wastebins.ca/fr/secteurs/benne-couvreur"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/roofing-dumpster-rental",
+    "copy": "Secteur desservi\n# Couvreurs\nLes couvreurs opèrent sur cycles serrés de 1-3 jours où le volume de bardeaux d'asphalte culmine. Nos bennes 14 et 20 verges sont les tailles standards pour réfections résidentielles (mono-couche = 20 verges, double-couche = 30 verges). Les bardeaux sont acceptés à la plupart des sites de transfert ontariens, albertains et saskatchewannais pour recyclage en granulats de route à 55-85 $/tonne.\nNous programmons les livraisons de bennes avant l'arrivée des équipes à l'aube. La livraison de benne avant aube nécessite 24 heures de préavis sans surcharge — les équipes arrivent à 6h. Les réfections résidentielles unifamiliales dans 60 villes se qualifient au tarif standard 14 verges dès 409 $.\nLes réfections commerciales toit plat nécessitent nos bennes 30 verges pour membrane. Pour dispatch d'urgence post-tempête, SLA 48 heures à travers les 60 villes. Routage de recyclage bardeaux d'asphalte économise 30-55 $/tonne sur tri en chantier.\nLes comptes couvreurs avec 200+ réfections par année obtiennent analytiques de positionnement de flotte. Les comptes restauration assurance (post-grêle, post-vent) obtiennent dispatch prioritaire SLA 12 heures en zones sinistrées déclarées. Nous travaillons directement avec experts assurance pour documentation supportant résolution de réclamation.\nProgrammation tear-off, réclamations restauration assurance, et routage recyclage bardeaux d'asphalte font de la toiture une industrie opérationnellement complexe. Notre équipe de dispatch inclut anciens couvreurs.\n## Comment couvreurs utilisent Wastebins.ca\n- →Programmation de bennes pour cycles de 1-3 jours\n- →Calibrage selon réfection mono ou double-couche\n- →Routage des bardeaux d'asphalte vers recyclage\n- →Livraison avant aube avant arrivée des équipes\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/benne-demolition",
+    "url": "https://wastebins.ca/fr/secteurs/benne-demolition",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/benne-demolition/index.html",
+    "seo": {
+      "title": "Entrepreneurs en démolition — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Entrepreneurs en démolition"
+        },
+        {
+          "property": "og:description",
+          "content": "Les entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/benne-demolition"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Heavy-equipment operator next to a 40-yard roll-off dumpster filled with concrete and brick demolition debris"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Entrepreneurs en démolition"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Heavy-equipment operator next to a 40-yard roll-off dumpster filled with concrete and brick demolition debris"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/benne-demolition",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/demolition-dumpster-rental",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/benne-demolition",
+        "x-default": "https://wastebins.ca/industries/demolition-dumpster-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Entrepreneurs en démolition"
+        },
+        {
+          "level": 2,
+          "text": "Comment entrepreneurs en démolition utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Entrepreneurs en démolition",
+              "item": "https://wastebins.ca/fr/secteurs/benne-demolition"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/demolition-dumpster-rental",
+    "copy": "Secteur desservi\n# Entrepreneurs en démolition\nLes entrepreneurs en démolition gèrent les charges les plus lourdes — fondations de béton, cheminées de brique, parkings d'asphalte. Nos bennes roll-off 30 et 40 verges sont spécifiées pour tonnage (plafond 10 tonnes), avec planchers renforcés. Pour démolitions d'avant 1990, le dépistage d'amiante est obligatoire ; nous routons l'amiante via filières spécialisées séparément pour éviter la pénalité d'écocentre de 1 200-2 500 $.\nLes entrepreneurs en démolition lourde obtiennent prévision de tonnage avant livraison — les charges de béton propre au plafond 14 tonnes économisent 35 % vs prix C&D mixte. Nos bennes 40 verges renforcées gèrent les campagnes soutenues. Dépistage d'amiante obligatoire pour bâti d'avant 1990; nous coordonnons avec entrepreneurs certifiés.\nDélai permis pour placement de rue 30+ verges: 48 heures dans grands centres. Dispatch d'urgence post-tempête 12-24 heures. Pour contrats de démolition contrôlée avec débris structuraux et finition mixtes, nous coordonnons avec entrepreneurs d'abatement et manipulateurs d'amiante comme point unique de responsabilité.\nPrévision de tonnage fournie en pré-soumission. Notre SLA 24 heures sur dispatch d'urgence couvre nettoyages post-effondrement et post-incendie à travers les 60 villes. Les comptes démolition contractuelle représentent 22 % de notre volume haut-tonnage — nous connaissons les contraintes municipales spécifiques aux centres-villes québécois et ontariens, et nos camions sont calibrés pour accès chantier restreint.\n## Comment entrepreneurs en démolition utilisent Wastebins.ca\n- →Bennes 30-40 verges renforcées pour tonnage\n- →Dépistage d'amiante + traitement spécialisé\n- →Calibrage pour matériaux lourds (béton, asphalte)\n- →Bennes de flotte pour usage intensif soutenu\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/benne-entrepreneur-general",
+    "url": "https://wastebins.ca/fr/secteurs/benne-entrepreneur-general",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/benne-entrepreneur-general/index.html",
+    "seo": {
+      "title": "Entrepreneurs généraux — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Entrepreneurs généraux"
+        },
+        {
+          "property": "og:description",
+          "content": "Les entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/benne-entrepreneur-general"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Canadian general contractor on a residential job site with a 20-yard roll-off bin"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Entrepreneurs généraux"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Canadian general contractor on a residential job site with a 20-yard roll-off bin"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/benne-entrepreneur-general",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/contractor-dumpster-rental",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/benne-entrepreneur-general",
+        "x-default": "https://wastebins.ca/industries/contractor-dumpster-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Entrepreneurs généraux"
+        },
+        {
+          "level": 2,
+          "text": "Comment entrepreneurs généraux utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Entrepreneurs généraux",
+              "item": "https://wastebins.ca/fr/secteurs/benne-entrepreneur-general"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/contractor-dumpster-rental",
+    "copy": "Secteur desservi\n# Entrepreneurs généraux\nLes entrepreneurs généraux sont notre plus grand segment client — gérant 10+ projets de rénovation résidentielle, démolition et construction neuve par mois dans nos 60 villes desservies. Ils réservent les bennes roll-off les lundis pour la semaine, facturation net-15 via leur compte fournisseur, et commandent en volume pendant la saison de pointe (avril-octobre). Pour comptes faisant 14+ locations/an, notre option d'achat de conteneur offre une math d'achat avec retour sur investissement ~14 mois.\nPour entrepreneurs multi-sites gérant 30+ projets dans un centre-ville, nous coordonnons positionnement de flotte avec check-ins hebdomadaires. Le béton et l'asphalte atteignent les plafonds de poids avant le volume — notre répartition pré-cote les options de calibrage pour éviter les surcharges. La facturation net-15 s'applique aux comptes établis.\nLes comptes commerciaux faisant 50+ locations/an se qualifient pour des rabais volume supplémentaires. Notre dispatch d'urgence 24 heures couvre les nettoyages post-tempête et changements d'horaire. De propriétaires-exploitants avec un seul camion aux firmes d'entrepreneurs gérant 80+ projets résidentiels par trimestre, nous calibrons les tarifs autour de votre vrai volume — pas le tarif chaîne.\nLa possession de flotte personnalisée via notre option d'achat de conteneur livre un ROI au seuil 14-locations et s'accélère au-delà. Nous n'auto-escalons pas les prix sur comptes multi-années.\n## Comment entrepreneurs généraux utilisent Wastebins.ca\n- →Rotation de bennes sur chantiers multi-semaines\n- →Gestion des nettoyages de rénovation complète\n- →Possession de flotte personnalisée à 14+ locations/an\n- →Facturation net-15 pour comptes établis\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/bennes-travaux-exterieurs",
+    "url": "https://wastebins.ca/fr/secteurs/bennes-travaux-exterieurs",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/bennes-travaux-exterieurs/index.html",
+    "seo": {
+      "title": "Travaux extérieurs et entretien — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Travaux extérieurs et entretien"
+        },
+        {
+          "property": "og:description",
+          "content": "Les équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/bennes-travaux-exterieurs"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Landscaping crew loading branches and yard waste into a 14-yard roll-off bin during fall cleanup"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Travaux extérieurs et entretien"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Landscaping crew loading branches and yard waste into a 14-yard roll-off bin during fall cleanup"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/bennes-travaux-exterieurs",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/yard-outdoor-bin-rental",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/bennes-travaux-exterieurs",
+        "x-default": "https://wastebins.ca/industries/yard-outdoor-bin-rental"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Travaux extérieurs et entretien"
+        },
+        {
+          "level": 2,
+          "text": "Comment travaux extérieurs et entretien utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Travaux extérieurs et entretien",
+              "item": "https://wastebins.ca/fr/secteurs/bennes-travaux-exterieurs"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/yard-outdoor-bin-rental",
+    "copy": "Secteur desservi\n# Travaux extérieurs et entretien\nLes équipes d'entretien extérieur gèrent les pics saisonniers de déchets verts (nettoyage printanier, collecte de feuilles d'automne) et les débris spécifiques aux projets (enlèvement de gazon, démolition d'structures extérieures, défrichage). Nos bennes 10 et 14 verges sont calibrées pour lots résidentiels ; 20 verges pour grands domaines ou contrats commerciaux. Les déchets verts propres se qualifient pour la filière compostage municipale.\nLes nettoyages municipaux printaniers (avril-mai) et collecte feuilles automne (octobre-novembre) constituent 60 % du volume saisonnier. Nos bennes 10 et 14 verges gèrent les lots résidentiels; la 20 verges est calibrée pour grands domaines et contrats commerciaux multi-propriétés. Déchets verts propres qualifient pour filière compostage à 15-45 $/tonne, vs 80-140 $ pour C&D mixte.\nSols et gazons routent via filières récupération agricoles en Ontario et C.-B. Les entrepreneurs d'entretien de propriétés avec 25+ sites résidentiels ou commerciaux obtiennent service de positionnement de flotte.\nDocumentation de filière compostage fournie mensuellement. Pour grounds-keeping municipal et institutionnel (écoles, hôpitaux, parcs), SLA 4 heures sur dispatch d'urgence pour débris de tempête. Les comptes entretien extérieur représentent 12 % de notre volume saisonnier.\nNous comprenons les cycles printaniers et automnaux qui définissent l'industrie d'aménagement et entretien.\n## Comment travaux extérieurs et entretien utilisent Wastebins.ca\n- →Pics saisonniers de nettoyage printemps/automne\n- →Gazon, terre et débris d'aménagement dur\n- →Filière compostage pour déchets verts propres\n- →Contrats d'entretien multi-propriétés\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/bureaux-commerces-detail",
+    "url": "https://wastebins.ca/fr/secteurs/bureaux-commerces-detail",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/bureaux-commerces-detail/index.html",
+    "seo": {
+      "title": "Bureaux, commerces et détail — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Bureaux, commerces et détail"
+        },
+        {
+          "property": "og:description",
+          "content": "Les parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/bureaux-commerces-detail"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Commercial office park loading dock with a 6-yard front-load bin next to multi-stream recycling receptacles"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Bureaux, commerces et détail"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Commercial office park loading dock with a 6-yard front-load bin next to multi-stream recycling receptacles"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/bureaux-commerces-detail",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/office-retail-commercial",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/bureaux-commerces-detail",
+        "x-default": "https://wastebins.ca/industries/office-retail-commercial"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Bureaux, commerces et détail"
+        },
+        {
+          "level": 2,
+          "text": "Comment bureaux, commerces et détail utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Bureaux, commerces et détail",
+              "item": "https://wastebins.ca/fr/secteurs/bureaux-commerces-detail"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/office-retail-commercial",
+    "copy": "Secteur desservi\n# Bureaux, commerces et détail\nLes parcs de bureaux, centres commerciaux et complexes commerciaux fonctionnent sur rotations continues — typiquement 2-3 collectes hebdomadaires pour bureaux, 5+ pour centres commerciaux avec locataires restaurants. Wastebins livre bacs front-load 4 et 6 verges avec facturation locataire consolidée, systèmes de réceptacles intérieurs pour recyclage multi-flux (papier, plastique, organiques, enfouissement), et peinture personnalisée. Pour portefeuilles bureaux classe A, nous livrons compacteurs intérieurs pour locataires importants et bennes extérieures 4/6 verges.\nSystèmes de recyclage multi-flux (papier, plastique, organiques, verre, enfouissement) en kits intérieurs intégrés à 1 800-3 200 $/unité. Tarification volume sur 5+ unités. Facturation mensuelle consolidée avec rétro-facturation par locataire.\nRotations de locataires restaurants coordonnées avec dispatch central. Suivi de taux de détournement pour rapports ESG. Pour gestionnaires de portefeuilles commerciaux avec 25+ propriétés, notre portail fournit analytiques d'utilisation, réconciliation facturation mensuelle, et rapports de taux de détournement personnalisables.\nLes cycles de remplacement de réceptacles intérieurs sont planifiés annuellement. Renouvellements de prix stables sans frais cachés. Notre équipe portefeuille commercial a supporté 500+ propriétés bureaux et détail au Canada depuis 2009.\nLa rétention de locataires axée durabilité est la nouvelle norme.\n## Comment bureaux, commerces et détail utilisent Wastebins.ca\n- →Rotations hebdomadaires de bennes 4-6 verges\n- →Systèmes de recyclage multi-flux intérieurs\n- →Facturation locataire consolidée\n- →Peinture personnalisée aux couleurs de la propriété\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/gestionnaires-immeubles",
+    "url": "https://wastebins.ca/fr/secteurs/gestionnaires-immeubles",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/gestionnaires-immeubles/index.html",
+    "seo": {
+      "title": "Gestionnaires d'immeubles — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Gestionnaires d'immeubles"
+        },
+        {
+          "property": "og:description",
+          "content": "Les groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/gestionnaires-immeubles"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Commercial property manager inspecting a custom-painted 4-yard front-load bin behind a condo building"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Gestionnaires d'immeubles"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Commercial property manager inspecting a custom-painted 4-yard front-load bin behind a condo building"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/gestionnaires-immeubles",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/property-managers",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/gestionnaires-immeubles",
+        "x-default": "https://wastebins.ca/industries/property-managers"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Gestionnaires d'immeubles"
+        },
+        {
+          "level": 2,
+          "text": "Comment gestionnaires d'immeubles utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gestionnaires d'immeubles",
+              "item": "https://wastebins.ca/fr/secteurs/gestionnaires-immeubles"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/property-managers",
+    "copy": "Secteur desservi\n# Gestionnaires d'immeubles\nLes groupes de gestion immobilière (FPI, syndicats de copropriété, opérateurs de résidences étudiantes) coordonnent les services de déchets pour des portefeuilles de 5-200+ bâtiments. Wastebins offre tarification volume sur commandes de 5+ bennes, facturation mensuelle consolidée pour toutes les propriétés, et rotations de bennes pré-planifiées synchronisées aux cycles de déménagement. Les bacs front-load commerciaux sont peints aux couleurs de votre marque sans surcharge sur commandes de 3+ unités.\nLes portefeuilles multi-tours obtiennent routage de dispatch optimisé autour des horaires de déménagement, restrictions de stationnement, et fenêtres d'approbation. Nos dépôts de Lachine, Mississauga, Ottawa et Calgary positionnent les bennes le jour même. Pour gestionnaires d'immeubles avec 50+ bâtiments, nous offrons gestion de compte dédiée avec analytiques mensuelles.\nLes comptes type FPI reçoivent des ententes de niveau de service personnalisées incluant dispatch prioritaire 24 heures. Sans couche de royautés franchise. Les revues trimestrielles d'utilisation de flotte sont incluses pour comptes avec 25+ bennes actives, fournissant recommandations de calibrage.\nL'intégration de nouvelles propriétés prend 7-14 jours du contrat à la première livraison, avec tous les certificats d'assurance, autorisations WSIB/CNESST et engagements de flux de déchets documentés.\n## Comment gestionnaires d'immeubles utilisent Wastebins.ca\n- →Facturation mensuelle consolidée à l'échelle du portefeuille\n- →Planification de rotation de bennes pour roulement des locataires\n- →Bacs personnalisés aux couleurs de marque\n- →Tarification volume sur commandes de 5+ bennes\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/gouvernement-institutionnel",
+    "url": "https://wastebins.ca/fr/secteurs/gouvernement-institutionnel",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/gouvernement-institutionnel/index.html",
+    "seo": {
+      "title": "Gouvernement et institutionnel — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Départements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics —"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Gouvernement et institutionnel"
+        },
+        {
+          "property": "og:description",
+          "content": "Départements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics —"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/gouvernement-institutionnel"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Government building or school maintenance dock with a Wastebins-branded 6-yard front-load commercial bin"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Gouvernement et institutionnel"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Départements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics —"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Government building or school maintenance dock with a Wastebins-branded 6-yard front-load commercial bin"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/gouvernement-institutionnel",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/government-institutional",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/gouvernement-institutionnel",
+        "x-default": "https://wastebins.ca/industries/government-institutional"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Gouvernement et institutionnel"
+        },
+        {
+          "level": 2,
+          "text": "Comment gouvernement et institutionnel utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gouvernement et institutionnel",
+              "item": "https://wastebins.ca/fr/secteurs/gouvernement-institutionnel"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/government-institutional",
+    "copy": "Secteur desservi\n# Gouvernement et institutionnel\nDépartements gouvernementaux, écoles, hôpitaux, autorités de transport et campus postsecondaires suivent les processus d'approvisionnement publics — Wastebins répond aux appels d'offres aux niveaux fédéral, provincial et municipal. Nous fournissons équipes certifiées WSIB en Ontario, CNESST au Québec, avec assurance responsabilité de 5 M$+ et opérations de dépôt certifiées. Les réponses aux appels d'offres fédéraux sont gérées via notre équipe conformité avec documentation FOI et accessibilité.\nCertificats WSIB pour équipes ontariennes et CNESST pour équipes québécoises maintenus à jour. Assurance responsabilité 5 M$ générale, 2 M$ auto, 1 M$ erreurs et omissions. Dispatch d'urgence couvre nettoyage post-tempête, dégâts d'eau et incidents biohazard SLA 24 heures.\nRapport durabilité et documentation piste d'audit fournis mensuellement. Les ententes-cadres de services multi-années (MSA) sont offertes pour comptes avec 25+ bennes actives, fournissant tarification verrouillée et gestion de compte dédiée. Réponses RFP typiquement 7-10 jours ouvrables, avec documentation complète conformité, références de comptes institutionnels pairs, et tarification modélisée.\nCertifications de stewardship (RECYC-QUÉBEC, ARPE-Québec) supportées sur demande. Les comptes gouvernementaux et institutionnels représentent 9 % de notre volume — école, hôpitaux, transports municipaux, postes-frontières. Notre équipe conformité gère MFIPPA, FOI et accessibilité.\n## Comment gouvernement et institutionnel utilisent Wastebins.ca\n- →Réponses aux appels d'offres tous paliers\n- →Conformité équipes WSIB + CNESST\n- →Dispatch d'urgence 24-48 heures\n- →Documentation de piste d'audit\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/secteurs/restaurants-restauration",
+    "url": "https://wastebins.ca/fr/secteurs/restaurants-restauration",
+    "language": "fr",
+    "type": "industries",
+    "source": "site/fr/secteurs/restaurants-restauration/index.html",
+    "seo": {
+      "title": "Restaurants et restauration — bennes | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Les restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Restaurants et restauration"
+        },
+        {
+          "property": "og:description",
+          "content": "Les restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5"
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/secteurs/restaurants-restauration"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Back-of-house restaurant alley with a 4-yard front-load commercial bin against a brick wall"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Restaurants et restauration"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Les restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5"
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero/construction-bin-1800.webp"
+        },
+        {
+          "name": "twitter:image:width",
+          "content": "1200"
+        },
+        {
+          "name": "twitter:image:height",
+          "content": "853"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Back-of-house restaurant alley with a 4-yard front-load commercial bin against a brick wall"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/secteurs/restaurants-restauration",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries/restaurants-foodservice",
+        "fr-CA": "https://wastebins.ca/fr/secteurs/restaurants-restauration",
+        "x-default": "https://wastebins.ca/industries/restaurants-foodservice"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Restaurants et restauration"
+        },
+        {
+          "level": 2,
+          "text": "Comment restaurants et restauration utilisent Wastebins.ca"
+        },
+        {
+          "level": 2,
+          "text": "Réservez une benne pour votre projet aujourd'hui."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://wastebins.ca/fr/secteurs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Restaurants et restauration",
+              "item": "https://wastebins.ca/fr/secteurs/restaurants-restauration"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/industries/restaurants-foodservice",
+    "copy": "Secteur desservi\n# Restaurants et restauration\nLes restaurants et opérateurs de restauration fonctionnent sur des horaires de rotation serrés — 2-3 collectes hebdomadaires pour service rapide, 3-5 hebdomadaires pour cuisines à service complet. Wastebins offre horaires fixes hebdomadaires avec le même chauffeur, même jour, même fenêtre, prix mensuel 120-580 $ selon taille et fréquence. Frais de basculement à coût, sans surcharges carburant, sans auto-escalation à renouvellement.\nLes opérateurs de franchise multi-emplacements synchronisent nos rotations de bennes avec leurs cycles POS — les livraisons plus lourdes déclenchent +1 collecte automatique. Nos bacs front-load 2/4/6 verges sont peints aux couleurs de franchise sans surcharge sur commandes de 3+ unités, avec garantie structurelle 5 ans et garantie peinture 2 ans. Les opérateurs ghost-kitchen coordonnent avec gestionnaires d'immeubles.\nNet-15 standard pour chaînes de 5+ emplacements. Frais de basculement à coût. Les opérateurs régionaux de restaurants avec 10-50 emplacements obtiennent un gestionnaire de compte dédié connaissant leurs patterns.\nNous supportons les audits de déchets pour programmes de certification franchise, rapports ESG aux parents corporate, et nettoyages d'urgence d'équipement (panne walk-in, décharge anti-incendie) à SLA 4 heures dans grands centres. Les comptes industrie restauration représentent 28 % de notre volume de vente commerciale — nous connaissons les patterns spécifiques aux cuisines et pouvons calibrer la fréquence selon vos cycles de prep quotidiens.\n## Comment restaurants et restauration utilisent Wastebins.ca\n- →Horaires de rotation de bennes hebdomadaires fixes\n- →Synchronisation multi-emplacements pour franchises\n- →Frais de basculement à coût sans marge\n- →Peinture personnalisée aux couleurs du restaurant\n## Réservez une benne pour votre projet aujourd'hui.\nLivraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale. Facturation net-15 pour comptes commerciaux.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

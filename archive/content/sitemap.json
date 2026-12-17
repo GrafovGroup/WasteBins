@@ -1,0 +1,2058 @@
+{
+  "/": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/",
+      "fr-CA": "/fr",
+      "x-default": "/"
+    }
+  },
+  "/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-a-dechets",
+      "x-default": "/dumpster-rental"
+    }
+  },
+  "/buy-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster",
+      "fr-CA": "/fr/acheter-conteneur",
+      "x-default": "/buy-dumpster"
+    }
+  },
+  "/commercial-bin-sales": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales",
+      "fr-CA": "/fr/vente-conteneur-commercial",
+      "x-default": "/commercial-bin-sales"
+    }
+  },
+  "/commercial-waste-receptacles": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux",
+      "x-default": "/commercial-waste-receptacles"
+    }
+  },
+  "/compactors": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compactors",
+      "fr-CA": "/fr/compacteurs",
+      "x-default": "/compactors"
+    }
+  },
+  "/construction-debris-bin-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/construction-debris-bin-rental",
+      "fr-CA": "/fr/location-conteneur-debris-construction",
+      "x-default": "/construction-debris-bin-rental"
+    }
+  },
+  "/commercial-bin-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-rental",
+      "fr-CA": "/fr/location-conteneur-commercial",
+      "x-default": "/commercial-bin-rental"
+    }
+  },
+  "/dumpster-rental-vs-junk-removal": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/dumpster-rental-vs-junk-removal",
+      "fr-CA": "/fr/location-conteneur-vs-collecte-rebuts",
+      "x-default": "/dumpster-rental-vs-junk-removal"
+    }
+  },
+  "/rent-vs-buy-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/rent-vs-buy-dumpster",
+      "fr-CA": "/fr/location-vs-achat-conteneur",
+      "x-default": "/rent-vs-buy-dumpster"
+    }
+  },
+  "/guides": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides",
+      "fr-CA": "/fr/guides-conteneurs",
+      "x-default": "/guides"
+    }
+  },
+  "/guides/dumpster-sizes": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-sizes",
+      "fr-CA": "/fr/guides-conteneurs/tailles-conteneur",
+      "x-default": "/guides/dumpster-sizes"
+    }
+  },
+  "/guides/dumpster-rental-cost": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-rental-cost",
+      "fr-CA": "/fr/guides-conteneurs/prix-location-conteneur",
+      "x-default": "/guides/dumpster-rental-cost"
+    }
+  },
+  "/guides/what-goes-in-a-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/what-goes-in-a-dumpster",
+      "fr-CA": "/fr/guides-conteneurs/quoi-mettre",
+      "x-default": "/guides/what-goes-in-a-dumpster"
+    }
+  },
+  "/guides/dumpster-permit-rules": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-permit-rules",
+      "fr-CA": "/fr/guides-conteneurs/permis-conteneur",
+      "x-default": "/guides/dumpster-permit-rules"
+    }
+  },
+  "/guides/dumpster-weight-limits": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-weight-limits",
+      "fr-CA": "/fr/guides-conteneurs/limites-poids",
+      "x-default": "/guides/dumpster-weight-limits"
+    }
+  },
+  "/guides/loading-a-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/loading-a-dumpster",
+      "fr-CA": "/fr/guides-conteneurs/chargement-conteneur",
+      "x-default": "/guides/loading-a-dumpster"
+    }
+  },
+  "/locations": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/locations",
+      "fr-CA": "/fr/villes",
+      "x-default": "/locations"
+    }
+  },
+  "/provinces": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/provinces",
+      "fr-CA": "/fr/provinces",
+      "x-default": "/provinces"
+    }
+  },
+  "/about": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/about",
+      "fr-CA": "/fr/a-propos",
+      "x-default": "/about"
+    }
+  },
+  "/contact": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/contact",
+      "fr-CA": "/fr/nous-joindre",
+      "x-default": "/contact"
+    }
+  },
+  "/quote": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/quote",
+      "fr-CA": "/fr/soumission",
+      "x-default": "/quote"
+    }
+  },
+  "/privacy": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/privacy",
+      "fr-CA": "/fr/confidentialite",
+      "x-default": "/privacy"
+    }
+  },
+  "/terms": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/terms",
+      "fr-CA": "/fr/conditions",
+      "x-default": "/terms"
+    }
+  },
+  "/blog": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/blog",
+      "fr-CA": "/fr/blogue",
+      "x-default": "/blog"
+    }
+  },
+  "/industries": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries",
+      "fr-CA": "/fr/secteurs",
+      "x-default": "/industries"
+    }
+  },
+  "/10-yard-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/10-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-10-verges",
+      "x-default": "/10-yard-dumpster-rental"
+    }
+  },
+  "/14-yard-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/14-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-14-verges",
+      "x-default": "/14-yard-dumpster-rental"
+    }
+  },
+  "/20-yard-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/20-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-20-verges",
+      "x-default": "/20-yard-dumpster-rental"
+    }
+  },
+  "/30-yard-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/30-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-30-verges",
+      "x-default": "/30-yard-dumpster-rental"
+    }
+  },
+  "/40-yard-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/40-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-40-verges",
+      "x-default": "/40-yard-dumpster-rental"
+    }
+  },
+  "/buy-dumpster/10-yard-roll-off": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/10-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-10-verges",
+      "x-default": "/buy-dumpster/10-yard-roll-off"
+    }
+  },
+  "/buy-dumpster/14-yard-roll-off": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/14-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-14-verges",
+      "x-default": "/buy-dumpster/14-yard-roll-off"
+    }
+  },
+  "/buy-dumpster/20-yard-roll-off": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/20-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-20-verges",
+      "x-default": "/buy-dumpster/20-yard-roll-off"
+    }
+  },
+  "/buy-dumpster/30-yard-roll-off": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/30-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-30-verges",
+      "x-default": "/buy-dumpster/30-yard-roll-off"
+    }
+  },
+  "/buy-dumpster/40-yard-roll-off": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/40-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-40-verges",
+      "x-default": "/buy-dumpster/40-yard-roll-off"
+    }
+  },
+  "/commercial-bin-sales/2-yard-front-load": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/2-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-2-verges",
+      "x-default": "/commercial-bin-sales/2-yard-front-load"
+    }
+  },
+  "/commercial-bin-sales/4-yard-front-load": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/4-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-4-verges",
+      "x-default": "/commercial-bin-sales/4-yard-front-load"
+    }
+  },
+  "/commercial-bin-sales/6-yard-front-load": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/6-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-6-verges",
+      "x-default": "/commercial-bin-sales/6-yard-front-load"
+    }
+  },
+  "/commercial-waste-receptacles/outdoor-garbage-bins": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/outdoor-garbage-bins",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/poubelles-exterieures-commerciales",
+      "x-default": "/commercial-waste-receptacles/outdoor-garbage-bins"
+    }
+  },
+  "/commercial-waste-receptacles/indoor-recycling-bins": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/indoor-recycling-bins",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/bacs-recyclage-interieurs",
+      "x-default": "/commercial-waste-receptacles/indoor-recycling-bins"
+    }
+  },
+  "/commercial-waste-receptacles/multi-stream-recycling-stations": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/multi-stream-recycling-stations",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/stations-recyclage-multi-flux",
+      "x-default": "/commercial-waste-receptacles/multi-stream-recycling-stations"
+    }
+  },
+  "/commercial-waste-receptacles/wheeled-carts": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/wheeled-carts",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/chariots-roulants",
+      "x-default": "/commercial-waste-receptacles/wheeled-carts"
+    }
+  },
+  "/blog/how-to-choose-dumpster-size-canada": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/blog/rent-vs-buy-dumpster-contractor-math": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/blog/construction-debris-disposal-canada-rules": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/industries/contractor-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/contractor-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-entrepreneur-general",
+      "x-default": "/industries/contractor-dumpster-rental"
+    }
+  },
+  "/industries/property-managers": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/property-managers",
+      "fr-CA": "/fr/secteurs/gestionnaires-immeubles",
+      "x-default": "/industries/property-managers"
+    }
+  },
+  "/industries/restaurants-foodservice": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/restaurants-foodservice",
+      "fr-CA": "/fr/secteurs/restaurants-restauration",
+      "x-default": "/industries/restaurants-foodservice"
+    }
+  },
+  "/industries/demolition-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/demolition-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-demolition",
+      "x-default": "/industries/demolition-dumpster-rental"
+    }
+  },
+  "/industries/roofing-dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/roofing-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-couvreur",
+      "x-default": "/industries/roofing-dumpster-rental"
+    }
+  },
+  "/industries/office-retail-commercial": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/office-retail-commercial",
+      "fr-CA": "/fr/secteurs/bureaux-commerces-detail",
+      "x-default": "/industries/office-retail-commercial"
+    }
+  },
+  "/industries/yard-outdoor-bin-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/yard-outdoor-bin-rental",
+      "fr-CA": "/fr/secteurs/bennes-travaux-exterieurs",
+      "x-default": "/industries/yard-outdoor-bin-rental"
+    }
+  },
+  "/industries/government-institutional": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/government-institutional",
+      "fr-CA": "/fr/secteurs/gouvernement-institutionnel",
+      "x-default": "/industries/government-institutional"
+    }
+  },
+  "/fr": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/",
+      "fr-CA": "/fr",
+      "x-default": "/"
+    }
+  },
+  "/fr/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-a-dechets",
+      "x-default": "/dumpster-rental"
+    }
+  },
+  "/fr/acheter-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster",
+      "fr-CA": "/fr/acheter-conteneur",
+      "x-default": "/buy-dumpster"
+    }
+  },
+  "/fr/location-conteneur-debris-construction": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/construction-debris-bin-rental",
+      "fr-CA": "/fr/location-conteneur-debris-construction",
+      "x-default": "/construction-debris-bin-rental"
+    }
+  },
+  "/fr/location-conteneur-commercial": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-rental",
+      "fr-CA": "/fr/location-conteneur-commercial",
+      "x-default": "/commercial-bin-rental"
+    }
+  },
+  "/fr/location-conteneur-vs-collecte-rebuts": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/dumpster-rental-vs-junk-removal",
+      "fr-CA": "/fr/location-conteneur-vs-collecte-rebuts",
+      "x-default": "/dumpster-rental-vs-junk-removal"
+    }
+  },
+  "/fr/location-vs-achat-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/rent-vs-buy-dumpster",
+      "fr-CA": "/fr/location-vs-achat-conteneur",
+      "x-default": "/rent-vs-buy-dumpster"
+    }
+  },
+  "/fr/guides-conteneurs": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides",
+      "fr-CA": "/fr/guides-conteneurs",
+      "x-default": "/guides"
+    }
+  },
+  "/fr/guides-conteneurs/tailles-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-sizes",
+      "fr-CA": "/fr/guides-conteneurs/tailles-conteneur",
+      "x-default": "/guides/dumpster-sizes"
+    }
+  },
+  "/fr/guides-conteneurs/prix-location-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-rental-cost",
+      "fr-CA": "/fr/guides-conteneurs/prix-location-conteneur",
+      "x-default": "/guides/dumpster-rental-cost"
+    }
+  },
+  "/fr/receptacles-dechets-commerciaux": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux",
+      "x-default": "/commercial-waste-receptacles"
+    }
+  },
+  "/fr/guides-conteneurs/permis-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-permit-rules",
+      "fr-CA": "/fr/guides-conteneurs/permis-conteneur",
+      "x-default": "/guides/dumpster-permit-rules"
+    }
+  },
+  "/fr/guides-conteneurs/limites-poids": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/dumpster-weight-limits",
+      "fr-CA": "/fr/guides-conteneurs/limites-poids",
+      "x-default": "/guides/dumpster-weight-limits"
+    }
+  },
+  "/fr/guides-conteneurs/chargement-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/loading-a-dumpster",
+      "fr-CA": "/fr/guides-conteneurs/chargement-conteneur",
+      "x-default": "/guides/loading-a-dumpster"
+    }
+  },
+  "/fr/guides-conteneurs/quoi-mettre": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guides/what-goes-in-a-dumpster",
+      "fr-CA": "/fr/guides-conteneurs/quoi-mettre",
+      "x-default": "/guides/what-goes-in-a-dumpster"
+    }
+  },
+  "/fr/villes": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/locations",
+      "fr-CA": "/fr/villes",
+      "x-default": "/locations"
+    }
+  },
+  "/fr/a-propos": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/about",
+      "fr-CA": "/fr/a-propos",
+      "x-default": "/about"
+    }
+  },
+  "/fr/nous-joindre": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/contact",
+      "fr-CA": "/fr/nous-joindre",
+      "x-default": "/contact"
+    }
+  },
+  "/fr/soumission": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/quote",
+      "fr-CA": "/fr/soumission",
+      "x-default": "/quote"
+    }
+  },
+  "/fr/confidentialite": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/privacy",
+      "fr-CA": "/fr/confidentialite",
+      "x-default": "/privacy"
+    }
+  },
+  "/fr/conditions": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/terms",
+      "fr-CA": "/fr/conditions",
+      "x-default": "/terms"
+    }
+  },
+  "/fr/blogue": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/blog",
+      "fr-CA": "/fr/blogue",
+      "x-default": "/blog"
+    }
+  },
+  "/fr/secteurs": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries",
+      "fr-CA": "/fr/secteurs",
+      "x-default": "/industries"
+    }
+  },
+  "/fr/location-conteneur-10-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/10-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-10-verges",
+      "x-default": "/10-yard-dumpster-rental"
+    }
+  },
+  "/fr/location-conteneur-14-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/14-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-14-verges",
+      "x-default": "/14-yard-dumpster-rental"
+    }
+  },
+  "/fr/location-conteneur-20-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/20-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-20-verges",
+      "x-default": "/20-yard-dumpster-rental"
+    }
+  },
+  "/fr/location-conteneur-30-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/30-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-30-verges",
+      "x-default": "/30-yard-dumpster-rental"
+    }
+  },
+  "/fr/location-conteneur-40-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/40-yard-dumpster-rental",
+      "fr-CA": "/fr/location-conteneur-40-verges",
+      "x-default": "/40-yard-dumpster-rental"
+    }
+  },
+  "/fr/acheter-conteneur/roll-off-10-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/10-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-10-verges",
+      "x-default": "/buy-dumpster/10-yard-roll-off"
+    }
+  },
+  "/fr/acheter-conteneur/roll-off-14-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/14-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-14-verges",
+      "x-default": "/buy-dumpster/14-yard-roll-off"
+    }
+  },
+  "/fr/acheter-conteneur/roll-off-20-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/20-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-20-verges",
+      "x-default": "/buy-dumpster/20-yard-roll-off"
+    }
+  },
+  "/fr/acheter-conteneur/roll-off-30-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/30-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-30-verges",
+      "x-default": "/buy-dumpster/30-yard-roll-off"
+    }
+  },
+  "/fr/acheter-conteneur/roll-off-40-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/buy-dumpster/40-yard-roll-off",
+      "fr-CA": "/fr/acheter-conteneur/roll-off-40-verges",
+      "x-default": "/buy-dumpster/40-yard-roll-off"
+    }
+  },
+  "/fr/vente-conteneur-commercial/chargement-frontal-2-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/2-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-2-verges",
+      "x-default": "/commercial-bin-sales/2-yard-front-load"
+    }
+  },
+  "/fr/vente-conteneur-commercial/chargement-frontal-4-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/4-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-4-verges",
+      "x-default": "/commercial-bin-sales/4-yard-front-load"
+    }
+  },
+  "/fr/vente-conteneur-commercial/chargement-frontal-6-verges": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-bin-sales/6-yard-front-load",
+      "fr-CA": "/fr/vente-conteneur-commercial/chargement-frontal-6-verges",
+      "x-default": "/commercial-bin-sales/6-yard-front-load"
+    }
+  },
+  "/fr/receptacles-dechets-commerciaux/poubelles-exterieures-commerciales": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/outdoor-garbage-bins",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/poubelles-exterieures-commerciales",
+      "x-default": "/commercial-waste-receptacles/outdoor-garbage-bins"
+    }
+  },
+  "/fr/receptacles-dechets-commerciaux/bacs-recyclage-interieurs": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/indoor-recycling-bins",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/bacs-recyclage-interieurs",
+      "x-default": "/commercial-waste-receptacles/indoor-recycling-bins"
+    }
+  },
+  "/fr/receptacles-dechets-commerciaux/stations-recyclage-multi-flux": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/multi-stream-recycling-stations",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/stations-recyclage-multi-flux",
+      "x-default": "/commercial-waste-receptacles/multi-stream-recycling-stations"
+    }
+  },
+  "/fr/receptacles-dechets-commerciaux/chariots-roulants": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/commercial-waste-receptacles/wheeled-carts",
+      "fr-CA": "/fr/receptacles-dechets-commerciaux/chariots-roulants",
+      "x-default": "/commercial-waste-receptacles/wheeled-carts"
+    }
+  },
+  "/fr/blogue/comment-choisir-taille-conteneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/fr/blogue/louer-ou-acheter-conteneur-entrepreneur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/fr/blogue/disposition-debris-construction-quebec": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/fr/secteurs/benne-entrepreneur-general": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/contractor-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-entrepreneur-general",
+      "x-default": "/industries/contractor-dumpster-rental"
+    }
+  },
+  "/fr/secteurs/gestionnaires-immeubles": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/property-managers",
+      "fr-CA": "/fr/secteurs/gestionnaires-immeubles",
+      "x-default": "/industries/property-managers"
+    }
+  },
+  "/fr/secteurs/restaurants-restauration": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/restaurants-foodservice",
+      "fr-CA": "/fr/secteurs/restaurants-restauration",
+      "x-default": "/industries/restaurants-foodservice"
+    }
+  },
+  "/fr/secteurs/benne-demolition": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/demolition-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-demolition",
+      "x-default": "/industries/demolition-dumpster-rental"
+    }
+  },
+  "/fr/secteurs/benne-couvreur": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/roofing-dumpster-rental",
+      "fr-CA": "/fr/secteurs/benne-couvreur",
+      "x-default": "/industries/roofing-dumpster-rental"
+    }
+  },
+  "/fr/secteurs/bureaux-commerces-detail": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/office-retail-commercial",
+      "fr-CA": "/fr/secteurs/bureaux-commerces-detail",
+      "x-default": "/industries/office-retail-commercial"
+    }
+  },
+  "/fr/secteurs/bennes-travaux-exterieurs": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/yard-outdoor-bin-rental",
+      "fr-CA": "/fr/secteurs/bennes-travaux-exterieurs",
+      "x-default": "/industries/yard-outdoor-bin-rental"
+    }
+  },
+  "/fr/secteurs/gouvernement-institutionnel": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/industries/government-institutional",
+      "fr-CA": "/fr/secteurs/gouvernement-institutionnel",
+      "x-default": "/industries/government-institutional"
+    }
+  },
+  "/toronto/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/toronto/dumpster-rental",
+      "fr-CA": "/fr/toronto/location-conteneur-a-dechets",
+      "x-default": "/toronto/dumpster-rental"
+    }
+  },
+  "/ottawa/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ottawa/dumpster-rental",
+      "fr-CA": "/fr/ottawa/location-conteneur-a-dechets",
+      "x-default": "/ottawa/dumpster-rental"
+    }
+  },
+  "/mississauga/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/mississauga/dumpster-rental",
+      "fr-CA": "/fr/mississauga/location-conteneur-a-dechets",
+      "x-default": "/mississauga/dumpster-rental"
+    }
+  },
+  "/brampton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/brampton/dumpster-rental",
+      "fr-CA": "/fr/brampton/location-conteneur-a-dechets",
+      "x-default": "/brampton/dumpster-rental"
+    }
+  },
+  "/hamilton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/hamilton/dumpster-rental",
+      "fr-CA": "/fr/hamilton/location-conteneur-a-dechets",
+      "x-default": "/hamilton/dumpster-rental"
+    }
+  },
+  "/london-on/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/london-on/dumpster-rental",
+      "fr-CA": "/fr/london-on/location-conteneur-a-dechets",
+      "x-default": "/london-on/dumpster-rental"
+    }
+  },
+  "/kitchener/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kitchener/dumpster-rental",
+      "fr-CA": "/fr/kitchener/location-conteneur-a-dechets",
+      "x-default": "/kitchener/dumpster-rental"
+    }
+  },
+  "/windsor/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/windsor/dumpster-rental",
+      "fr-CA": "/fr/windsor/location-conteneur-a-dechets",
+      "x-default": "/windsor/dumpster-rental"
+    }
+  },
+  "/barrie/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/barrie/dumpster-rental",
+      "fr-CA": "/fr/barrie/location-conteneur-a-dechets",
+      "x-default": "/barrie/dumpster-rental"
+    }
+  },
+  "/guelph/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guelph/dumpster-rental",
+      "fr-CA": "/fr/guelph/location-conteneur-a-dechets",
+      "x-default": "/guelph/dumpster-rental"
+    }
+  },
+  "/kingston/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kingston/dumpster-rental",
+      "fr-CA": "/fr/kingston/location-conteneur-a-dechets",
+      "x-default": "/kingston/dumpster-rental"
+    }
+  },
+  "/oakville/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/oakville/dumpster-rental",
+      "fr-CA": "/fr/oakville/location-conteneur-a-dechets",
+      "x-default": "/oakville/dumpster-rental"
+    }
+  },
+  "/markham/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/markham/dumpster-rental",
+      "fr-CA": "/fr/markham/location-conteneur-a-dechets",
+      "x-default": "/markham/dumpster-rental"
+    }
+  },
+  "/vaughan/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vaughan/dumpster-rental",
+      "fr-CA": "/fr/vaughan/location-conteneur-a-dechets",
+      "x-default": "/vaughan/dumpster-rental"
+    }
+  },
+  "/oshawa/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/oshawa/dumpster-rental",
+      "fr-CA": "/fr/oshawa/location-conteneur-a-dechets",
+      "x-default": "/oshawa/dumpster-rental"
+    }
+  },
+  "/burlington/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/burlington/dumpster-rental",
+      "fr-CA": "/fr/burlington/location-conteneur-a-dechets",
+      "x-default": "/burlington/dumpster-rental"
+    }
+  },
+  "/sudbury/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/sudbury/dumpster-rental",
+      "fr-CA": "/fr/sudbury/location-conteneur-a-dechets",
+      "x-default": "/sudbury/dumpster-rental"
+    }
+  },
+  "/st-catharines/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/st-catharines/dumpster-rental",
+      "fr-CA": "/fr/st-catharines/location-conteneur-a-dechets",
+      "x-default": "/st-catharines/dumpster-rental"
+    }
+  },
+  "/cambridge/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/cambridge/dumpster-rental",
+      "fr-CA": "/fr/cambridge/location-conteneur-a-dechets",
+      "x-default": "/cambridge/dumpster-rental"
+    }
+  },
+  "/ajax/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ajax/dumpster-rental",
+      "fr-CA": "/fr/ajax/location-conteneur-a-dechets",
+      "x-default": "/ajax/dumpster-rental"
+    }
+  },
+  "/whitby/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/whitby/dumpster-rental",
+      "fr-CA": "/fr/whitby/location-conteneur-a-dechets",
+      "x-default": "/whitby/dumpster-rental"
+    }
+  },
+  "/brantford/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/brantford/dumpster-rental",
+      "fr-CA": "/fr/brantford/location-conteneur-a-dechets",
+      "x-default": "/brantford/dumpster-rental"
+    }
+  },
+  "/peterborough/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/peterborough/dumpster-rental",
+      "fr-CA": "/fr/peterborough/location-conteneur-a-dechets",
+      "x-default": "/peterborough/dumpster-rental"
+    }
+  },
+  "/thunder-bay/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/thunder-bay/dumpster-rental",
+      "fr-CA": "/fr/thunder-bay/location-conteneur-a-dechets",
+      "x-default": "/thunder-bay/dumpster-rental"
+    }
+  },
+  "/niagara-falls/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/niagara-falls/dumpster-rental",
+      "fr-CA": "/fr/niagara-falls/location-conteneur-a-dechets",
+      "x-default": "/niagara-falls/dumpster-rental"
+    }
+  },
+  "/milton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/milton/dumpster-rental",
+      "fr-CA": "/fr/milton/location-conteneur-a-dechets",
+      "x-default": "/milton/dumpster-rental"
+    }
+  },
+  "/richmond-hill/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/richmond-hill/dumpster-rental",
+      "fr-CA": "/fr/richmond-hill/location-conteneur-a-dechets",
+      "x-default": "/richmond-hill/dumpster-rental"
+    }
+  },
+  "/clarington/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/clarington/dumpster-rental",
+      "fr-CA": "/fr/clarington/location-conteneur-a-dechets",
+      "x-default": "/clarington/dumpster-rental"
+    }
+  },
+  "/waterloo/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/waterloo/dumpster-rental",
+      "fr-CA": "/fr/waterloo/location-conteneur-a-dechets",
+      "x-default": "/waterloo/dumpster-rental"
+    }
+  },
+  "/vancouver/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vancouver/dumpster-rental",
+      "fr-CA": "/fr/vancouver/location-conteneur-a-dechets",
+      "x-default": "/vancouver/dumpster-rental"
+    }
+  },
+  "/surrey/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/surrey/dumpster-rental",
+      "fr-CA": "/fr/surrey/location-conteneur-a-dechets",
+      "x-default": "/surrey/dumpster-rental"
+    }
+  },
+  "/burnaby/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/burnaby/dumpster-rental",
+      "fr-CA": "/fr/burnaby/location-conteneur-a-dechets",
+      "x-default": "/burnaby/dumpster-rental"
+    }
+  },
+  "/richmond/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/richmond/dumpster-rental",
+      "fr-CA": "/fr/richmond/location-conteneur-a-dechets",
+      "x-default": "/richmond/dumpster-rental"
+    }
+  },
+  "/victoria/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/victoria/dumpster-rental",
+      "fr-CA": "/fr/victoria/location-conteneur-a-dechets",
+      "x-default": "/victoria/dumpster-rental"
+    }
+  },
+  "/kelowna/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kelowna/dumpster-rental",
+      "fr-CA": "/fr/kelowna/location-conteneur-a-dechets",
+      "x-default": "/kelowna/dumpster-rental"
+    }
+  },
+  "/coquitlam/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/coquitlam/dumpster-rental",
+      "fr-CA": "/fr/coquitlam/location-conteneur-a-dechets",
+      "x-default": "/coquitlam/dumpster-rental"
+    }
+  },
+  "/nanaimo/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/nanaimo/dumpster-rental",
+      "fr-CA": "/fr/nanaimo/location-conteneur-a-dechets",
+      "x-default": "/nanaimo/dumpster-rental"
+    }
+  },
+  "/abbotsford/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/abbotsford/dumpster-rental",
+      "fr-CA": "/fr/abbotsford/location-conteneur-a-dechets",
+      "x-default": "/abbotsford/dumpster-rental"
+    }
+  },
+  "/calgary/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/calgary/dumpster-rental",
+      "fr-CA": "/fr/calgary/location-conteneur-a-dechets",
+      "x-default": "/calgary/dumpster-rental"
+    }
+  },
+  "/edmonton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/edmonton/dumpster-rental",
+      "fr-CA": "/fr/edmonton/location-conteneur-a-dechets",
+      "x-default": "/edmonton/dumpster-rental"
+    }
+  },
+  "/red-deer/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/red-deer/dumpster-rental",
+      "fr-CA": "/fr/red-deer/location-conteneur-a-dechets",
+      "x-default": "/red-deer/dumpster-rental"
+    }
+  },
+  "/lethbridge/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/lethbridge/dumpster-rental",
+      "fr-CA": "/fr/lethbridge/location-conteneur-a-dechets",
+      "x-default": "/lethbridge/dumpster-rental"
+    }
+  },
+  "/montreal/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/montreal/dumpster-rental",
+      "fr-CA": "/fr/montreal/location-conteneur-a-dechets",
+      "x-default": "/montreal/dumpster-rental"
+    }
+  },
+  "/quebec-city/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/quebec-city/dumpster-rental",
+      "fr-CA": "/fr/quebec-city/location-conteneur-a-dechets",
+      "x-default": "/quebec-city/dumpster-rental"
+    }
+  },
+  "/laval/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/laval/dumpster-rental",
+      "fr-CA": "/fr/laval/location-conteneur-a-dechets",
+      "x-default": "/laval/dumpster-rental"
+    }
+  },
+  "/gatineau/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/gatineau/dumpster-rental",
+      "fr-CA": "/fr/gatineau/location-conteneur-a-dechets",
+      "x-default": "/gatineau/dumpster-rental"
+    }
+  },
+  "/longueuil/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/longueuil/dumpster-rental",
+      "fr-CA": "/fr/longueuil/location-conteneur-a-dechets",
+      "x-default": "/longueuil/dumpster-rental"
+    }
+  },
+  "/sherbrooke/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/sherbrooke/dumpster-rental",
+      "fr-CA": "/fr/sherbrooke/location-conteneur-a-dechets",
+      "x-default": "/sherbrooke/dumpster-rental"
+    }
+  },
+  "/levis/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/levis/dumpster-rental",
+      "fr-CA": "/fr/levis/location-conteneur-a-dechets",
+      "x-default": "/levis/dumpster-rental"
+    }
+  },
+  "/trois-rivieres/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/trois-rivieres/dumpster-rental",
+      "fr-CA": "/fr/trois-rivieres/location-conteneur-a-dechets",
+      "x-default": "/trois-rivieres/dumpster-rental"
+    }
+  },
+  "/saguenay/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saguenay/dumpster-rental",
+      "fr-CA": "/fr/saguenay/location-conteneur-a-dechets",
+      "x-default": "/saguenay/dumpster-rental"
+    }
+  },
+  "/winnipeg/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/winnipeg/dumpster-rental",
+      "fr-CA": "/fr/winnipeg/location-conteneur-a-dechets",
+      "x-default": "/winnipeg/dumpster-rental"
+    }
+  },
+  "/saskatoon/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saskatoon/dumpster-rental",
+      "fr-CA": "/fr/saskatoon/location-conteneur-a-dechets",
+      "x-default": "/saskatoon/dumpster-rental"
+    }
+  },
+  "/regina/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/regina/dumpster-rental",
+      "fr-CA": "/fr/regina/location-conteneur-a-dechets",
+      "x-default": "/regina/dumpster-rental"
+    }
+  },
+  "/halifax/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/halifax/dumpster-rental",
+      "fr-CA": "/fr/halifax/location-conteneur-a-dechets",
+      "x-default": "/halifax/dumpster-rental"
+    }
+  },
+  "/fredericton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/fredericton/dumpster-rental",
+      "fr-CA": "/fr/fredericton/location-conteneur-a-dechets",
+      "x-default": "/fredericton/dumpster-rental"
+    }
+  },
+  "/saint-john/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saint-john/dumpster-rental",
+      "fr-CA": "/fr/saint-john/location-conteneur-a-dechets",
+      "x-default": "/saint-john/dumpster-rental"
+    }
+  },
+  "/moncton/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/moncton/dumpster-rental",
+      "fr-CA": "/fr/moncton/location-conteneur-a-dechets",
+      "x-default": "/moncton/dumpster-rental"
+    }
+  },
+  "/st-johns/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/st-johns/dumpster-rental",
+      "fr-CA": "/fr/st-johns/location-conteneur-a-dechets",
+      "x-default": "/st-johns/dumpster-rental"
+    }
+  },
+  "/charlottetown/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/charlottetown/dumpster-rental",
+      "fr-CA": "/fr/charlottetown/location-conteneur-a-dechets",
+      "x-default": "/charlottetown/dumpster-rental"
+    }
+  },
+  "/toronto/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/toronto/dumpster-bylaws-permit",
+      "fr-CA": "/fr/toronto/reglements-conteneur-permis",
+      "x-default": "/toronto/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/toronto/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/toronto/dumpster-bylaws-permit",
+      "fr-CA": "/fr/toronto/reglements-conteneur-permis",
+      "x-default": "/toronto/dumpster-bylaws-permit"
+    }
+  },
+  "/calgary/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/calgary/dumpster-bylaws-permit",
+      "fr-CA": "/fr/calgary/reglements-conteneur-permis",
+      "x-default": "/calgary/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/calgary/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/calgary/dumpster-bylaws-permit",
+      "fr-CA": "/fr/calgary/reglements-conteneur-permis",
+      "x-default": "/calgary/dumpster-bylaws-permit"
+    }
+  },
+  "/vancouver/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vancouver/dumpster-bylaws-permit",
+      "fr-CA": "/fr/vancouver/reglements-conteneur-permis",
+      "x-default": "/vancouver/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/vancouver/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vancouver/dumpster-bylaws-permit",
+      "fr-CA": "/fr/vancouver/reglements-conteneur-permis",
+      "x-default": "/vancouver/dumpster-bylaws-permit"
+    }
+  },
+  "/montreal/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/montreal/dumpster-bylaws-permit",
+      "fr-CA": "/fr/montreal/reglements-conteneur-permis",
+      "x-default": "/montreal/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/montreal/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/montreal/dumpster-bylaws-permit",
+      "fr-CA": "/fr/montreal/reglements-conteneur-permis",
+      "x-default": "/montreal/dumpster-bylaws-permit"
+    }
+  },
+  "/ottawa/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ottawa/dumpster-bylaws-permit",
+      "fr-CA": "/fr/ottawa/reglements-conteneur-permis",
+      "x-default": "/ottawa/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/ottawa/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ottawa/dumpster-bylaws-permit",
+      "fr-CA": "/fr/ottawa/reglements-conteneur-permis",
+      "x-default": "/ottawa/dumpster-bylaws-permit"
+    }
+  },
+  "/edmonton/dumpster-bylaws-permit": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/edmonton/dumpster-bylaws-permit",
+      "fr-CA": "/fr/edmonton/reglements-conteneur-permis",
+      "x-default": "/edmonton/dumpster-bylaws-permit"
+    }
+  },
+  "/fr/edmonton/reglements-conteneur-permis": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/edmonton/dumpster-bylaws-permit",
+      "fr-CA": "/fr/edmonton/reglements-conteneur-permis",
+      "x-default": "/edmonton/dumpster-bylaws-permit"
+    }
+  },
+  "/compare": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare",
+      "fr-CA": "/fr/comparaison",
+      "x-default": "/compare"
+    }
+  },
+  "/fr/comparaison": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare",
+      "fr-CA": "/fr/comparaison",
+      "x-default": "/compare"
+    }
+  },
+  "/compare/wastebins-vs-bin-there-dump-that": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-bin-there-dump-that",
+      "fr-CA": "/fr/comparaison/wastebins-vs-bin-there-dump-that",
+      "x-default": "/compare/wastebins-vs-bin-there-dump-that"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-bin-there-dump-that": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-bin-there-dump-that",
+      "fr-CA": "/fr/comparaison/wastebins-vs-bin-there-dump-that",
+      "x-default": "/compare/wastebins-vs-bin-there-dump-that"
+    }
+  },
+  "/compare/wastebins-vs-1-800-got-junk": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-1-800-got-junk",
+      "fr-CA": "/fr/comparaison/wastebins-vs-1-800-got-junk",
+      "x-default": "/compare/wastebins-vs-1-800-got-junk"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-1-800-got-junk": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-1-800-got-junk",
+      "fr-CA": "/fr/comparaison/wastebins-vs-1-800-got-junk",
+      "x-default": "/compare/wastebins-vs-1-800-got-junk"
+    }
+  },
+  "/compare/wastebins-vs-junk-king": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-junk-king",
+      "fr-CA": "/fr/comparaison/wastebins-vs-junk-king",
+      "x-default": "/compare/wastebins-vs-junk-king"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-junk-king": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-junk-king",
+      "fr-CA": "/fr/comparaison/wastebins-vs-junk-king",
+      "x-default": "/compare/wastebins-vs-junk-king"
+    }
+  },
+  "/compare/wastebins-vs-waste-management": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-waste-management",
+      "fr-CA": "/fr/comparaison/wastebins-vs-waste-management",
+      "x-default": "/compare/wastebins-vs-waste-management"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-waste-management": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-waste-management",
+      "fr-CA": "/fr/comparaison/wastebins-vs-waste-management",
+      "x-default": "/compare/wastebins-vs-waste-management"
+    }
+  },
+  "/compare/wastebins-vs-redbox-plus": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-redbox-plus",
+      "fr-CA": "/fr/comparaison/wastebins-vs-redbox-plus",
+      "x-default": "/compare/wastebins-vs-redbox-plus"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-redbox-plus": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-redbox-plus",
+      "fr-CA": "/fr/comparaison/wastebins-vs-redbox-plus",
+      "x-default": "/compare/wastebins-vs-redbox-plus"
+    }
+  },
+  "/compare/wastebins-vs-dumpsters-com": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-dumpsters-com",
+      "fr-CA": "/fr/comparaison/wastebins-vs-dumpsters-com",
+      "x-default": "/compare/wastebins-vs-dumpsters-com"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-dumpsters-com": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-dumpsters-com",
+      "fr-CA": "/fr/comparaison/wastebins-vs-dumpsters-com",
+      "x-default": "/compare/wastebins-vs-dumpsters-com"
+    }
+  },
+  "/compare/wastebins-vs-budget-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-budget-dumpster",
+      "fr-CA": "/fr/comparaison/wastebins-vs-budget-dumpster",
+      "x-default": "/compare/wastebins-vs-budget-dumpster"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-budget-dumpster": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-budget-dumpster",
+      "fr-CA": "/fr/comparaison/wastebins-vs-budget-dumpster",
+      "x-default": "/compare/wastebins-vs-budget-dumpster"
+    }
+  },
+  "/compare/wastebins-vs-haul-away": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-haul-away",
+      "fr-CA": "/fr/comparaison/wastebins-vs-haul-away",
+      "x-default": "/compare/wastebins-vs-haul-away"
+    }
+  },
+  "/fr/comparaison/wastebins-vs-haul-away": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/compare/wastebins-vs-haul-away",
+      "fr-CA": "/fr/comparaison/wastebins-vs-haul-away",
+      "x-default": "/compare/wastebins-vs-haul-away"
+    }
+  },
+  "/fr/toronto/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/toronto/dumpster-rental",
+      "fr-CA": "/fr/toronto/location-conteneur-a-dechets",
+      "x-default": "/toronto/dumpster-rental"
+    }
+  },
+  "/fr/ottawa/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ottawa/dumpster-rental",
+      "fr-CA": "/fr/ottawa/location-conteneur-a-dechets",
+      "x-default": "/ottawa/dumpster-rental"
+    }
+  },
+  "/fr/mississauga/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/mississauga/dumpster-rental",
+      "fr-CA": "/fr/mississauga/location-conteneur-a-dechets",
+      "x-default": "/mississauga/dumpster-rental"
+    }
+  },
+  "/fr/brampton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/brampton/dumpster-rental",
+      "fr-CA": "/fr/brampton/location-conteneur-a-dechets",
+      "x-default": "/brampton/dumpster-rental"
+    }
+  },
+  "/fr/hamilton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/hamilton/dumpster-rental",
+      "fr-CA": "/fr/hamilton/location-conteneur-a-dechets",
+      "x-default": "/hamilton/dumpster-rental"
+    }
+  },
+  "/fr/london-on/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/london-on/dumpster-rental",
+      "fr-CA": "/fr/london-on/location-conteneur-a-dechets",
+      "x-default": "/london-on/dumpster-rental"
+    }
+  },
+  "/fr/kitchener/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kitchener/dumpster-rental",
+      "fr-CA": "/fr/kitchener/location-conteneur-a-dechets",
+      "x-default": "/kitchener/dumpster-rental"
+    }
+  },
+  "/fr/windsor/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/windsor/dumpster-rental",
+      "fr-CA": "/fr/windsor/location-conteneur-a-dechets",
+      "x-default": "/windsor/dumpster-rental"
+    }
+  },
+  "/fr/barrie/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/barrie/dumpster-rental",
+      "fr-CA": "/fr/barrie/location-conteneur-a-dechets",
+      "x-default": "/barrie/dumpster-rental"
+    }
+  },
+  "/fr/guelph/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/guelph/dumpster-rental",
+      "fr-CA": "/fr/guelph/location-conteneur-a-dechets",
+      "x-default": "/guelph/dumpster-rental"
+    }
+  },
+  "/fr/kingston/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kingston/dumpster-rental",
+      "fr-CA": "/fr/kingston/location-conteneur-a-dechets",
+      "x-default": "/kingston/dumpster-rental"
+    }
+  },
+  "/fr/oakville/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/oakville/dumpster-rental",
+      "fr-CA": "/fr/oakville/location-conteneur-a-dechets",
+      "x-default": "/oakville/dumpster-rental"
+    }
+  },
+  "/fr/markham/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/markham/dumpster-rental",
+      "fr-CA": "/fr/markham/location-conteneur-a-dechets",
+      "x-default": "/markham/dumpster-rental"
+    }
+  },
+  "/fr/vaughan/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vaughan/dumpster-rental",
+      "fr-CA": "/fr/vaughan/location-conteneur-a-dechets",
+      "x-default": "/vaughan/dumpster-rental"
+    }
+  },
+  "/fr/oshawa/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/oshawa/dumpster-rental",
+      "fr-CA": "/fr/oshawa/location-conteneur-a-dechets",
+      "x-default": "/oshawa/dumpster-rental"
+    }
+  },
+  "/fr/burlington/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/burlington/dumpster-rental",
+      "fr-CA": "/fr/burlington/location-conteneur-a-dechets",
+      "x-default": "/burlington/dumpster-rental"
+    }
+  },
+  "/fr/sudbury/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/sudbury/dumpster-rental",
+      "fr-CA": "/fr/sudbury/location-conteneur-a-dechets",
+      "x-default": "/sudbury/dumpster-rental"
+    }
+  },
+  "/fr/st-catharines/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/st-catharines/dumpster-rental",
+      "fr-CA": "/fr/st-catharines/location-conteneur-a-dechets",
+      "x-default": "/st-catharines/dumpster-rental"
+    }
+  },
+  "/fr/cambridge/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/cambridge/dumpster-rental",
+      "fr-CA": "/fr/cambridge/location-conteneur-a-dechets",
+      "x-default": "/cambridge/dumpster-rental"
+    }
+  },
+  "/fr/ajax/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/ajax/dumpster-rental",
+      "fr-CA": "/fr/ajax/location-conteneur-a-dechets",
+      "x-default": "/ajax/dumpster-rental"
+    }
+  },
+  "/fr/whitby/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/whitby/dumpster-rental",
+      "fr-CA": "/fr/whitby/location-conteneur-a-dechets",
+      "x-default": "/whitby/dumpster-rental"
+    }
+  },
+  "/fr/brantford/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/brantford/dumpster-rental",
+      "fr-CA": "/fr/brantford/location-conteneur-a-dechets",
+      "x-default": "/brantford/dumpster-rental"
+    }
+  },
+  "/fr/peterborough/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/peterborough/dumpster-rental",
+      "fr-CA": "/fr/peterborough/location-conteneur-a-dechets",
+      "x-default": "/peterborough/dumpster-rental"
+    }
+  },
+  "/fr/thunder-bay/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/thunder-bay/dumpster-rental",
+      "fr-CA": "/fr/thunder-bay/location-conteneur-a-dechets",
+      "x-default": "/thunder-bay/dumpster-rental"
+    }
+  },
+  "/fr/niagara-falls/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/niagara-falls/dumpster-rental",
+      "fr-CA": "/fr/niagara-falls/location-conteneur-a-dechets",
+      "x-default": "/niagara-falls/dumpster-rental"
+    }
+  },
+  "/fr/milton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/milton/dumpster-rental",
+      "fr-CA": "/fr/milton/location-conteneur-a-dechets",
+      "x-default": "/milton/dumpster-rental"
+    }
+  },
+  "/fr/richmond-hill/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/richmond-hill/dumpster-rental",
+      "fr-CA": "/fr/richmond-hill/location-conteneur-a-dechets",
+      "x-default": "/richmond-hill/dumpster-rental"
+    }
+  },
+  "/fr/clarington/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/clarington/dumpster-rental",
+      "fr-CA": "/fr/clarington/location-conteneur-a-dechets",
+      "x-default": "/clarington/dumpster-rental"
+    }
+  },
+  "/fr/waterloo/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/waterloo/dumpster-rental",
+      "fr-CA": "/fr/waterloo/location-conteneur-a-dechets",
+      "x-default": "/waterloo/dumpster-rental"
+    }
+  },
+  "/fr/vancouver/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/vancouver/dumpster-rental",
+      "fr-CA": "/fr/vancouver/location-conteneur-a-dechets",
+      "x-default": "/vancouver/dumpster-rental"
+    }
+  },
+  "/fr/surrey/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/surrey/dumpster-rental",
+      "fr-CA": "/fr/surrey/location-conteneur-a-dechets",
+      "x-default": "/surrey/dumpster-rental"
+    }
+  },
+  "/fr/burnaby/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/burnaby/dumpster-rental",
+      "fr-CA": "/fr/burnaby/location-conteneur-a-dechets",
+      "x-default": "/burnaby/dumpster-rental"
+    }
+  },
+  "/fr/richmond/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/richmond/dumpster-rental",
+      "fr-CA": "/fr/richmond/location-conteneur-a-dechets",
+      "x-default": "/richmond/dumpster-rental"
+    }
+  },
+  "/fr/victoria/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/victoria/dumpster-rental",
+      "fr-CA": "/fr/victoria/location-conteneur-a-dechets",
+      "x-default": "/victoria/dumpster-rental"
+    }
+  },
+  "/fr/kelowna/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/kelowna/dumpster-rental",
+      "fr-CA": "/fr/kelowna/location-conteneur-a-dechets",
+      "x-default": "/kelowna/dumpster-rental"
+    }
+  },
+  "/fr/coquitlam/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/coquitlam/dumpster-rental",
+      "fr-CA": "/fr/coquitlam/location-conteneur-a-dechets",
+      "x-default": "/coquitlam/dumpster-rental"
+    }
+  },
+  "/fr/nanaimo/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/nanaimo/dumpster-rental",
+      "fr-CA": "/fr/nanaimo/location-conteneur-a-dechets",
+      "x-default": "/nanaimo/dumpster-rental"
+    }
+  },
+  "/fr/abbotsford/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/abbotsford/dumpster-rental",
+      "fr-CA": "/fr/abbotsford/location-conteneur-a-dechets",
+      "x-default": "/abbotsford/dumpster-rental"
+    }
+  },
+  "/fr/calgary/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/calgary/dumpster-rental",
+      "fr-CA": "/fr/calgary/location-conteneur-a-dechets",
+      "x-default": "/calgary/dumpster-rental"
+    }
+  },
+  "/fr/edmonton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/edmonton/dumpster-rental",
+      "fr-CA": "/fr/edmonton/location-conteneur-a-dechets",
+      "x-default": "/edmonton/dumpster-rental"
+    }
+  },
+  "/fr/red-deer/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/red-deer/dumpster-rental",
+      "fr-CA": "/fr/red-deer/location-conteneur-a-dechets",
+      "x-default": "/red-deer/dumpster-rental"
+    }
+  },
+  "/fr/lethbridge/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/lethbridge/dumpster-rental",
+      "fr-CA": "/fr/lethbridge/location-conteneur-a-dechets",
+      "x-default": "/lethbridge/dumpster-rental"
+    }
+  },
+  "/fr/montreal/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/montreal/dumpster-rental",
+      "fr-CA": "/fr/montreal/location-conteneur-a-dechets",
+      "x-default": "/montreal/dumpster-rental"
+    }
+  },
+  "/fr/quebec-city/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/quebec-city/dumpster-rental",
+      "fr-CA": "/fr/quebec-city/location-conteneur-a-dechets",
+      "x-default": "/quebec-city/dumpster-rental"
+    }
+  },
+  "/fr/laval/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/laval/dumpster-rental",
+      "fr-CA": "/fr/laval/location-conteneur-a-dechets",
+      "x-default": "/laval/dumpster-rental"
+    }
+  },
+  "/fr/gatineau/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/gatineau/dumpster-rental",
+      "fr-CA": "/fr/gatineau/location-conteneur-a-dechets",
+      "x-default": "/gatineau/dumpster-rental"
+    }
+  },
+  "/fr/longueuil/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/longueuil/dumpster-rental",
+      "fr-CA": "/fr/longueuil/location-conteneur-a-dechets",
+      "x-default": "/longueuil/dumpster-rental"
+    }
+  },
+  "/fr/sherbrooke/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/sherbrooke/dumpster-rental",
+      "fr-CA": "/fr/sherbrooke/location-conteneur-a-dechets",
+      "x-default": "/sherbrooke/dumpster-rental"
+    }
+  },
+  "/fr/levis/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/levis/dumpster-rental",
+      "fr-CA": "/fr/levis/location-conteneur-a-dechets",
+      "x-default": "/levis/dumpster-rental"
+    }
+  },
+  "/fr/trois-rivieres/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/trois-rivieres/dumpster-rental",
+      "fr-CA": "/fr/trois-rivieres/location-conteneur-a-dechets",
+      "x-default": "/trois-rivieres/dumpster-rental"
+    }
+  },
+  "/fr/saguenay/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saguenay/dumpster-rental",
+      "fr-CA": "/fr/saguenay/location-conteneur-a-dechets",
+      "x-default": "/saguenay/dumpster-rental"
+    }
+  },
+  "/fr/winnipeg/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/winnipeg/dumpster-rental",
+      "fr-CA": "/fr/winnipeg/location-conteneur-a-dechets",
+      "x-default": "/winnipeg/dumpster-rental"
+    }
+  },
+  "/fr/saskatoon/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saskatoon/dumpster-rental",
+      "fr-CA": "/fr/saskatoon/location-conteneur-a-dechets",
+      "x-default": "/saskatoon/dumpster-rental"
+    }
+  },
+  "/fr/regina/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/regina/dumpster-rental",
+      "fr-CA": "/fr/regina/location-conteneur-a-dechets",
+      "x-default": "/regina/dumpster-rental"
+    }
+  },
+  "/fr/halifax/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/halifax/dumpster-rental",
+      "fr-CA": "/fr/halifax/location-conteneur-a-dechets",
+      "x-default": "/halifax/dumpster-rental"
+    }
+  },
+  "/fr/fredericton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/fredericton/dumpster-rental",
+      "fr-CA": "/fr/fredericton/location-conteneur-a-dechets",
+      "x-default": "/fredericton/dumpster-rental"
+    }
+  },
+  "/fr/saint-john/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/saint-john/dumpster-rental",
+      "fr-CA": "/fr/saint-john/location-conteneur-a-dechets",
+      "x-default": "/saint-john/dumpster-rental"
+    }
+  },
+  "/fr/moncton/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/moncton/dumpster-rental",
+      "fr-CA": "/fr/moncton/location-conteneur-a-dechets",
+      "x-default": "/moncton/dumpster-rental"
+    }
+  },
+  "/fr/st-johns/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/st-johns/dumpster-rental",
+      "fr-CA": "/fr/st-johns/location-conteneur-a-dechets",
+      "x-default": "/st-johns/dumpster-rental"
+    }
+  },
+  "/fr/charlottetown/location-conteneur-a-dechets": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {
+      "en-CA": "/charlottetown/dumpster-rental",
+      "fr-CA": "/fr/charlottetown/location-conteneur-a-dechets",
+      "x-default": "/charlottetown/dumpster-rental"
+    }
+  },
+  "/ontario/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/british-columbia/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/alberta/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/quebec/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/manitoba/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/saskatchewan/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/nova-scotia/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/new-brunswick/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/newfoundland/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  },
+  "/prince-edward-island/dumpster-rental": {
+    "lastmod": "2026-11-29T14:02:43.616Z",
+    "alternates": {}
+  }
+}

@@ -1,0 +1,769 @@
+[
+  {
+    "path": "/fr/blogue/comment-choisir-taille-conteneur",
+    "url": "https://wastebins.ca/fr/blogue/comment-choisir-taille-conteneur",
+    "language": "fr",
+    "type": "articles",
+    "source": "site/fr/blogue/comment-choisir-taille-conteneur/index.html",
+    "seo": {
+      "title": "Choisir la bonne taille de conteneur | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Tailles de conteneurs (10, 14, 20, 30, 40 verges) avec calcul de volume, plafonds de poids et les trois erreurs de dimensionnement les plus fréquentes."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Choisir la bonne taille de conteneur"
+        },
+        {
+          "property": "og:description",
+          "content": "Tailles de conteneurs (10, 14, 20, 30, 40 verges) avec calcul de volume, plafonds de poids et les trois erreurs de dimensionnement les plus fréquentes."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/blogue/comment-choisir-taille-conteneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/cities/montreal-hero.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Choisir la bonne taille de conteneur"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-05-12"
+        },
+        {
+          "property": "article:author",
+          "content": "Répartition Wastebins"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Choisir la bonne taille de conteneur"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Tailles de conteneurs (10, 14, 20, 30, 40 verges) avec calcul de volume, plafonds de poids et les trois erreurs de dimensionnement les plus fréquentes."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/cities/montreal-hero.webp"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/blogue/comment-choisir-taille-conteneur",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Choisir la bonne taille de conteneur"
+        },
+        {
+          "level": 2,
+          "text": "Points clés"
+        },
+        {
+          "level": 2,
+          "text": "Les cinq tailles, en mots clairs"
+        },
+        {
+          "level": 2,
+          "text": "La math : verges cubes versus camionnettes"
+        },
+        {
+          "level": 2,
+          "text": "Les trois erreurs de dimensionnement les plus fréquentes"
+        },
+        {
+          "level": 3,
+          "text": "1. Dimensionner pour le volume quand le poids est la contrainte."
+        },
+        {
+          "level": 3,
+          "text": "2. Oublier que le gypse et le bois se compactent mal."
+        },
+        {
+          "level": 3,
+          "text": "3. Dépasser la ligne de remplissage."
+        },
+        {
+          "level": 2,
+          "text": "Ce qu'on ne met dans aucune taille"
+        },
+        {
+          "level": 2,
+          "text": "Réserver la bonne benne"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://wastebins.ca/fr/blogue"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Choisir la bonne taille de conteneur",
+              "item": "https://wastebins.ca/fr/blogue/comment-choisir-taille-conteneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Choisir la bonne taille de conteneur",
+          "description": "Tailles de conteneurs (10, 14, 20, 30, 40 verges) avec calcul de volume, plafonds de poids et les trois erreurs de dimensionnement les plus fréquentes.",
+          "datePublished": "2026-05-12",
+          "dateModified": "2026-05-12",
+          "inLanguage": "fr-CA",
+          "author": {
+            "@type": "Organization",
+            "name": "Répartition Wastebins"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Wastebins.ca",
+            "url": "https://wastebins.ca"
+          },
+          "mainEntityOfPage": "https://wastebins.ca/fr/blogue/comment-choisir-taille-conteneur"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "49a3854d5bcb5db9",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/",
+    "copy": "Blogue·guides·6 min de lecture\n# Choisir la bonne taille de conteneur\nLa 14 verges convient à 95 % des rénovations résidentielles. Voici comment savoir si vous êtes dans le 5 % qui doit monter ou descendre.\nPar Répartition Wastebins · 12 mai 2026\n## Points clés\n- →La 14 verges gère 95 % des rénovations résidentielles — c'est la benne la plus louée au Québec.\n- →Béton, brique et bardeaux sont bornés par le poids — une 20 verges atteint son plafond avant d'être pleine.\n- →Coupez le bois et le gypse pour 30-40 % plus de volume dans la même benne.\n- →Livraison le jour même dans 9 villes québécoises si réservé avant 11h heure locale.\nChaque semaine notre équipe de répartition prend 40-50 appels qui commencent par la même phrase : « Je pense avoir besoin d'une 14 verges, mais je ne suis pas sûr. » La bonne nouvelle, c'est que 14 est correct environ 95 % du temps pour la rénovation résidentielle. La mauvaise nouvelle, c'est que les 5 % qui se trompent finissent soit par payer pour de l'air vide, soit par atteindre le plafond de poids au jour 3. Voici la math qu'on parcourt avec chaque appelant.\n## Les cinq tailles, en mots clairs\nTout haulier canadien stocke à peu près les mêmes cinq tailles roll-off. Les chiffres réfèrent au volume interne en verges cubes — pas au poids, pas à l'empreinte au sol. Voici ce que chaque taille fait vraiment :\n- 10 verges (~3 camionnettes, plafond 2-3 tonnes, 14′×7′×4′) : nettoyage de pièce, petite rénovation de salle de bain, démolition de patio.\n- 14 verges (~4-5 camionnettes, plafond 4 tonnes, 16′×7′×4,5′) : rénovation de cuisine, sous-sol, projet moyen. Notre benne la plus louée — convient à 95 % des chantiers résidentiels.\n- 20 verges (~7 camionnettes, plafond 5 tonnes, 22′×7,5′×4,5′) : rénovation complète, réfection de toit (bardeaux mono-couche), grand débarras.\n- 30 verges (~10 camionnettes, plafond 7 tonnes, 22′×7,5′×6′) : démolition, réfection double-couche, aménagement commercial.\n- 40 verges (~14 camionnettes, plafond 10 tonnes, 22′×7,5′×8′) : construction neuve, démolition commerciale majeure, nettoyage industriel.\n## La math : verges cubes versus camionnettes\nLa plupart des propriétaires mesurent les débris en camionnettes parce que c'est l'unité qu'ils comprennent. Une demi-tonne standard tient environ 2,5 verges cubes au bord. La conversion : divisez l'estimation en camionnettes par 2,5 pour obtenir les verges, puis ajoutez 30 % pour la compaction et les vides d'air. Une rénovation de cuisine qui « ressemble à 4 camionnettes » fait 4 × 2,5 × 1,3 ≈ 13 verges cubes — exactement pourquoi la 14 verges est notre benne la plus louée.\n## Les trois erreurs de dimensionnement les plus fréquentes\n### 1. Dimensionner pour le volume quand le poids est la contrainte.\nBéton, brique, asphalte, terre et bardeaux sont bornés par le poids, pas par le volume. Une 20 verges pleine de béton propre pèse environ 14 tonnes — bien au-delà de notre plafond de 5 tonnes. Si vos débris sont surtout du matériel lourd, descendez à 10 verges ou faites deux locations. Voir le guide des limites de poids pour les plafonds par matériau.\n### 2. Oublier que le gypse et le bois se compactent mal.\nLe bois long et les grandes feuilles de gypse créent des poches d'air. Une benne chargée de 2×4 de 12 pieds sans débitage paraît 80 % pleine à 50 % de volume réel. Coupez le bois à moins de 6 pieds et brisez le gypse en morceaux gérables avant de jeter — vous tiendrez 30-40 % de plus dans la même benne.\n### 3. Dépasser la ligne de remplissage.\nChaque benne a une ligne de remplissage en haut (généralement peinte). La réglementation provinciale du transport interdit le transport de débris au-dessus de cette ligne — les chauffeurs refuseront de charger, et vous paierez des frais de retour. Si vous la dépassez, appelez la répartition pour une benne supplémentaire, ne forcez pas une bâche par-dessus.\nRègle pratique : entre deux tailles, montez. La différence de prix entre une 14 verges (449 $) et une 20 verges (569 $) est de 120 $. Le coût d'avoir besoin de réserver une deuxième benne en plein chantier est de 369-569 $ plus une deuxième journée de livraison. La math gagne.\n## Ce qu'on ne met dans aucune taille\nAucune benne au Canada n'accepte : déchets dangereux, peinture liquide, huile à moteur, bonbonnes de propane, électros avec réfrigérants (sauf vidés et certifiés), pneus, batteries au plomb, amiante, ou électroniques. Chacun a sa filière provinciale — voir notre guide quoi mettre dans un conteneur pour la liste détaillée.\n## Réserver la bonne benne\nQuand vous réservez via Wastebins.ca, le formulaire de soumission pose deux questions qui déterminent la taille : « Quel est le projet ? » et « Quel est le matériau le plus lourd ? » Répondez honnêtement et notre moteur de tarification vous oriente vers la bonne benne. Livraison le jour même si réservé avant 11h heure locale.\n## Questions fréquentes\nQ. Comment savoir si j'ai besoin d'une 10 ou 14 verges?\nPour une rénovation de salle de bain ou un nettoyage de garage, la 10 verges suffit. Pour une cuisine, un sous-sol complet ou un nettoyage multi-pièces, passez à 14 verges. Notre répartition vous recommande la taille à la réservation.\nQ. Et si je dépasse le plafond de poids?\nSurcharge à la tonne au tarif du site de transfert plus 25 $ de frais d'admin, avec le ticket de pesée joint à votre facture. Pour éviter ça, signalez les matériaux lourds (béton, asphalte, terre) à la réservation pour qu'on calibre la benne.\nQ. Puis-je louer plus de 7 jours?\nOui — location standard de 7 jours avec prolongations à 25-45 $/jour selon la taille. Locations multi-mois disponibles à tarif mensuel forfaitaire; appelez la répartition pour les chantiers de 30+ jours.\nQ. Livrez-vous le jour même partout au Québec?\nOui dans les 9 villes québécoises desservies si réservé avant 11h heure locale. Réservations après 11h: livraison le lendemain matin. Notre dépôt de Lachine couvre tout le Québec.\nBesoin d'une benne aujourd'hui ?\nLivraison le jour même dans 9 villes du Québec si réservé avant 11h heure locale. Aucun dépôt, aucune carte requise.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/blogue",
+        "text": "Blogue"
+      },
+      {
+        "href": "/fr/location-conteneur-a-dechets",
+        "text": "14 verges"
+      },
+      {
+        "href": "/fr/guides-conteneurs/limites-poids",
+        "text": "guide des limites de poids"
+      },
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "guide quoi mettre dans un conteneur"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Comment savoir si j'ai besoin d'une 10 ou 14 verges?",
+        "answer": "Pour une rénovation de salle de bain ou un nettoyage de garage, la 10 verges suffit. Pour une cuisine, un sous-sol complet ou un nettoyage multi-pièces, passez à 14 verges. Notre répartition vous recommande la taille à la réservation.",
+        "source": "details"
+      },
+      {
+        "question": "Et si je dépasse le plafond de poids?",
+        "answer": "Surcharge à la tonne au tarif du site de transfert plus 25 $ de frais d'admin, avec le ticket de pesée joint à votre facture. Pour éviter ça, signalez les matériaux lourds (béton, asphalte, terre) à la réservation pour qu'on calibre la benne.",
+        "source": "details"
+      },
+      {
+        "question": "Puis-je louer plus de 7 jours?",
+        "answer": "Oui — location standard de 7 jours avec prolongations à 25-45 $/jour selon la taille. Locations multi-mois disponibles à tarif mensuel forfaitaire; appelez la répartition pour les chantiers de 30+ jours.",
+        "source": "details"
+      },
+      {
+        "question": "Livrez-vous le jour même partout au Québec?",
+        "answer": "Oui dans les 9 villes québécoises desservies si réservé avant 11h heure locale. Réservations après 11h: livraison le lendemain matin. Notre dépôt de Lachine couvre tout le Québec.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/blogue/disposition-debris-construction-quebec",
+    "url": "https://wastebins.ca/fr/blogue/disposition-debris-construction-quebec",
+    "language": "fr",
+    "type": "articles",
+    "source": "site/fr/blogue/disposition-debris-construction-quebec/index.html",
+    "seo": {
+      "title": "Débris C&D au Québec — règles | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Ce que tout entrepreneur général québécois doit savoir sur la classification des débris de construction et démolition, les règles d'écocentre et les frais de manipulation spéciaux."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Débris C&D au Québec — règles"
+        },
+        {
+          "property": "og:description",
+          "content": "Ce que tout entrepreneur général québécois doit savoir sur la classification des débris de construction et démolition, les règles d'écocentre et les frais de manipulation spéciaux."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/blogue/disposition-debris-construction-quebec"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/cities/quebec-city-hero.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Débris C&D au Québec — règles"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-04-28"
+        },
+        {
+          "property": "article:author",
+          "content": "Opérations Wastebins"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Débris C&D au Québec — règles"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Ce que tout entrepreneur général québécois doit savoir sur la classification des débris de construction et démolition, les règles d'écocentre et les frais de manipulation spéciaux."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/cities/quebec-city-hero.webp"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/blogue/disposition-debris-construction-quebec",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Débris C&D au Québec — règles"
+        },
+        {
+          "level": 2,
+          "text": "Points clés"
+        },
+        {
+          "level": 2,
+          "text": "Le cadre RECYC-QUÉBEC"
+        },
+        {
+          "level": 2,
+          "text": "Tarifs de basculement par type de site"
+        },
+        {
+          "level": 2,
+          "text": "Matériaux interdits et frais de manipulation spéciaux"
+        },
+        {
+          "level": 2,
+          "text": "Ce que les entrepreneurs devraient faire au Québec"
+        },
+        {
+          "level": 2,
+          "text": "Réserver une benne de débris de construction"
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://wastebins.ca/fr/blogue"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Débris C&D au Québec — règles",
+              "item": "https://wastebins.ca/fr/blogue/disposition-debris-construction-quebec"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Débris C&D au Québec — règles",
+          "description": "Ce que tout entrepreneur général québécois doit savoir sur la classification des débris de construction et démolition, les règles d'écocentre et les frais de manipulation spéciaux.",
+          "datePublished": "2026-04-28",
+          "dateModified": "2026-04-28",
+          "inLanguage": "fr-CA",
+          "author": {
+            "@type": "Organization",
+            "name": "Opérations Wastebins"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Wastebins.ca",
+            "url": "https://wastebins.ca"
+          },
+          "mainEntityOfPage": "https://wastebins.ca/fr/blogue/disposition-debris-construction-quebec"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "49a3854d5bcb5db9",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/",
+    "copy": "Blogue·industry·8 min de lecture\n# Débris C&D au Québec — règles\nLe bois propre et le béton propre ne peuvent pas aller au site d'enfouissement au Québec — ils doivent passer par les filières de récupération. Voici la carte complète.\nPar Opérations Wastebins · 28 avril 2026\n## Points clés\n- →Le cadre RECYC-QUÉBEC interdit l'enfouissement de bois propre et béton propre — routage obligatoire en récupération.\n- →Écocentres municipaux: 42-78 $/tonne. Sites privés: 95-140 $/tonne pour C&D mixte.\n- →Test pré-rénovation pour amiante (400-800 $) évite des pénalités d'écocentre de 1 200-2 500 $.\n- →Trier sur le chantier évite le tarif mixte sur tout projet de 3+ tonnes.\nLes débris de construction et démolition (C&D) représentent environ 27 % du volume des sites d'enfouissement canadiens en poids — et les règles québécoises sont parmi les plus strictes au Canada. Ce guide est la référence terrain pour entrepreneurs généraux qui opèrent dans les 9 grandes villes québécoises.\n## Le cadre RECYC-QUÉBEC\nLe cadre C&D québécois opère via RECYC-QUÉBEC avec un focus sur la Politique québécoise de gestion des matières résiduelles. Le principe central : le bois propre et le béton propre (sans armature) ne peuvent pas être enfouis. Ils doivent obligatoirement passer par des installations de récupération. Effet pratique : la répartition de votre haulier triera la charge avant le basculement, et si elle est mixte, vous payez le tarif mixte partout. Voir notre guide quoi mettre dans un conteneur pour la classification par matériau.\n## Tarifs de basculement par type de site\n- Écocentres municipaux (Montréal, Laval, Longueuil) : 42-78 $/tonne pour C&D mixte.\n- Sites privés (Lachine, Anjou, Boucherville) : 95-140 $/tonne pour C&D mixte.\n- Charges triées (bois propre, béton propre, métaux) : 18-45 $/tonne aux installations de récupération.\n- Bardeaux d'asphalte : 55-95 $/tonne aux installations de recyclage de granulats.\n- Gypse séparé : 35-55 $/tonne aux installations de recyclage (Mississauga, London, mais pas encore au Québec — gypse au site d'enfouissement classique).\n## Matériaux interdits et frais de manipulation spéciaux\nComme partout au Canada, les matériaux suivants sont interdits dans les bennes C&D au Québec : déchets dangereux, peinture liquide, huile à moteur, bonbonnes de propane, gaz réfrigérant, pneus, batteries au plomb, et électroniques (couverts par ARPE-Québec). L'amiante mérite une mention spéciale : tout bâtiment construit avant 1990 peut en contenir dans les tuiles de plancher, les plafonds texturés, l'isolant de tuyauterie, ou le composé à joints de gypse. Les écocentres québécois testent les bennes au hasard; une charge d'amiante non signalée déclenche des frais d'isolation de 1 200-2 500 $.\n## Ce que les entrepreneurs devraient faire au Québec\n- Trier sur le chantier si votre projet dépasse 3 tonnes. Le coût de main-d'œuvre du tri (1-2 heures) est remboursé au pesage par l'évitement du tarif mixte.\n- Faire un test pré-rénovation pour l'amiante sur tout bâti d'avant 1990. Tests coûtent 400-800 $ et économisent 1 500 $+ en pénalités d'écocentre.\n- Photographier la charge avant collecte. Si un litige de frais de basculement survient, la preuve photo résout 90 % des cas en votre faveur.\n- Suivre vos reçus de basculement. Ce sont des dépenses d'affaires déductibles et prouvent la conformité réglementaire si un projet est audité plus tard.\n- Demander le ticket de pesée à votre haulier pour toute benne suspecte de surpoids. On attache les tickets aux factures par défaut.\n- Confirmer les règles de tri de l'écocentre de destination avant de charger. Le même gypse qui se recycle en Ontario va à l'enfouissement dans certaines régions de l'Atlantique, donc une charge triée pour les règles d'une province peut être facturée comme contaminée dans une autre — demandez au dépôt.\n- Conserver une preuve de disposition conforme pour les contrats publics et les projets certifiés, où la traçabilité des matières détournées fait partie du dossier, pas seulement la facture.\nNotre prise pratique : au Québec, le tri sur chantier est rentable sur tout projet de 3 tonnes ou plus. Le cadre RECYC-QUÉBEC pénalise les charges mixtes plus durement qu'ailleurs au Canada. Nos chauffeurs vous diront ce que leur dépôt accepte avant de partir; demandez à la réservation.\n## Réserver une benne de débris de construction\nNotre filière location de conteneur débris construction gère les bennes roll-off de 10 à 40 verges dans les 9 grandes villes québécoises. Livraison le jour même si réservé avant 11h heure locale. Nous déposons les permis de placement de rue avec 48 heures de préavis à Montréal centre-ville et Québec Vieux-Port. Facturation net-15 pour comptes entrepreneur établis.\n## Questions fréquentes\nQ. Quelles villes québécoises ont les frais de basculement les plus stricts?\nMontréal et Québec ont les tarifs municipaux les plus élevés (42-78 $/tonne pour C&D mixte). Laval, Longueuil, et Gatineau sont légèrement en bas. Les sites privés (Lachine, Anjou, Boucherville) chargent 95-140 $/tonne mais acceptent les charges mixtes.\nQ. Comment éviter les surcharges d'amiante au Québec?\nTest pré-rénovation sur tout bâtiment d'avant 1990 — 400-800 $ de test prévient 1 200-2 500 $ de frais d'isolation à l'écocentre. Les sites québécois testent les bennes au hasard. Nous routons l'amiante via filiales spécialisées.\nQ. Le béton avec armature compte-t-il comme béton propre?\nNon. Le cadre RECYC-QUÉBEC exige du béton sans armature pour la filière de récupération. Le béton avec rebar passe en C&D mixte (95-140 $/tonne). Les entrepreneurs qui démolissent des fondations devraient prévoir le surcoût.\nQ. Faut-il trier les débris sur le chantier?\nRecommandé sur tout projet de 3+ tonnes. Tri du bois propre, béton propre, gypse et bardeaux épargne 200-500 $ par projet au pesage. Sous 3 tonnes, le coût main-d'œuvre du tri dépasse généralement les économies.\nBesoin d'une benne aujourd'hui ?\nLivraison le jour même dans 9 villes du Québec si réservé avant 11h heure locale. Aucun dépôt, aucune carte requise.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/blogue",
+        "text": "Blogue"
+      },
+      {
+        "href": "/fr/guides-conteneurs/quoi-mettre",
+        "text": "guide quoi mettre dans un conteneur"
+      },
+      {
+        "href": "/fr/location-conteneur-debris-construction",
+        "text": "location de conteneur débris construction"
+      },
+      {
+        "href": "/fr/guides-conteneurs/permis-conteneur",
+        "text": "permis de placement de rue"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Quelles villes québécoises ont les frais de basculement les plus stricts?",
+        "answer": "Montréal et Québec ont les tarifs municipaux les plus élevés (42-78 $/tonne pour C&D mixte). Laval, Longueuil, et Gatineau sont légèrement en bas. Les sites privés (Lachine, Anjou, Boucherville) chargent 95-140 $/tonne mais acceptent les charges mixtes.",
+        "source": "details"
+      },
+      {
+        "question": "Comment éviter les surcharges d'amiante au Québec?",
+        "answer": "Test pré-rénovation sur tout bâtiment d'avant 1990 — 400-800 $ de test prévient 1 200-2 500 $ de frais d'isolation à l'écocentre. Les sites québécois testent les bennes au hasard. Nous routons l'amiante via filiales spécialisées.",
+        "source": "details"
+      },
+      {
+        "question": "Le béton avec armature compte-t-il comme béton propre?",
+        "answer": "Non. Le cadre RECYC-QUÉBEC exige du béton sans armature pour la filière de récupération. Le béton avec rebar passe en C&D mixte (95-140 $/tonne). Les entrepreneurs qui démolissent des fondations devraient prévoir le surcoût.",
+        "source": "details"
+      },
+      {
+        "question": "Faut-il trier les débris sur le chantier?",
+        "answer": "Recommandé sur tout projet de 3+ tonnes. Tri du bois propre, béton propre, gypse et bardeaux épargne 200-500 $ par projet au pesage. Sous 3 tonnes, le coût main-d'œuvre du tri dépasse généralement les économies.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/blogue/louer-ou-acheter-conteneur-entrepreneur",
+    "url": "https://wastebins.ca/fr/blogue/louer-ou-acheter-conteneur-entrepreneur",
+    "language": "fr",
+    "type": "articles",
+    "source": "site/fr/blogue/louer-ou-acheter-conteneur-entrepreneur/index.html",
+    "seo": {
+      "title": "Louer ou acheter une benne — la math | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Analyse du seuil de rentabilité pour l'achat d'une benne roll-off versus la location par projet, avec prix du marché québécois, assurance, plaques et frais de basculement."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Louer ou acheter une benne — la math"
+        },
+        {
+          "property": "og:description",
+          "content": "Analyse du seuil de rentabilité pour l'achat d'une benne roll-off versus la location par projet, avec prix du marché québécois, assurance, plaques et frais de basculement."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/blogue/louer-ou-acheter-conteneur-entrepreneur"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/images/hero.webp"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "853"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Louer ou acheter une benne — la math"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-05-05"
+        },
+        {
+          "property": "article:author",
+          "content": "Ventes Wastebins"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Louer ou acheter une benne — la math"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Analyse du seuil de rentabilité pour l'achat d'une benne roll-off versus la location par projet, avec prix du marché québécois, assurance, plaques et frais de basculement."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/images/hero.webp"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/blogue/louer-ou-acheter-conteneur-entrepreneur",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Louer ou acheter une benne — la math"
+        },
+        {
+          "level": 2,
+          "text": "Points clés"
+        },
+        {
+          "level": 2,
+          "text": "Le calcul du seuil de rentabilité (entrepreneur québécois, 20 verges)"
+        },
+        {
+          "level": 2,
+          "text": "Les coûts cachés qu'on ne mentionne pas dans l'appel de vente"
+        },
+        {
+          "level": 2,
+          "text": "Le tableau honnête de rentabilité"
+        },
+        {
+          "level": 2,
+          "text": "Trois raisons pour lesquelles les entrepreneurs louent quand même au-delà du seuil"
+        },
+        {
+          "level": 3,
+          "text": "1. Dispersion géographique."
+        },
+        {
+          "level": 3,
+          "text": "2. Variabilité saisonnière."
+        },
+        {
+          "level": 3,
+          "text": "3. Coût d'opportunité du capital."
+        },
+        {
+          "level": 2,
+          "text": "Questions fréquentes"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://wastebins.ca/fr/blogue"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Louer ou acheter une benne — la math",
+              "item": "https://wastebins.ca/fr/blogue/louer-ou-acheter-conteneur-entrepreneur"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Louer ou acheter une benne — la math",
+          "description": "Analyse du seuil de rentabilité pour l'achat d'une benne roll-off versus la location par projet, avec prix du marché québécois, assurance, plaques et frais de basculement.",
+          "datePublished": "2026-05-05",
+          "dateModified": "2026-05-05",
+          "inLanguage": "fr-CA",
+          "author": {
+            "@type": "Organization",
+            "name": "Ventes Wastebins"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Wastebins.ca",
+            "url": "https://wastebins.ca"
+          },
+          "mainEntityOfPage": "https://wastebins.ca/fr/blogue/louer-ou-acheter-conteneur-entrepreneur"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "49a3854d5bcb5db9",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/",
+    "copy": "Blogue·pricing·7 min de lecture\n# Louer ou acheter une benne — la math\nÀ 14 locations par année, l'achat se rentabilise en 10-14 mois. Voici le calcul qui le prouve — et les trois raisons pour lesquelles les entrepreneurs louent quand même.\nPar Ventes Wastebins · 5 mai 2026\n## Points clés\n- →À 14+ locations par année, l'achat d'une 20 verges se rentabilise en 10-14 mois aux tarifs québécois.\n- →Coûts cachés de possession: 3 400 - 4 200 $/an (assurance, SAAQ, frais de basculement, entretien).\n- →Dispersion géographique, variabilité saisonnière, et capital immobilisé sont les trois raisons de continuer à louer même après le seuil.\n- →Financement via LeasingCANADA à 220-380 $/mois change l'équation si la trésorerie est la contrainte.\nC'est la conversation qu'on a avec chaque entrepreneur faisant 10+ locations par an : « À partir de quand est-ce que l'achat fait du sens ? » Le seuil de rentabilité se situe autour de 14 locations annuelles, mais le calcul a plus de pièces mobiles que la plupart des gens s'attendent. Voici la math avec nos vrais prix du marché québécois.\n## Le calcul du seuil de rentabilité (entrepreneur québécois, 20 verges)\nSupposez que vous louez actuellement une 20 verges à 649 $ CAD par projet, taux standard pour la région montréalaise. Vous faites 18 locations par année. Votre dépense annuelle actuelle est 18 × 649 $ = 11 682 $.\nUne 20 verges roll-off neuve de notre filière achat de conteneur coûte 8 900 $ CAD avec peinture personnalisée sans surcharge sur commandes de 3+ unités (on facture une unité unique au même 8 900 $ pour entrepreneurs). À 18 locations internes par an, c'est 649 $ d'économie implicite par location — mais vous possédez maintenant la benne, les frais de basculement, le temps de camion, et les maux de tête opérationnels.\n## Les coûts cachés qu'on ne mentionne pas dans l'appel de vente\n- Plaques SAAQ et immatriculation (Québec) : ~340 $/année.\n- Assurance commerciale responsabilité : 720-1 100 $/année selon couverture.\n- Frais de basculement : 42-78 $/tonne aux écocentres municipaux, 95-140 $/tonne au privé. Une 20 verges à 5 tonnes de C&D mixte = 90-225 $ par voyage.\n- Entretien et retouches peinture : ~280 $/année.\n- Temps de camion : même avec un plateau dans la flotte, la livraison + collecte dédiée ajoute 1,5-2 heures par projet. À 85 $/h main-d'œuvre chargée, c'est 128-170 $ par location en coût d'opportunité.\n- Entreposage hors-saison et espace de cour : une benne immobilisée de novembre à mars occupe un espace de cour qui a une valeur, et un entrepreneur sans cour doit louer un emplacement — un coût que la location élimine complètement puisque la benne retourne au dépôt du transporteur entre les contrats.\nCoût annuel total de possession d'une benne 20 verges utilisée pour 18 locations internes : approximativement 3 400-4 200 $/année en plus du prix d'achat de 8 900 $.\n## Le tableau honnête de rentabilité\nLouer : 649 $ × 18 = 11 682 $/année, 0 $ de capital immobilisé.\nPosséder (an 1) : 8 900 $ + 3 800 $ portage = 12 700 $.\nPosséder (an 2+) : 3 800 $ portage seulement = 3 800 $/année, équivalent à 211 $ par location à 18 locations/année.\nRentabilité année 2 versus location : (dépassement an-1 : 1 018 $) ÷ (économie an-2 : 7 882 $) ≈ 1,5 mois. Période de retour totale incluant l'an 1 : ~14 mois à 18 locations/année.\n## Trois raisons pour lesquelles les entrepreneurs louent quand même au-delà du seuil\n### 1. Dispersion géographique.\nSi vos chantiers couvrent 200 km+ à travers le Grand Montréal et la Rive-Sud, posséder la benne veut dire la déplacer entre sites — et une demi-journée de camion par déplacement efface les économies par location. Louer chez un haulier avec dépôts dans chaque centre-ville neutralise le problème géographique.\n### 2. Variabilité saisonnière.\nUn entrepreneur faisant 22 locations entre avril et octobre puis 2 entre novembre et mars a 7 mois de coût de portage contre 0 d'utilité. La location se flexibilise avec la saison; la possession vous facture pour la basse saison.\n### 3. Coût d'opportunité du capital.\nCes 8 900 $ peuvent gagner plus déployés dans un nouveau camion, du marketing, ou l'embauche d'une seconde équipe. On finance via LeasingCANADA sur 36-60 mois (220-380 $/mois pour une 20 verges) — ça change l'équation si la trésorerie est la contrainte.\nFlux de décision : 12+ locations/année + géographie concentrée + utilisation à l'année + capital disponible → acheter. Tout le reste → louer. Essayez le calculateur location-versus-achat avec vos chiffres, ou obtenez une soumission d'achat.\n## Questions fréquentes\nQ. Quel est le seuil de rentabilité pour une 20 verges?\nÀ 14 locations/an au tarif Montréal de 649 $ CAD, l'achat se rentabilise en ~18 mois. À 18+ locations/an, le payback tombe à ~14 mois. La math s'améliore pour les entrepreneurs concentrés dans un seul centre-ville.\nQ. Wastebins vend-il aux particuliers?\nNon — notre filière /fr/acheter-conteneur est pour entrepreneurs uniquement. Les propriétaires rénovent 1-2 fois en une décennie; la math ne fonctionne jamais contre la location. Nous vendons aux firmes de construction, gestionnaires d'immeubles, et opérateurs de gestion de déchets.\nQ. Qu'est-ce qui est inclus avec une benne achetée?\nBenne roll-off neuve avec garantie structurelle 5 ans + 2 ans peinture poudre. Couleur personnalisée sans surcharge sur commandes de 3+ unités. Compatible crochet-levant ou câble-treuil. Plaques, immatriculation, assurance et logistique de dépôt sont à votre charge.\nQ. Comment fonctionne le financement LeasingCANADA?\nSouscription basée sur 1+ an d'opérations vérifiées. Termes 36-60 mois, paiements mensuels de 220-380 $ pour une 20 verges selon le profil de crédit. Approbation en 24 heures pour entrepreneurs établis, plus rapide pour clients répétés.\nBesoin d'une benne aujourd'hui ?\nLivraison le jour même dans 9 villes du Québec si réservé avant 11h heure locale. Aucun dépôt, aucune carte requise.\nDemander une soumission →",
+    "links": [
+      {
+        "href": "/fr/blogue",
+        "text": "Blogue"
+      },
+      {
+        "href": "/fr/acheter-conteneur",
+        "text": "achat de conteneur"
+      },
+      {
+        "href": "/fr/location-vs-achat-conteneur",
+        "text": "calculateur location-versus-achat"
+      },
+      {
+        "href": "/fr/soumission?lane=buy",
+        "text": "obtenez une soumission d'achat"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Demander une soumission →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Quel est le seuil de rentabilité pour une 20 verges?",
+        "answer": "À 14 locations/an au tarif Montréal de 649 $ CAD, l'achat se rentabilise en ~18 mois. À 18+ locations/an, le payback tombe à ~14 mois. La math s'améliore pour les entrepreneurs concentrés dans un seul centre-ville.",
+        "source": "details"
+      },
+      {
+        "question": "Wastebins vend-il aux particuliers?",
+        "answer": "Non — notre filière /fr/acheter-conteneur est pour entrepreneurs uniquement. Les propriétaires rénovent 1-2 fois en une décennie; la math ne fonctionne jamais contre la location. Nous vendons aux firmes de construction, gestionnaires d'immeubles, et opérateurs de gestion de déchets.",
+        "source": "details"
+      },
+      {
+        "question": "Qu'est-ce qui est inclus avec une benne achetée?",
+        "answer": "Benne roll-off neuve avec garantie structurelle 5 ans + 2 ans peinture poudre. Couleur personnalisée sans surcharge sur commandes de 3+ unités. Compatible crochet-levant ou câble-treuil. Plaques, immatriculation, assurance et logistique de dépôt sont à votre charge.",
+        "source": "details"
+      },
+      {
+        "question": "Comment fonctionne le financement LeasingCANADA?",
+        "answer": "Souscription basée sur 1+ an d'opérations vérifiées. Termes 36-60 mois, paiements mensuels de 220-380 $ pour une 20 verges selon le profil de crédit. Approbation en 24 heures pour entrepreneurs établis, plus rapide pour clients répétés.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

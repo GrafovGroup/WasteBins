@@ -1,0 +1,59 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: Claude-User
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: anthropic-ai
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: Perplexity-User
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: GoogleOther
+Allow: /
+
+User-Agent: CCBot
+Allow: /
+
+User-Agent: Applebot
+Allow: /
+
+User-Agent: Applebot-Extended
+Allow: /
+
+User-Agent: MistralAI-User
+Allow: /
+
+User-Agent: YouBot
+Allow: /
+
+User-Agent: meta-externalagent
+Allow: /
+
+User-Agent: FacebookBot
+Allow: /
+
+Host: wastebins.ca
+Sitemap: https://wastebins.ca/sitemap.xml
+Sitemap: https://wastebins.ca/sitemap-images.xml

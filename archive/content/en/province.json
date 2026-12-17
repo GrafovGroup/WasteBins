@@ -1,0 +1,1572 @@
+[
+  {
+    "path": "/alberta/dumpster-rental",
+    "url": "https://wastebins.ca/alberta/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/alberta/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Alberta | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 4 cities in Alberta. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Alberta | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 4 cities in Alberta. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/alberta/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Alberta | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 4 cities in Alberta. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/alberta/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Alberta — same-day across 4 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/alberta/location-conteneur-a-dechets",
+    "copy": "Alberta · 4 cities served\n# Dumpster rental in Alberta — same-day across 4 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Alberta metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nCalgary\nPop. 1,336,000\nEdmonton\nPop. 1,010,000\nRed Deer\nPop. 100,000\nLethbridge\nPop. 101,000\nGet a Alberta quote",
+    "links": [
+      {
+        "href": "/calgary/dumpster-rental",
+        "text": "CalgaryPop. 1,336,000"
+      },
+      {
+        "href": "/edmonton/dumpster-rental",
+        "text": "EdmontonPop. 1,010,000"
+      },
+      {
+        "href": "/red-deer/dumpster-rental",
+        "text": "Red DeerPop. 100,000"
+      },
+      {
+        "href": "/lethbridge/dumpster-rental",
+        "text": "LethbridgePop. 101,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Alberta quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/british-columbia/dumpster-rental",
+    "url": "https://wastebins.ca/british-columbia/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/british-columbia/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental British Columbia | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 9 cities in British Columbia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental British Columbia | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 9 cities in British Columbia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/british-columbia/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental British Columbia | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 9 cities in British Columbia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/british-columbia/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in British Columbia — same-day across 9 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/british-columbia/location-conteneur-a-dechets",
+    "copy": "British Columbia · 9 cities served\n# Dumpster rental in British Columbia — same-day across 9 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every British Columbia metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nVancouver\nPop. 662,000\nSurrey\nPop. 568,000\nBurnaby\nPop. 249,000\nRichmond\nPop. 209,000\nVictoria\nPop. 92,000\nKelowna\nPop. 144,000\nCoquitlam\nPop. 148,000\nNanaimo\nPop. 99,000\nAbbotsford\nPop. 153,000\nGet a British Columbia quote",
+    "links": [
+      {
+        "href": "/vancouver/dumpster-rental",
+        "text": "VancouverPop. 662,000"
+      },
+      {
+        "href": "/surrey/dumpster-rental",
+        "text": "SurreyPop. 568,000"
+      },
+      {
+        "href": "/burnaby/dumpster-rental",
+        "text": "BurnabyPop. 249,000"
+      },
+      {
+        "href": "/richmond/dumpster-rental",
+        "text": "RichmondPop. 209,000"
+      },
+      {
+        "href": "/victoria/dumpster-rental",
+        "text": "VictoriaPop. 92,000"
+      },
+      {
+        "href": "/kelowna/dumpster-rental",
+        "text": "KelownaPop. 144,000"
+      },
+      {
+        "href": "/coquitlam/dumpster-rental",
+        "text": "CoquitlamPop. 148,000"
+      },
+      {
+        "href": "/nanaimo/dumpster-rental",
+        "text": "NanaimoPop. 99,000"
+      },
+      {
+        "href": "/abbotsford/dumpster-rental",
+        "text": "AbbotsfordPop. 153,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a British Columbia quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/manitoba/dumpster-rental",
+    "url": "https://wastebins.ca/manitoba/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/manitoba/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Manitoba | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Manitoba. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Manitoba | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Manitoba. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/manitoba/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Manitoba | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Manitoba. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/manitoba/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Manitoba — same-day across 1 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/manitoba/location-conteneur-a-dechets",
+    "copy": "Manitoba · 1 city served\n# Dumpster rental in Manitoba — same-day across 1 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Manitoba metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nWinnipeg\nPop. 749,000\nGet a Manitoba quote",
+    "links": [
+      {
+        "href": "/winnipeg/dumpster-rental",
+        "text": "WinnipegPop. 749,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Manitoba quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/new-brunswick/dumpster-rental",
+    "url": "https://wastebins.ca/new-brunswick/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/new-brunswick/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental New Brunswick | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 3 cities in New Brunswick. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental New Brunswick | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 3 cities in New Brunswick. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/new-brunswick/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental New Brunswick | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 3 cities in New Brunswick. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/new-brunswick/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in New Brunswick — same-day across 3 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/new-brunswick/location-conteneur-a-dechets",
+    "copy": "New Brunswick · 3 cities served\n# Dumpster rental in New Brunswick — same-day across 3 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every New Brunswick metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nFredericton\nPop. 63,000\nSaint John\nPop. 130,000\nMoncton\nPop. 79,000\nGet a New Brunswick quote",
+    "links": [
+      {
+        "href": "/fredericton/dumpster-rental",
+        "text": "FrederictonPop. 63,000"
+      },
+      {
+        "href": "/saint-john/dumpster-rental",
+        "text": "Saint JohnPop. 130,000"
+      },
+      {
+        "href": "/moncton/dumpster-rental",
+        "text": "MonctonPop. 79,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a New Brunswick quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/newfoundland/dumpster-rental",
+    "url": "https://wastebins.ca/newfoundland/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/newfoundland/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Newfoundland & Labrador | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Newfoundland & Labrador. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Newfoundland & Labrador | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Newfoundland & Labrador. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/newfoundland/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Newfoundland & Labrador | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Newfoundland & Labrador. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/newfoundland/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Newfoundland & Labrador — same-day across 1 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/newfoundland/location-conteneur-a-dechets",
+    "copy": "Newfoundland & Labrador · 1 city served\n# Dumpster rental in Newfoundland & Labrador — same-day across 1 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Newfoundland & Labrador metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nSt. John's\nPop. 110,000\nGet a Newfoundland & Labrador quote",
+    "links": [
+      {
+        "href": "/st-johns/dumpster-rental",
+        "text": "St. John'sPop. 110,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Newfoundland & Labrador quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/nova-scotia/dumpster-rental",
+    "url": "https://wastebins.ca/nova-scotia/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/nova-scotia/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Nova Scotia | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Nova Scotia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Nova Scotia | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Nova Scotia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/nova-scotia/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Nova Scotia | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Nova Scotia. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/nova-scotia/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Nova Scotia — same-day across 1 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/nova-scotia/location-conteneur-a-dechets",
+    "copy": "Nova Scotia · 1 city served\n# Dumpster rental in Nova Scotia — same-day across 1 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Nova Scotia metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nHalifax\nPop. 439,000\nGet a Nova Scotia quote",
+    "links": [
+      {
+        "href": "/halifax/dumpster-rental",
+        "text": "HalifaxPop. 439,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Nova Scotia quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/ontario/dumpster-rental",
+    "url": "https://wastebins.ca/ontario/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/ontario/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Ontario | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 29 cities in Ontario. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Ontario | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 29 cities in Ontario. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/ontario/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Ontario | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 29 cities in Ontario. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/ontario/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Ontario — same-day across 29 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/ontario/location-conteneur-a-dechets",
+    "copy": "Ontario · 29 cities served\n# Dumpster rental in Ontario — same-day across 29 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Ontario metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nToronto\nPop. 2,930,000\nOttawa\nPop. 1,017,000\nMississauga\nPop. 717,000\nBrampton\nPop. 656,000\nHamilton\nPop. 569,000\nLondon\nPop. 422,000\nKitchener\nPop. 256,000\nWindsor\nPop. 229,000\nBarrie\nPop. 147,000\nGuelph\nPop. 143,000\nKingston\nPop. 132,000\nOakville\nPop. 213,000\nMarkham\nPop. 338,000\nVaughan\nPop. 323,000\nOshawa\nPop. 175,000\nBurlington\nPop. 186,000\nSudbury\nPop. 166,000\nSt. Catharines\nPop. 133,000\nCambridge\nPop. 138,000\nAjax\nPop. 126,000\nWhitby\nPop. 138,000\nBrantford\nPop. 104,000\nPeterborough\nPop. 83,000\nThunder Bay\nPop. 109,000\nNiagara Falls\nPop. 94,000\nMilton\nPop. 132,000\nRichmond Hill\nPop. 202,000\nClarington\nPop. 101,000\nWaterloo\nPop. 113,000\nGet a Ontario quote",
+    "links": [
+      {
+        "href": "/toronto/dumpster-rental",
+        "text": "TorontoPop. 2,930,000"
+      },
+      {
+        "href": "/ottawa/dumpster-rental",
+        "text": "OttawaPop. 1,017,000"
+      },
+      {
+        "href": "/mississauga/dumpster-rental",
+        "text": "MississaugaPop. 717,000"
+      },
+      {
+        "href": "/brampton/dumpster-rental",
+        "text": "BramptonPop. 656,000"
+      },
+      {
+        "href": "/hamilton/dumpster-rental",
+        "text": "HamiltonPop. 569,000"
+      },
+      {
+        "href": "/london-on/dumpster-rental",
+        "text": "LondonPop. 422,000"
+      },
+      {
+        "href": "/kitchener/dumpster-rental",
+        "text": "KitchenerPop. 256,000"
+      },
+      {
+        "href": "/windsor/dumpster-rental",
+        "text": "WindsorPop. 229,000"
+      },
+      {
+        "href": "/barrie/dumpster-rental",
+        "text": "BarriePop. 147,000"
+      },
+      {
+        "href": "/guelph/dumpster-rental",
+        "text": "GuelphPop. 143,000"
+      },
+      {
+        "href": "/kingston/dumpster-rental",
+        "text": "KingstonPop. 132,000"
+      },
+      {
+        "href": "/oakville/dumpster-rental",
+        "text": "OakvillePop. 213,000"
+      },
+      {
+        "href": "/markham/dumpster-rental",
+        "text": "MarkhamPop. 338,000"
+      },
+      {
+        "href": "/vaughan/dumpster-rental",
+        "text": "VaughanPop. 323,000"
+      },
+      {
+        "href": "/oshawa/dumpster-rental",
+        "text": "OshawaPop. 175,000"
+      },
+      {
+        "href": "/burlington/dumpster-rental",
+        "text": "BurlingtonPop. 186,000"
+      },
+      {
+        "href": "/sudbury/dumpster-rental",
+        "text": "SudburyPop. 166,000"
+      },
+      {
+        "href": "/st-catharines/dumpster-rental",
+        "text": "St. CatharinesPop. 133,000"
+      },
+      {
+        "href": "/cambridge/dumpster-rental",
+        "text": "CambridgePop. 138,000"
+      },
+      {
+        "href": "/ajax/dumpster-rental",
+        "text": "AjaxPop. 126,000"
+      },
+      {
+        "href": "/whitby/dumpster-rental",
+        "text": "WhitbyPop. 138,000"
+      },
+      {
+        "href": "/brantford/dumpster-rental",
+        "text": "BrantfordPop. 104,000"
+      },
+      {
+        "href": "/peterborough/dumpster-rental",
+        "text": "PeterboroughPop. 83,000"
+      },
+      {
+        "href": "/thunder-bay/dumpster-rental",
+        "text": "Thunder BayPop. 109,000"
+      },
+      {
+        "href": "/niagara-falls/dumpster-rental",
+        "text": "Niagara FallsPop. 94,000"
+      },
+      {
+        "href": "/milton/dumpster-rental",
+        "text": "MiltonPop. 132,000"
+      },
+      {
+        "href": "/richmond-hill/dumpster-rental",
+        "text": "Richmond HillPop. 202,000"
+      },
+      {
+        "href": "/clarington/dumpster-rental",
+        "text": "ClaringtonPop. 101,000"
+      },
+      {
+        "href": "/waterloo/dumpster-rental",
+        "text": "WaterlooPop. 113,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Ontario quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/prince-edward-island/dumpster-rental",
+    "url": "https://wastebins.ca/prince-edward-island/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/prince-edward-island/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Prince Edward Island | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Prince Edward Island. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Prince Edward Island | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Prince Edward Island. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/prince-edward-island/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Prince Edward Island | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 1 cities in Prince Edward Island. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/prince-edward-island/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Prince Edward Island — same-day across 1 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/prince-edward-island/location-conteneur-a-dechets",
+    "copy": "Prince Edward Island · 1 city served\n# Dumpster rental in Prince Edward Island — same-day across 1 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Prince Edward Island metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nCharlottetown\nPop. 38,000\nGet a Prince Edward Island quote",
+    "links": [
+      {
+        "href": "/charlottetown/dumpster-rental",
+        "text": "CharlottetownPop. 38,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Prince Edward Island quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/quebec/dumpster-rental",
+    "url": "https://wastebins.ca/quebec/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/quebec/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Quebec | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 9 cities in Quebec. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Quebec | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 9 cities in Quebec. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/quebec/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Quebec | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 9 cities in Quebec. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/quebec/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Quebec — same-day across 9 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/quebec/location-conteneur-a-dechets",
+    "copy": "Quebec · 9 cities served\n# Dumpster rental in Quebec — same-day across 9 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Quebec metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nMontreal\nPop. 1,762,000\nQuebec City\nPop. 549,000\nLaval\nPop. 438,000\nGatineau\nPop. 291,000\nLongueuil\nPop. 247,000\nSherbrooke\nPop. 168,000\nLévis\nPop. 149,000\nTrois-Rivières\nPop. 140,000\nSaguenay\nPop. 148,000\nGet a Quebec quote",
+    "links": [
+      {
+        "href": "/montreal/dumpster-rental",
+        "text": "MontrealPop. 1,762,000"
+      },
+      {
+        "href": "/quebec-city/dumpster-rental",
+        "text": "Quebec CityPop. 549,000"
+      },
+      {
+        "href": "/laval/dumpster-rental",
+        "text": "LavalPop. 438,000"
+      },
+      {
+        "href": "/gatineau/dumpster-rental",
+        "text": "GatineauPop. 291,000"
+      },
+      {
+        "href": "/longueuil/dumpster-rental",
+        "text": "LongueuilPop. 247,000"
+      },
+      {
+        "href": "/sherbrooke/dumpster-rental",
+        "text": "SherbrookePop. 168,000"
+      },
+      {
+        "href": "/levis/dumpster-rental",
+        "text": "LévisPop. 149,000"
+      },
+      {
+        "href": "/trois-rivieres/dumpster-rental",
+        "text": "Trois-RivièresPop. 140,000"
+      },
+      {
+        "href": "/saguenay/dumpster-rental",
+        "text": "SaguenayPop. 148,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Quebec quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/saskatchewan/dumpster-rental",
+    "url": "https://wastebins.ca/saskatchewan/dumpster-rental",
+    "language": "en",
+    "type": "province",
+    "source": "site/saskatchewan/dumpster-rental/index.html",
+    "seo": {
+      "title": "Dumpster Rental Saskatchewan | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Same-day dumpster and bin rental across 2 cities in Saskatchewan. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Saskatchewan | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Same-day dumpster and bin rental across 2 cities in Saskatchewan. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/saskatchewan/dumpster-rental"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Saskatchewan | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Same-day dumpster and bin rental across 2 cities in Saskatchewan. Transparent CAD pricing from $349. 60-city footprint, bilingual dispatch, no card required."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/saskatchewan/dumpster-rental",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental in Saskatchewan — same-day across 2 cities."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/saskatchewan/location-conteneur-a-dechets",
+    "copy": "Saskatchewan · 2 cities served\n# Dumpster rental in Saskatchewan — same-day across 2 cities.\nGarbage bin rental, roll-off dumpsters, and construction-debris bins in every Saskatchewan metro we serve. Transparent CAD pricing from $349. No card, no deposit, cancel up to 4 hours before drop.\nSaskatoon\nPop. 317,000\nRegina\nPop. 228,000\nGet a Saskatchewan quote",
+    "links": [
+      {
+        "href": "/saskatoon/dumpster-rental",
+        "text": "SaskatoonPop. 317,000"
+      },
+      {
+        "href": "/regina/dumpster-rental",
+        "text": "ReginaPop. 228,000"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a Saskatchewan quote"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

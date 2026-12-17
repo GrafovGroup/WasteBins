@@ -1,0 +1,574 @@
+[
+  {
+    "path": "/fr",
+    "url": "https://wastebins.ca/fr",
+    "language": "fr",
+    "type": "home",
+    "source": "site/fr/index.html",
+    "seo": {
+      "title": "Location de conteneurs · 9 villes du Québec | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Location de conteneurs à déchets et vente de bennes neuves au Québec. Tarifs CAD dès 349 $. Répartition bilingue, livraison le jour même."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Location de conteneurs · 9 villes du Québec | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Location de conteneurs à déchets et vente de bennes neuves au Québec. Tarifs CAD dès 349 $. Répartition bilingue, livraison le jour même."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Location de conteneurs · 9 villes du Québec | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Location de conteneurs à déchets et vente de bennes neuves au Québec. Tarifs CAD dès 349 $. Répartition bilingue, livraison le jour même."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr",
+      "alternates": {
+        "en-CA": "https://wastebins.ca",
+        "fr-CA": "https://wastebins.ca/fr",
+        "x-default": "https://wastebins.ca"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Un conteneur dans votre cour dès demain matin."
+        },
+        {
+          "level": 2,
+          "text": "Choisissez la benne qui correspond au chantier."
+        },
+        {
+          "level": 3,
+          "text": "Conteneur roll-off 10 verges"
+        },
+        {
+          "level": 3,
+          "text": "Conteneur roll-off 14 verges"
+        },
+        {
+          "level": 3,
+          "text": "Conteneur roll-off 20 verges"
+        },
+        {
+          "level": 3,
+          "text": "Conteneur roll-off 30 verges"
+        },
+        {
+          "level": 3,
+          "text": "Conteneur roll-off 40 verges"
+        },
+        {
+          "level": 2,
+          "text": "Chaque jour ouvrable, des dizaines de bennes atterrissent dans les cours québécoises."
+        },
+        {
+          "level": 2,
+          "text": "Comment ça fonctionne, vraiment."
+        },
+        {
+          "level": 3,
+          "text": "Dites-nous où"
+        },
+        {
+          "level": 3,
+          "text": "On confirme"
+        },
+        {
+          "level": 3,
+          "text": "Benne dans la cour"
+        },
+        {
+          "level": 2,
+          "text": "Acheter, équiper, et compacter — pas seulement louer."
+        },
+        {
+          "level": 2,
+          "text": "Choisissez votre ville. On y fait probablement déjà des routes."
+        },
+        {
+          "level": 2,
+          "text": "La barre, c’est « ils sont arrivés quand ils l’avaient dit »."
+        },
+        {
+          "level": 2,
+          "text": "Les questions qu’on reçoit chaque jour."
+        },
+        {
+          "level": 2,
+          "text": "Besoin d’une benne pour vendredi ? Donnez-nous votre code postal et on vous texte le prix."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "À quelle vitesse pouvez-vous livrer un conteneur ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il un dépôt ou une carte requise ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle taille de conteneur me faut-il ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien ça coûte ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ai-je besoin d'un permis ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Seulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est votre zone de service ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "49a3854d5bcb5db9",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/",
+    "copy": "Location de bennes + vente · 9 villes au Québec\n# Un conteneur dans votre cour dès demain matin.\nLocation de conteneurs à déchets, bennes monstre et bennes roll-off — le jour même à Montréal, Québec, Laval, Gatineau et 5 autres villes québécoises depuis notre dépôt de Lachine. Plus une gamme de vente : bennes commerciales 2/4/6 verges et bennes construction 10/20/30/40 verges. Les camions sont à nous, les bennes sont à nous — sans intermédiaire, sans surcharge de courtier.\nLivraison le jour même\nRéservez avant 11 h, heure locale\nLocation\nJour même · 9 villes au Québec\nJe veux acheter\nPropriété · garantie 5 ans\nÉtape 2 sur 4 · Taille\nQuelle taille pour le projet ?\n10vg\ndès 349 $\n14vg\ndès 409 $\n20vg\ndès 519 $\nContinuer\nSans carte · sans dépôt · annulation jusqu’à 4 h avant\nDéfiler\nJour même\nAvant 11 h\nCAD\nPrix fixes\n0 $\nDépôt\nZéro\nMarge de courtier\n4 h\nAnnulation gratuite\nEN / FR\nRépartition bilingue\nCinq tailles · une seule flotte\n## Choisissez la benne qui correspond au chantier.\nChaque prix de départ est ce que vous payez si votre charge respecte le tonnage inclus. Le dépassement est de 95 $/tonne, facturé une seule fois à la collecte. Sans dépôt, sans frais de réservation.\n10vg\n### Conteneur roll-off 10 verges\nNotre plus compact. La benne 10 verges se glisse dans une seule place de stationnement et gère les rénovations de salle de bain, petits débarras de sous-sol, et environ trois voyages de camionnette — avec une tonne de disposition déjà incluse au tarif fixe.\n12′ × 8′ × 3,5′1 tonne incl.~3 camionnettesRéno salle de bain · petit sous-sol\ndès369 $Voir la location 10 verges\n14vg\n### Conteneur roll-off 14 verges\nLe cheval de trait mi-compact. Une benne 14 verges avale une démolition de cuisine complète ou un vidage de garage chargé — environ quatre voyages — tout en restant assez étroite pour une entrée résidentielle standard.\n14′ × 8′ × 4,5′1,5 tonne incl.~4 camionnettesDémolition cuisine · garage\ndès449 $Voir la location 14 verges\nLa plus louée\n20vg\n### Conteneur roll-off 20 verges\nNotre taille la plus louée. La benne 20 verges est le conteneur de vidage de maison complète — planchers, meubles, et débris de rénovation d’une maison entière, environ six voyages, avec deux tonnes de disposition incluses.\n20′ × 8′ × 4,5′2 tonnes incl.~6 camionnettesVidage maison complète\ndès569 $Voir la location 20 verges\n30vg\n### Conteneur roll-off 30 verges\nConçue pour les gros chantiers. Une benne 30 verges encaisse les réfections de toiture, grandes additions, et projets de rénovation majeurs sans broncher, gérant environ neuf voyages de débris de construction mixtes.\n22′ × 8′ × 6′3 tonnes incl.~9 camionnettesRéfection toit · grande réno\ndès769 $Voir la location 30 verges\n40vg\n### Conteneur roll-off 40 verges\nNotre plus grand conteneur. La benne 40 verges est le conteneur commercial et de démolition — volume maximal pour construction neuve, débarras de site complet, et déchets volumineux légers, environ douze voyages en un seul transport.\n22′ × 8′ × 8′4 tonnes incl.~12 camionnettesCommercial · démolition\ndès969 $Voir la location 40 verges\nL’échelle réelle\n## Chaque jour ouvrable, des dizaines de bennes atterrissent dans les cours québécoises.\nDepuis notre dépôt de Lachine. La même flotte dépose une benne 10 verges pour une réno de salle de bain à Verdun et une 40 verges pour une démolition à Longueuil. Le prix est affiché sur la page.\nVoir la flotte\n9\nVilles québécoises servies\nQuatre champs. Soixante secondes.\n## Comment ça fonctionne, vraiment.\n01\n### Dites-nous où\nCode postal, taille, date de dépôt. Soixante secondes, quatre champs. Sans « appelez pour une soumission ».\n02\n### On confirme\nLa répartition confirme par texto. Chauffeur assigné. Fenêtre d’arrivée fixée.\n03\n### Benne dans la cour\nDéposée où vous pointez. Ramassée quand vous appelez. Paiement une seule fois après la collecte.\nPlus que de la location\n## Acheter, équiper, et compacter — pas seulement louer.\nAcheter une benne\nBennes roll-off neuves construites en Amérique du Nord, peintes à la couleur de votre flotte. Dès 5 900 $.\nMagasiner les roll-off →\nVente de bennes commerciales\nBennes front-load 2, 4 et 6 verges pour restaurants, condos et bureaux. Dès 2 400 $.\nVoir les bennes →\nCompacteurs à déchets\nSix types de compacteurs — autonome, stationnaire, vertical, pré-broyeur et plus. Soumission par site.\nVoir les compacteurs →\nRéceptacles à déchets\nIntérieur design, extérieur installation, stations de recyclage multi-flux, et chariots à roulettes. Dès 240 $.\nParcourir les réceptacles →\nLe jour même dans 9 villes québécoises\n## Choisissez votre ville. On y fait probablement déjà des routes.\nMontréal Québec Laval Gatineau Longueuil Sherbrooke Lévis Trois-Rivières Saguenay\nCe que disent les clients\n## La barre, c’est « ils sont arrivés quand ils l’avaient dit ».\n« Déposée à 7 h 15, repartie le vendredi avant midi. Le chauffeur a déplacé la benne pour que le voisin puisse stationner. Du vrai monde. »\nMarc D. · Plateau, Montréal · Démolition de cuisine\n« Devis en deux minutes par texto. Le prix annoncé est le prix que j’ai payé. »\nJen P. · Verdun · Vidage de sous-sol\n« Béton + bardeaux, deux échanges, aucun stress. Le sous-traitant m’a texté une photo quand elle est arrivée. »\nA. Tremblay · Saint-Léonard · Réfection de toiture\nAvant de réserver\n## Les questions qu’on reçoit chaque jour.\nQ. À quelle vitesse pouvez-vous livrer un conteneur ?+\nLe jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine.\nQ. Y a-t-il un dépôt ou une carte requise ?+\nAucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds.\nQ. Quelle taille de conteneur me faut-il ?+\nLa 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement.\nQ. Combien ça coûte ?+\nUne location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux.\nQ. Ai-je besoin d'un permis ?+\nSeulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire.\nQ. Quelle est votre zone de service ?+\n60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français.\nVoir toutes les questions fréquentes →\n## Besoin d’une benne pour vendredi ? Donnez-nous votre code postal et on vous texte le prix.\nRéponse par texto. Sans carte au dossier. Si on ne peut pas respecter votre fenêtre, on vous le dit d’emblée.\nObtenir une soumission (844) 977 - BINS (2467)",
+    "links": [
+      {
+        "href": "/fr/soumission?lane=rent&size=14",
+        "text": "Continuer"
+      },
+      {
+        "href": "/fr/location-conteneur-10-verges",
+        "text": "10vgConteneur roll-off 10 vergesNotre plus compact. La benne 10 verges se glisse dans une seule place de stationnement et gère les rénovations de salle de bain, petits débarras de sous-sol, et environ trois voyages de camionnette — avec une tonne de disposition déjà incluse au tarif fixe.12′ × 8′ × 3,5′1 tonne incl.~3 camionnettesRéno salle de bain · petit sous-soldès369 $Voir la location 10 verges"
+      },
+      {
+        "href": "/fr/location-conteneur-14-verges",
+        "text": "14vgConteneur roll-off 14 vergesLe cheval de trait mi-compact. Une benne 14 verges avale une démolition de cuisine complète ou un vidage de garage chargé — environ quatre voyages — tout en restant assez étroite pour une entrée résidentielle standard.14′ × 8′ × 4,5′1,5 tonne incl.~4 camionnettesDémolition cuisine · garagedès449 $Voir la location 14 verges"
+      },
+      {
+        "href": "/fr/location-conteneur-20-verges",
+        "text": "La plus louée20vgConteneur roll-off 20 vergesNotre taille la plus louée. La benne 20 verges est le conteneur de vidage de maison complète — planchers, meubles, et débris de rénovation d’une maison entière, environ six voyages, avec deux tonnes de disposition incluses.20′ × 8′ × 4,5′2 tonnes incl.~6 camionnettesVidage maison complètedès569 $Voir la location 20 verges"
+      },
+      {
+        "href": "/fr/location-conteneur-30-verges",
+        "text": "30vgConteneur roll-off 30 vergesConçue pour les gros chantiers. Une benne 30 verges encaisse les réfections de toiture, grandes additions, et projets de rénovation majeurs sans broncher, gérant environ neuf voyages de débris de construction mixtes.22′ × 8′ × 6′3 tonnes incl.~9 camionnettesRéfection toit · grande rénodès769 $Voir la location 30 verges"
+      },
+      {
+        "href": "/fr/location-conteneur-40-verges",
+        "text": "40vgConteneur roll-off 40 vergesNotre plus grand conteneur. La benne 40 verges est le conteneur commercial et de démolition — volume maximal pour construction neuve, débarras de site complet, et déchets volumineux légers, environ douze voyages en un seul transport.22′ × 8′ × 8′4 tonnes incl.~12 camionnettesCommercial · démolitiondès969 $Voir la location 40 verges"
+      },
+      {
+        "href": "/fr/acheter-conteneur",
+        "text": "Voir la flotte"
+      },
+      {
+        "href": "/fr/acheter-conteneur",
+        "text": "Acheter une benneBennes roll-off neuves construites en Amérique du Nord, peintes à la couleur de votre flotte. Dès 5 900 $.Magasiner les roll-off →"
+      },
+      {
+        "href": "/fr/vente-conteneur-commercial",
+        "text": "Vente de bennes commercialesBennes front-load 2, 4 et 6 verges pour restaurants, condos et bureaux. Dès 2 400 $.Voir les bennes →"
+      },
+      {
+        "href": "/fr/compacteurs",
+        "text": "Compacteurs à déchetsSix types de compacteurs — autonome, stationnaire, vertical, pré-broyeur et plus. Soumission par site.Voir les compacteurs →"
+      },
+      {
+        "href": "/fr/receptacles-dechets-commerciaux",
+        "text": "Réceptacles à déchetsIntérieur design, extérieur installation, stations de recyclage multi-flux, et chariots à roulettes. Dès 240 $.Parcourir les réceptacles →"
+      },
+      {
+        "href": "/fr/montreal/location-conteneur-a-dechets",
+        "text": "Montréal"
+      },
+      {
+        "href": "/fr/quebec-city/location-conteneur-a-dechets",
+        "text": "Québec"
+      },
+      {
+        "href": "/fr/laval/location-conteneur-a-dechets",
+        "text": "Laval"
+      },
+      {
+        "href": "/fr/gatineau/location-conteneur-a-dechets",
+        "text": "Gatineau"
+      },
+      {
+        "href": "/fr/longueuil/location-conteneur-a-dechets",
+        "text": "Longueuil"
+      },
+      {
+        "href": "/fr/sherbrooke/location-conteneur-a-dechets",
+        "text": "Sherbrooke"
+      },
+      {
+        "href": "/fr/levis/location-conteneur-a-dechets",
+        "text": "Lévis"
+      },
+      {
+        "href": "/fr/trois-rivieres/location-conteneur-a-dechets",
+        "text": "Trois-Rivières"
+      },
+      {
+        "href": "/fr/saguenay/location-conteneur-a-dechets",
+        "text": "Saguenay"
+      },
+      {
+        "href": "/fr/a-propos#faq",
+        "text": "Voir toutes les questions fréquentes →"
+      },
+      {
+        "href": "/fr/soumission",
+        "text": "Obtenir une soumission"
+      },
+      {
+        "href": "tel:18449772467",
+        "text": "(844) 977 - BINS (2467)"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Conteneur roll-off 10 verges — flotte de location Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-10.webp"
+      },
+      {
+        "alt": "Conteneur roll-off 14 verges — flotte de location Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      },
+      {
+        "alt": "Conteneur roll-off 20 verges — flotte de location Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-20.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-20.webp"
+      },
+      {
+        "alt": "Conteneur roll-off 30 verges — flotte de location Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      },
+      {
+        "alt": "Conteneur roll-off 40 verges — flotte de location Wastebins.ca",
+        "loading": "lazy",
+        "width": "1600",
+        "height": "720",
+        "sizes": "(max-width:760px) 100vw, 360px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-40.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-40.webp"
+      },
+      {
+        "alt": "Flotte roll-off Wastebins.ca — bennes orange alignées à un dépôt canadien, prêtes pour livraison le lendemain",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "on",
+          "data-interactive": "true",
+          "aria-pressed": "true"
+        },
+        "label": "LocationJour même · 9 villes au Québec"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "",
+          "data-interactive": "true",
+          "aria-pressed": "false"
+        },
+        "label": "Je veux acheterPropriété · garantie 5 ans"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "qopt ",
+          "data-interactive": "true",
+          "aria-pressed": "false"
+        },
+        "label": "10vgdès 349 $"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "qopt sel",
+          "data-interactive": "true",
+          "aria-pressed": "true"
+        },
+        "label": "14vgdès 409 $"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "button",
+          "class": "qopt ",
+          "data-interactive": "true",
+          "aria-pressed": "false"
+        },
+        "label": "20vgdès 519 $"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "À quelle vitesse pouvez-vous livrer un conteneur ?",
+        "answer": "Le jour même si réservé avant 11h heure locale, avec livraisons typiquement dans les 4 heures suivant la confirmation. Nos cinq dépôts canadiens à Mississauga, Lachine, Calgary, Surrey et Halifax opèrent une répartition matinale serrée — les chauffeurs partent entre 7h et 8h avec les routes de la journée verrouillées. Après 11h, c'est livraison le lendemain matin, ce qui reste 48-72 heures plus rapide que les chaînes nationales. Pour les réservations hors nos 9 villes québécoises standards, comptez 1-2 jours pour coordonner la route depuis Lachine. Les livraisons longue-distance par plateau sont chiffrées séparément. Répartition disponible 7h-19h heure locale, 6 jours/semaine.",
+        "source": "details"
+      },
+      {
+        "question": "Y a-t-il un dépôt ou une carte requise ?",
+        "answer": "Aucun dépôt, aucune pré-autorisation de carte, aucune retenue sur votre limite de crédit. Nous percevons le paiement à la livraison ou à la collecte, à votre choix. C'est intentionnel : les courtiers et chaînes intermédiaires pré-autorisent 500-1 500 $ pour gonfler leurs marges et vous verrouiller. Nous possédons les camions et dépôts, donc nous pouvons facturer à la fin sans retenir votre argent. Facturation net-15 par défaut pour comptes commerciaux avec 1+ an d'historique; comptant à la livraison pour premières commandes. Nous ne pré-autorisons jamais votre carte de crédit ni ne retenons de fonds.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle taille de conteneur me faut-il ?",
+        "answer": "La 10 verges gère un nettoyage de pièce unique ou petite rénovation de salle de bain (~3 camionnettes). La 14 verges est notre plus populaire — rénovations de cuisine, sous-sols, projets moyens (~4-5 camionnettes). La 20 verges couvre rénovations complètes, réfections de toit, et grands débarras (~7 camionnettes). Pour démolition ou construction neuve, les 30 et 40 verges absorbent les débris structurels à la tonne. Notre guide des tailles inclut plafonds de poids et règles matériaux. Les projets avec béton ou asphalte devraient Être dimensionnés VERS LE BAS, pas le haut, car les matériaux lourds atteignent le plafond de poids avant de remplir le volume. Notre répartition signale ces cas à la réservation pour éviter les frais de dépassement.",
+        "source": "details"
+      },
+      {
+        "question": "Combien ça coûte ?",
+        "answer": "Une location de 10 verges commence à 349 $ CAD pour 7 jours. Prix de départ par format : 349 $ (10 vg), 409 $ (14 vg), 519 $ (20 vg), 619 $ (30 vg), 749 $ (40 vg). Les grands centres comme Montréal, Québec, Laval et Gatineau se situent vers le haut de la fourchette de chaque format (jusqu’à 1 149 $ pour une 40 verges). Chaque soumission inclut livraison, collecte, 7 jours de location, et disposition à un site de transfert licencié. Sans surcharges carburant ou frais admin cachés. Les prix indiqués sont tout-inclus: livraison, 7 jours de location, collecte, et disposition jusqu'au plafond de poids. Sans surcharges carburant, frais environnementaux, ou frais d'admin. Les taxes (TPS/TVQ) s'ajoutent. Facturation net-15 disponible pour comptes commerciaux.",
+        "source": "details"
+      },
+      {
+        "question": "Ai-je besoin d'un permis ?",
+        "answer": "Seulement si la benne se trouve sur une rue publique, trottoir ou boulevard. Une benne dans votre entrée privée ou sur propriété privée n'exige jamais de permis au Canada. Si vous avez besoin de placement de rue à Montréal centre-ville ou Québec Vieux-Port, nous soumettons le permis pour vous avec 48 heures de préavis — sans surcharge. Les municipalités chargent 25-95 $ pour le permis, qui passe à coût sur votre facture. Les bennes placées sur l'espace public sans permis peuvent Être déplacées par la municipalité à vos frais; nous gérons la coordination si nécessaire.",
+        "source": "details"
+      },
+      {
+        "question": "Quelle est votre zone de service ?",
+        "answer": "60 villes canadiennes dans les 10 provinces, dont 9 grandes villes québécoises : Montréal, Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et Lévis. Hors Québec : Ontario (Toronto, Ottawa, Hamilton, London + 14 autres), C.-B. (Vancouver, Victoria, Surrey, Burnaby + 6 autres), Alberta (Calgary, Edmonton + 4 autres), plus couverture complète des Maritimes et des Prairies. Notre réseau de dépôts met la plupart des centres-villes à 45 minutes de route d'un camion capable de livrer le jour même. Notre dépôt de Lachine couvre toutes les 9 villes québécoises dans un rayon de 4 heures de dispatch. Pour les communautés plus éloignées (Côte-Nord, Gaspésie, Abitibi), nous servons via partenaires hauliers. Tous les chauffeurs francophones, toute la répartition en français.",
+        "source": "details"
+      }
+    ],
+    "reviews": [
+      {
+        "quote": "« Déposée à 7 h 15, repartie le vendredi avant midi. Le chauffeur a déplacé la benne pour que le voisin puisse stationner. Du vrai monde. »",
+        "attribution": "Marc D. · Plateau, Montréal · Démolition de cuisine",
+        "stars": "5 étoiles"
+      },
+      {
+        "quote": "« Devis en deux minutes par texto. Le prix annoncé est le prix que j’ai payé. »",
+        "attribution": "Jen P. · Verdun · Vidage de sous-sol",
+        "stars": "5 étoiles"
+      },
+      {
+        "quote": "« Béton + bardeaux, deux échanges, aucun stress. Le sous-traitant m’a texté une photo quand elle est arrivée. »",
+        "attribution": "A. Tremblay · Saint-Léonard · Réfection de toiture",
+        "stars": "5 étoiles"
+      }
+    ],
+    "dynamic": {},
+    "cards": [
+      {
+        "path": "/fr",
+        "source": "HTML",
+        "destination": "/fr/location-conteneur-10-verges",
+        "yards": "10",
+        "title": "Conteneur roll-off 10 verges",
+        "from_CAD": 369,
+        "image": "/images/products/roll-off-10.webp",
+        "specifications": "12′ × 8′ × 3,5′ | 1 tonne incl. | ~3 camionnettes | Réno salle de bain · petit sous-sol",
+        "description": "Notre plus compact. La benne 10 verges se glisse dans une seule place de stationnement et gère les rénovations de salle de bain, petits débarras de sous-sol, et environ trois voyages de camionnette — avec une tonne de disposition déjà incluse au tarif fixe."
+      },
+      {
+        "path": "/fr",
+        "source": "HTML",
+        "destination": "/fr/location-conteneur-14-verges",
+        "yards": "14",
+        "title": "Conteneur roll-off 14 verges",
+        "from_CAD": 449,
+        "image": "/images/products/roll-off-14.webp",
+        "specifications": "14′ × 8′ × 4,5′ | 1,5 tonne incl. | ~4 camionnettes | Démolition cuisine · garage",
+        "description": "Le cheval de trait mi-compact. Une benne 14 verges avale une démolition de cuisine complète ou un vidage de garage chargé — environ quatre voyages — tout en restant assez étroite pour une entrée résidentielle standard."
+      },
+      {
+        "path": "/fr",
+        "source": "HTML",
+        "destination": "/fr/location-conteneur-20-verges",
+        "yards": "20",
+        "title": "Conteneur roll-off 20 verges",
+        "from_CAD": 569,
+        "image": "/images/products/roll-off-20.webp",
+        "specifications": "20′ × 8′ × 4,5′ | 2 tonnes incl. | ~6 camionnettes | Vidage maison complète",
+        "description": "Notre taille la plus louée. La benne 20 verges est le conteneur de vidage de maison complète — planchers, meubles, et débris de rénovation d’une maison entière, environ six voyages, avec deux tonnes de disposition incluses."
+      },
+      {
+        "path": "/fr",
+        "source": "HTML",
+        "destination": "/fr/location-conteneur-30-verges",
+        "yards": "30",
+        "title": "Conteneur roll-off 30 verges",
+        "from_CAD": 769,
+        "image": "/images/products/roll-off-30.webp",
+        "specifications": "22′ × 8′ × 6′ | 3 tonnes incl. | ~9 camionnettes | Réfection toit · grande réno",
+        "description": "Conçue pour les gros chantiers. Une benne 30 verges encaisse les réfections de toiture, grandes additions, et projets de rénovation majeurs sans broncher, gérant environ neuf voyages de débris de construction mixtes."
+      },
+      {
+        "path": "/fr",
+        "source": "HTML",
+        "destination": "/fr/location-conteneur-40-verges",
+        "yards": "40",
+        "title": "Conteneur roll-off 40 verges",
+        "from_CAD": 969,
+        "image": "/images/products/roll-off-40.webp",
+        "specifications": "22′ × 8′ × 8′ | 4 tonnes incl. | ~12 camionnettes | Commercial · démolition",
+        "description": "Notre plus grand conteneur. La benne 40 verges est le conteneur commercial et de démolition — volume maximal pour construction neuve, débarras de site complet, et déchets volumineux légers, environ douze voyages en un seul transport."
+      }
+    ],
+    "rentalSelector": {
+      "10vg": "dès 349 $",
+      "14vg": "dès 409 $",
+      "20vg": "dès 519 $"
+    }
+  }
+]

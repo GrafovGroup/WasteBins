@@ -1,0 +1,1476 @@
+[
+  {
+    "path": "/blog",
+    "url": "https://wastebins.ca/blog",
+    "language": "en",
+    "type": "directories",
+    "source": "site/blog/index.html",
+    "seo": {
+      "title": "Blog | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Practical writing for Canadian renovators, contractors, and property managers — dumpster sizing, rental versus ownership math, C&D disposal rules by province."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Blog | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Practical writing for Canadian renovators, contractors, and property managers — dumpster sizing, rental versus ownership math, C&D disposal rules by province."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/blog"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Blog | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Practical writing for Canadian renovators, contractors, and property managers — dumpster sizing, rental versus ownership math, C&D disposal rules by province."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/blog",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/blog",
+        "fr-CA": "https://wastebins.ca/fr/blogue",
+        "x-default": "https://wastebins.ca/blog"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Wastebins.ca blog"
+        },
+        {
+          "level": 2,
+          "text": "Choosing Your Dumpster Size (Canada)"
+        },
+        {
+          "level": 2,
+          "text": "Rent or Buy a Dumpster — Contractor Math"
+        },
+        {
+          "level": 2,
+          "text": "C&D Debris Disposal Rules by Province"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Wastebins.ca blog",
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Choosing Your Dumpster Size (Canada)",
+                "url": "https://wastebins.ca/blog/how-to-choose-dumpster-size-canada"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Rent or Buy a Dumpster — Contractor Math",
+                "url": "https://wastebins.ca/blog/rent-vs-buy-dumpster-contractor-math"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "C&D Debris Disposal Rules by Province",
+                "url": "https://wastebins.ca/blog/construction-debris-disposal-canada-rules"
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://wastebins.ca/blog"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/blogue",
+    "copy": "Field notes from dispatch\n# Wastebins.ca blog\nPractical writing for Canadian renovators, contractors, and property managers. Sizing math, pricing breakdowns, and the regulatory map nobody publishes — built from the calls our dispatch team takes every day.\nguides·6 min read·May 12, 2026\n## Choosing Your Dumpster Size (Canada)\nThe 14-yard fits 95% of residential renovations. Here's how to know if you're in the 5% that needs to go up or down.\nRead the full post →\npricing·7 min read·May 5, 2026\n## Rent or Buy a Dumpster — Contractor Math\nAt 14 rentals per year, buying pays itself off in 10-14 months. Here's the spreadsheet that proves it — and the three reasons contractors still rent anyway.\nRead the full post →\nindustry·8 min read·April 28, 2026\n## C&D Debris Disposal Rules by Province\nDrywall is recyclable in Ontario, landfill-only in Atlantic Canada. Asphalt shingles are accepted at half of BC transfer stations. The provincial map matters more than people think.\nRead the full post →",
+    "links": [
+      {
+        "href": "/blog/how-to-choose-dumpster-size-canada",
+        "text": "Choosing Your Dumpster Size (Canada)"
+      },
+      {
+        "href": "/blog/how-to-choose-dumpster-size-canada",
+        "text": "Read the full post →"
+      },
+      {
+        "href": "/blog/rent-vs-buy-dumpster-contractor-math",
+        "text": "Rent or Buy a Dumpster — Contractor Math"
+      },
+      {
+        "href": "/blog/rent-vs-buy-dumpster-contractor-math",
+        "text": "Read the full post →"
+      },
+      {
+        "href": "/blog/construction-debris-disposal-canada-rules",
+        "text": "C&D Debris Disposal Rules by Province"
+      },
+      {
+        "href": "/blog/construction-debris-disposal-canada-rules",
+        "text": "Read the full post →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/compare",
+    "url": "https://wastebins.ca/compare",
+    "language": "en",
+    "type": "directories",
+    "source": "site/compare/index.html",
+    "seo": {
+      "title": "Compare Wastebins.ca to Competitors | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Compare Wastebins.ca to Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management, and local haul-away services. Honest comparison, no fluff."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Compare Wastebins.ca to Competitors | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Compare Wastebins.ca to Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management, and local haul-away services. Honest comparison, no fluff."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/compare"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Compare Wastebins.ca to Competitors | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Compare Wastebins.ca to Bin There Dump That, 1-800-GOT-JUNK, Junk King, Waste Management, and local haul-away services. Honest comparison, no fluff."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/compare",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Compare Wastebins.ca to every alternative."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/comparaison",
+    "copy": "Compare · Honest side-by-side · Updated 2025\n# Compare Wastebins.ca to every alternative.\nNo marketing fluff. Each page tells you exactly where the competitor wins, where we win, and which one you should pick. We respect their products.\nvs Bin There Dump That\nHonest comparison →\nvs 1-800-GOT-JUNK?\nHonest comparison →\nvs Junk King\nHonest comparison →\nvs Waste Management (WM)\nHonest comparison →\nvs Redbox+\nHonest comparison →\nvs Dumpsters.com\nHonest comparison →\nvs Budget Dumpster\nHonest comparison →\nvs Local Haul-Away services\nHonest comparison →",
+    "links": [
+      {
+        "href": "/compare/wastebins-vs-bin-there-dump-that",
+        "text": "vs Bin There Dump ThatHonest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-1-800-got-junk",
+        "text": "vs 1-800-GOT-JUNK?Honest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-junk-king",
+        "text": "vs Junk KingHonest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-waste-management",
+        "text": "vs Waste Management (WM)Honest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-redbox-plus",
+        "text": "vs Redbox+Honest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-dumpsters-com",
+        "text": "vs Dumpsters.comHonest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-budget-dumpster",
+        "text": "vs Budget DumpsterHonest comparison →"
+      },
+      {
+        "href": "/compare/wastebins-vs-haul-away",
+        "text": "vs Local Haul-Away servicesHonest comparison →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides",
+    "url": "https://wastebins.ca/guides",
+    "language": "en",
+    "type": "directories",
+    "source": "site/guides/index.html",
+    "seo": {
+      "title": "Dumpster Rental Guides — Sizes, Cost, Permits | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Practical guides on dumpster sizing, rental cost, permits, weight limits, loading technique, and what goes in. Written by our dispatch crew."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Guides — Sizes, Cost, Permits | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Practical guides on dumpster sizing, rental cost, permits, weight limits, loading technique, and what goes in. Written by our dispatch crew."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Guides — Sizes, Cost, Permits | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Practical guides on dumpster sizing, rental cost, permits, weight limits, loading technique, and what goes in. Written by our dispatch crew."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs",
+        "x-default": "https://wastebins.ca/guides"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Everything we get asked about — answered properly."
+        },
+        {
+          "level": 2,
+          "text": "Dumpster Size Chart — 10, 14, 20, 30, 40 Yard"
+        },
+        {
+          "level": 2,
+          "text": "Dumpster Rental Cost in Canada"
+        },
+        {
+          "level": 2,
+          "text": "Dumpster Permits — When You Need One"
+        },
+        {
+          "level": 2,
+          "text": "Weight Limits & Overage Fees"
+        },
+        {
+          "level": 2,
+          "text": "Loading a Dumpster — Pro Tips"
+        },
+        {
+          "level": 2,
+          "text": "What Goes in a Dumpster"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs",
+    "copy": "Dumpster rental guides · written by dispatch\n# Everything we get asked about — answered properly.\nReal answers from the people who actually run the trucks. No content-mill fluff, no padded word counts. If you can't find what you need here, our dispatch will answer it on the call.\n8 min read\n## Dumpster Size Chart — 10, 14, 20, 30, 40 Yard\nWhich size for which job, with cubic-yard math and pickup-truck equivalents.\n9 min read\n## Dumpster Rental Cost in Canada\nBase rates, what's included, what triggers add-ons. 2026 pricing.\n6 min read\n## Dumpster Permits — When You Need One\nDriveway no, street yes. Costs and process for major Canadian metros.\n6 min read\n## Weight Limits & Overage Fees\nTonnage by size, heavy-debris classification, and how to avoid overage.\n5 min read\n## Loading a Dumpster — Pro Tips\nLayered loading, heavy-on-bottom, and breaking down debris to fit more.\n7 min read\n## What Goes in a Dumpster\nThe full allowed list plus where to take prohibited items.",
+    "links": [
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "8 min readDumpster Size Chart — 10, 14, 20, 30, 40 YardWhich size for which job, with cubic-yard math and pickup-truck equivalents."
+      },
+      {
+        "href": "/guides/dumpster-rental-cost",
+        "text": "9 min readDumpster Rental Cost in CanadaBase rates, what's included, what triggers add-ons. 2026 pricing."
+      },
+      {
+        "href": "/guides/dumpster-permit-rules",
+        "text": "6 min readDumpster Permits — When You Need OneDriveway no, street yes. Costs and process for major Canadian metros."
+      },
+      {
+        "href": "/guides/dumpster-weight-limits",
+        "text": "6 min readWeight Limits & Overage FeesTonnage by size, heavy-debris classification, and how to avoid overage."
+      },
+      {
+        "href": "/guides/loading-a-dumpster",
+        "text": "5 min readLoading a Dumpster — Pro TipsLayered loading, heavy-on-bottom, and breaking down debris to fit more."
+      },
+      {
+        "href": "/guides/what-goes-in-a-dumpster",
+        "text": "7 min readWhat Goes in a DumpsterThe full allowed list plus where to take prohibited items."
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/industries",
+    "url": "https://wastebins.ca/industries",
+    "language": "en",
+    "type": "directories",
+    "source": "site/industries/index.html",
+    "seo": {
+      "title": "Industries we serve | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "8 industries served by Wastebins.ca bin rental and sales across 60 Canadian cities — contractors, property managers, restaurants, demolition, and more."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Industries we serve | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "8 industries served by Wastebins.ca bin rental and sales across 60 Canadian cities — contractors, property managers, restaurants, demolition, and more."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/industries"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Industries we serve | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "8 industries served by Wastebins.ca bin rental and sales across 60 Canadian cities — contractors, property managers, restaurants, demolition, and more."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/industries",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/industries",
+        "fr-CA": "https://wastebins.ca/fr/secteurs",
+        "x-default": "https://wastebins.ca/industries"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Industries we serve."
+        },
+        {
+          "level": 2,
+          "text": "General Contractors"
+        },
+        {
+          "level": 2,
+          "text": "Property Managers"
+        },
+        {
+          "level": 2,
+          "text": "Restaurants & Food Service"
+        },
+        {
+          "level": 2,
+          "text": "Demolition Contractors"
+        },
+        {
+          "level": 2,
+          "text": "Roofing Contractors"
+        },
+        {
+          "level": 2,
+          "text": "Office, Retail & Commercial"
+        },
+        {
+          "level": 2,
+          "text": "Yard & Outdoor Maintenance"
+        },
+        {
+          "level": 2,
+          "text": "Government & Institutional"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Industries we serve",
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "General Contractors",
+                "url": "https://wastebins.ca/industries/contractor-dumpster-rental"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Property Managers",
+                "url": "https://wastebins.ca/industries/property-managers"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Restaurants & Food Service",
+                "url": "https://wastebins.ca/industries/restaurants-foodservice"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Demolition Contractors",
+                "url": "https://wastebins.ca/industries/demolition-dumpster-rental"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Roofing Contractors",
+                "url": "https://wastebins.ca/industries/roofing-dumpster-rental"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Office, Retail & Commercial",
+                "url": "https://wastebins.ca/industries/office-retail-commercial"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Yard & Outdoor Maintenance",
+                "url": "https://wastebins.ca/industries/yard-outdoor-bin-rental"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Government & Institutional",
+                "url": "https://wastebins.ca/industries/government-institutional"
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Industries",
+              "item": "https://wastebins.ca/industries"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/secteurs",
+    "copy": "Who books bins from us\n# Industries we serve.\nFrom contractors managing multi-week construction sites to property managers running portfolios of 200+ buildings, our 8 industry segments share one thing: predictable bin logistics in 60 Canadian cities, with no broker layer and no auto-escalation.\n## General Contractors\nGeneral contractors are our largest customer segment — running 10+ residential renovation, demolition, and new-construction projects per month across our 60-city service area. They…\nView industry page →\n## Property Managers\nProperty management groups (REITs, condo boards, student housing operators) coordinate waste services across portfolios of 5-200+ buildings. Wastebins delivers tiered pricing on 5+…\nView industry page →\n## Restaurants & Food Service\nRestaurants and food-service operators run on tight waste-rotation schedules — 2-3 weekly pickups for quick-service, 3-5 weekly for full-service kitchens. Wastebins offers fixed we…\nView industry page →\n## Demolition Contractors\nDemolition contractors handle the heaviest loads in our fleet — concrete foundations, brick chimneys, asphalt parking lots. Our 30 and 40-yard roll-off dumpsters are spec'd for ton…\nView industry page →\n## Roofing Contractors\nRoofing contractors run on tight 1-3 day tear-off cycles where asphalt shingle volume peaks. Our 14 and 20-yard roll-offs are the standard sizing for residential tear-offs (single-…\nView industry page →\n## Office, Retail & Commercial\nOffice parks, retail centres, and commercial complexes run on continuous waste rotations — typically 2-3 weekly pickups for offices, 5+ for retail centres with restaurant tenants. …\nView industry page →\n## Yard & Outdoor Maintenance\nOutdoor maintenance crews handle seasonal yard-waste peaks (spring cleanup, fall leaf collection) and project-specific debris (sod removal, hardscape demolition, garden bed clearin…\nView industry page →\n## Government & Institutional\nGovernment departments, schools, hospitals, transit authorities, and post-secondary campuses follow MFIPPA-compliant procurement processes — Wastebins responds to RFPs across feder…\nView industry page →",
+    "links": [
+      {
+        "href": "/industries/contractor-dumpster-rental",
+        "text": "General ContractorsGeneral contractors are our largest customer segment — running 10+ residential renovation, demolition, and new-construction projects per month across our 60-city service area. They…View industry page →"
+      },
+      {
+        "href": "/industries/property-managers",
+        "text": "Property ManagersProperty management groups (REITs, condo boards, student housing operators) coordinate waste services across portfolios of 5-200+ buildings. Wastebins delivers tiered pricing on 5+…View industry page →"
+      },
+      {
+        "href": "/industries/restaurants-foodservice",
+        "text": "Restaurants & Food ServiceRestaurants and food-service operators run on tight waste-rotation schedules — 2-3 weekly pickups for quick-service, 3-5 weekly for full-service kitchens. Wastebins offers fixed we…View industry page →"
+      },
+      {
+        "href": "/industries/demolition-dumpster-rental",
+        "text": "Demolition ContractorsDemolition contractors handle the heaviest loads in our fleet — concrete foundations, brick chimneys, asphalt parking lots. Our 30 and 40-yard roll-off dumpsters are spec'd for ton…View industry page →"
+      },
+      {
+        "href": "/industries/roofing-dumpster-rental",
+        "text": "Roofing ContractorsRoofing contractors run on tight 1-3 day tear-off cycles where asphalt shingle volume peaks. Our 14 and 20-yard roll-offs are the standard sizing for residential tear-offs (single-…View industry page →"
+      },
+      {
+        "href": "/industries/office-retail-commercial",
+        "text": "Office, Retail & CommercialOffice parks, retail centres, and commercial complexes run on continuous waste rotations — typically 2-3 weekly pickups for offices, 5+ for retail centres with restaurant tenants. …View industry page →"
+      },
+      {
+        "href": "/industries/yard-outdoor-bin-rental",
+        "text": "Yard & Outdoor MaintenanceOutdoor maintenance crews handle seasonal yard-waste peaks (spring cleanup, fall leaf collection) and project-specific debris (sod removal, hardscape demolition, garden bed clearin…View industry page →"
+      },
+      {
+        "href": "/industries/government-institutional",
+        "text": "Government & InstitutionalGovernment departments, schools, hospitals, transit authorities, and post-secondary campuses follow MFIPPA-compliant procurement processes — Wastebins responds to RFPs across feder…View industry page →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/locations",
+    "url": "https://wastebins.ca/locations",
+    "language": "en",
+    "type": "directories",
+    "source": "site/locations/index.html",
+    "seo": {
+      "title": "60 Canadian Cities Served | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Browse all 60 Canadian cities where we rent dumpsters and bins. Same-day service, transparent pricing, bilingual dispatch."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "60 Canadian Cities Served | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Browse all 60 Canadian cities where we rent dumpsters and bins. Same-day service, transparent pricing, bilingual dispatch."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/locations"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "60 Canadian Cities Served | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Browse all 60 Canadian cities where we rent dumpsters and bins. Same-day service, transparent pricing, bilingual dispatch."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/locations",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/locations",
+        "fr-CA": "https://wastebins.ca/fr/villes",
+        "x-default": "https://wastebins.ca/locations"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster & bin rental in 60 Canadian cities — pick yours."
+        },
+        {
+          "level": 2,
+          "text": "Ontario29 cities"
+        },
+        {
+          "level": 2,
+          "text": "British Columbia9 cities"
+        },
+        {
+          "level": 2,
+          "text": "Alberta4 cities"
+        },
+        {
+          "level": 2,
+          "text": "Quebec9 cities"
+        },
+        {
+          "level": 2,
+          "text": "Manitoba1 city"
+        },
+        {
+          "level": 2,
+          "text": "Saskatchewan2 cities"
+        },
+        {
+          "level": 2,
+          "text": "Nova Scotia1 city"
+        },
+        {
+          "level": 2,
+          "text": "New Brunswick3 cities"
+        },
+        {
+          "level": 2,
+          "text": "Newfoundland & Labrador1 city"
+        },
+        {
+          "level": 2,
+          "text": "Prince Edward Island1 city"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/villes",
+    "copy": "Service area · 60 Canadian cities\n# Dumpster & bin rental in 60 Canadian cities — pick yours.\nEach city page shows local pricing in CAD, nearest depot distance, same-day availability, and the size guidance that actually fits the typical local job.\n## Ontario29 cities\nToronto Ottawa Mississauga Brampton Hamilton London Kitchener Windsor Barrie Guelph Kingston Oakville Markham Vaughan Oshawa Burlington Sudbury St. Catharines Cambridge Ajax Whitby Brantford Peterborough Thunder Bay Niagara Falls Milton Richmond Hill Clarington Waterloo\n## British Columbia9 cities\nVancouver Surrey Burnaby Richmond Victoria Kelowna Coquitlam Nanaimo Abbotsford\n## Alberta4 cities\nCalgary Edmonton Red Deer Lethbridge\n## Quebec9 cities\nMontreal Quebec City Laval Gatineau Longueuil Sherbrooke Lévis Trois-Rivières Saguenay\n## Manitoba1 city\nWinnipeg\n## Saskatchewan2 cities\nSaskatoon Regina\n## Nova Scotia1 city\nHalifax\n## New Brunswick3 cities\nFredericton Saint John Moncton\n## Newfoundland & Labrador1 city\nSt. John's\n## Prince Edward Island1 city\nCharlottetown",
+    "links": [
+      {
+        "href": "/ontario/dumpster-rental",
+        "text": "Ontario"
+      },
+      {
+        "href": "/toronto/dumpster-rental",
+        "text": "Toronto"
+      },
+      {
+        "href": "/ottawa/dumpster-rental",
+        "text": "Ottawa"
+      },
+      {
+        "href": "/mississauga/dumpster-rental",
+        "text": "Mississauga"
+      },
+      {
+        "href": "/brampton/dumpster-rental",
+        "text": "Brampton"
+      },
+      {
+        "href": "/hamilton/dumpster-rental",
+        "text": "Hamilton"
+      },
+      {
+        "href": "/london-on/dumpster-rental",
+        "text": "London"
+      },
+      {
+        "href": "/kitchener/dumpster-rental",
+        "text": "Kitchener"
+      },
+      {
+        "href": "/windsor/dumpster-rental",
+        "text": "Windsor"
+      },
+      {
+        "href": "/barrie/dumpster-rental",
+        "text": "Barrie"
+      },
+      {
+        "href": "/guelph/dumpster-rental",
+        "text": "Guelph"
+      },
+      {
+        "href": "/kingston/dumpster-rental",
+        "text": "Kingston"
+      },
+      {
+        "href": "/oakville/dumpster-rental",
+        "text": "Oakville"
+      },
+      {
+        "href": "/markham/dumpster-rental",
+        "text": "Markham"
+      },
+      {
+        "href": "/vaughan/dumpster-rental",
+        "text": "Vaughan"
+      },
+      {
+        "href": "/oshawa/dumpster-rental",
+        "text": "Oshawa"
+      },
+      {
+        "href": "/burlington/dumpster-rental",
+        "text": "Burlington"
+      },
+      {
+        "href": "/sudbury/dumpster-rental",
+        "text": "Sudbury"
+      },
+      {
+        "href": "/st-catharines/dumpster-rental",
+        "text": "St. Catharines"
+      },
+      {
+        "href": "/cambridge/dumpster-rental",
+        "text": "Cambridge"
+      },
+      {
+        "href": "/ajax/dumpster-rental",
+        "text": "Ajax"
+      },
+      {
+        "href": "/whitby/dumpster-rental",
+        "text": "Whitby"
+      },
+      {
+        "href": "/brantford/dumpster-rental",
+        "text": "Brantford"
+      },
+      {
+        "href": "/peterborough/dumpster-rental",
+        "text": "Peterborough"
+      },
+      {
+        "href": "/thunder-bay/dumpster-rental",
+        "text": "Thunder Bay"
+      },
+      {
+        "href": "/niagara-falls/dumpster-rental",
+        "text": "Niagara Falls"
+      },
+      {
+        "href": "/milton/dumpster-rental",
+        "text": "Milton"
+      },
+      {
+        "href": "/richmond-hill/dumpster-rental",
+        "text": "Richmond Hill"
+      },
+      {
+        "href": "/clarington/dumpster-rental",
+        "text": "Clarington"
+      },
+      {
+        "href": "/waterloo/dumpster-rental",
+        "text": "Waterloo"
+      },
+      {
+        "href": "/british-columbia/dumpster-rental",
+        "text": "British Columbia"
+      },
+      {
+        "href": "/vancouver/dumpster-rental",
+        "text": "Vancouver"
+      },
+      {
+        "href": "/surrey/dumpster-rental",
+        "text": "Surrey"
+      },
+      {
+        "href": "/burnaby/dumpster-rental",
+        "text": "Burnaby"
+      },
+      {
+        "href": "/richmond/dumpster-rental",
+        "text": "Richmond"
+      },
+      {
+        "href": "/victoria/dumpster-rental",
+        "text": "Victoria"
+      },
+      {
+        "href": "/kelowna/dumpster-rental",
+        "text": "Kelowna"
+      },
+      {
+        "href": "/coquitlam/dumpster-rental",
+        "text": "Coquitlam"
+      },
+      {
+        "href": "/nanaimo/dumpster-rental",
+        "text": "Nanaimo"
+      },
+      {
+        "href": "/abbotsford/dumpster-rental",
+        "text": "Abbotsford"
+      },
+      {
+        "href": "/alberta/dumpster-rental",
+        "text": "Alberta"
+      },
+      {
+        "href": "/calgary/dumpster-rental",
+        "text": "Calgary"
+      },
+      {
+        "href": "/edmonton/dumpster-rental",
+        "text": "Edmonton"
+      },
+      {
+        "href": "/red-deer/dumpster-rental",
+        "text": "Red Deer"
+      },
+      {
+        "href": "/lethbridge/dumpster-rental",
+        "text": "Lethbridge"
+      },
+      {
+        "href": "/quebec/dumpster-rental",
+        "text": "Quebec"
+      },
+      {
+        "href": "/montreal/dumpster-rental",
+        "text": "Montreal"
+      },
+      {
+        "href": "/quebec-city/dumpster-rental",
+        "text": "Quebec City"
+      },
+      {
+        "href": "/laval/dumpster-rental",
+        "text": "Laval"
+      },
+      {
+        "href": "/gatineau/dumpster-rental",
+        "text": "Gatineau"
+      },
+      {
+        "href": "/longueuil/dumpster-rental",
+        "text": "Longueuil"
+      },
+      {
+        "href": "/sherbrooke/dumpster-rental",
+        "text": "Sherbrooke"
+      },
+      {
+        "href": "/levis/dumpster-rental",
+        "text": "Lévis"
+      },
+      {
+        "href": "/trois-rivieres/dumpster-rental",
+        "text": "Trois-Rivières"
+      },
+      {
+        "href": "/saguenay/dumpster-rental",
+        "text": "Saguenay"
+      },
+      {
+        "href": "/manitoba/dumpster-rental",
+        "text": "Manitoba"
+      },
+      {
+        "href": "/winnipeg/dumpster-rental",
+        "text": "Winnipeg"
+      },
+      {
+        "href": "/saskatchewan/dumpster-rental",
+        "text": "Saskatchewan"
+      },
+      {
+        "href": "/saskatoon/dumpster-rental",
+        "text": "Saskatoon"
+      },
+      {
+        "href": "/regina/dumpster-rental",
+        "text": "Regina"
+      },
+      {
+        "href": "/nova-scotia/dumpster-rental",
+        "text": "Nova Scotia"
+      },
+      {
+        "href": "/halifax/dumpster-rental",
+        "text": "Halifax"
+      },
+      {
+        "href": "/new-brunswick/dumpster-rental",
+        "text": "New Brunswick"
+      },
+      {
+        "href": "/fredericton/dumpster-rental",
+        "text": "Fredericton"
+      },
+      {
+        "href": "/saint-john/dumpster-rental",
+        "text": "Saint John"
+      },
+      {
+        "href": "/moncton/dumpster-rental",
+        "text": "Moncton"
+      },
+      {
+        "href": "/newfoundland/dumpster-rental",
+        "text": "Newfoundland & Labrador"
+      },
+      {
+        "href": "/st-johns/dumpster-rental",
+        "text": "St. John's"
+      },
+      {
+        "href": "/prince-edward-island/dumpster-rental",
+        "text": "Prince Edward Island"
+      },
+      {
+        "href": "/charlottetown/dumpster-rental",
+        "text": "Charlottetown"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/provinces",
+    "url": "https://wastebins.ca/provinces",
+    "language": "en",
+    "type": "directories",
+    "source": "site/provinces/index.html",
+    "seo": {
+      "title": "Service by Province — 10 Provinces | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Dumpster and bin rental in 10 Canadian provinces. ON, QC, BC, AB, NB, SK, MB, NS, NL, PE — 60 cities, one bilingual operator."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Service by Province — 10 Provinces | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Dumpster and bin rental in 10 Canadian provinces. ON, QC, BC, AB, NB, SK, MB, NS, NL, PE — 60 cities, one bilingual operator."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/provinces"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Service by Province — 10 Provinces | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Dumpster and bin rental in 10 Canadian provinces. ON, QC, BC, AB, NB, SK, MB, NS, NL, PE — 60 cities, one bilingual operator."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/provinces",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/provinces",
+        "fr-CA": "https://wastebins.ca/fr/provinces",
+        "x-default": "https://wastebins.ca/provinces"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental by province — coast to coast."
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/provinces",
+    "copy": "By province · 10 of 10 provinces served\n# Dumpster rental by province — coast to coast.\nOntario\n29 cities served\nBritish Columbia\n9 cities served\nAlberta\n4 cities served\nQuebec\n9 cities served\nManitoba\n1 city served\nSaskatchewan\n2 cities served\nNova Scotia\n1 city served\nNew Brunswick\n3 cities served\nNewfoundland & Labrador\n1 city served\nPrince Edward Island\n1 city served",
+    "links": [
+      {
+        "href": "/ontario/dumpster-rental",
+        "text": "Ontario29 cities served"
+      },
+      {
+        "href": "/british-columbia/dumpster-rental",
+        "text": "British Columbia9 cities served"
+      },
+      {
+        "href": "/alberta/dumpster-rental",
+        "text": "Alberta4 cities served"
+      },
+      {
+        "href": "/quebec/dumpster-rental",
+        "text": "Quebec9 cities served"
+      },
+      {
+        "href": "/manitoba/dumpster-rental",
+        "text": "Manitoba1 city served"
+      },
+      {
+        "href": "/saskatchewan/dumpster-rental",
+        "text": "Saskatchewan2 cities served"
+      },
+      {
+        "href": "/nova-scotia/dumpster-rental",
+        "text": "Nova Scotia1 city served"
+      },
+      {
+        "href": "/new-brunswick/dumpster-rental",
+        "text": "New Brunswick3 cities served"
+      },
+      {
+        "href": "/newfoundland/dumpster-rental",
+        "text": "Newfoundland & Labrador1 city served"
+      },
+      {
+        "href": "/prince-edward-island/dumpster-rental",
+        "text": "Prince Edward Island1 city served"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "path": "/privacy",
+    "url": "https://wastebins.ca/privacy",
+    "language": "en",
+    "type": "legal",
+    "source": "site/privacy/index.html",
+    "seo": {
+      "title": "Privacy Policy | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "How Wastebins.ca collects, uses, stores, and protects your personal information. PIPEDA-compliant, Canadian-data-residency, no third-party data brokers."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Privacy Policy | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "How Wastebins.ca collects, uses, stores, and protects your personal information. PIPEDA-compliant, Canadian-data-residency, no third-party data brokers."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/privacy"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Privacy Policy | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "How Wastebins.ca collects, uses, stores, and protects your personal information. PIPEDA-compliant, Canadian-data-residency, no third-party data brokers."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/privacy",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/privacy",
+        "fr-CA": "https://wastebins.ca/fr/confidentialite",
+        "x-default": "https://wastebins.ca/privacy"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Privacy Policy"
+        },
+        {
+          "level": 2,
+          "text": "1. Information We Collect"
+        },
+        {
+          "level": 2,
+          "text": "2. How We Use Your Information"
+        },
+        {
+          "level": 2,
+          "text": "3. Data Sharing — and What We Will Never Do"
+        },
+        {
+          "level": 2,
+          "text": "4. Data Residency and Retention"
+        },
+        {
+          "level": 2,
+          "text": "5. Your Rights"
+        },
+        {
+          "level": 2,
+          "text": "6. Cookies and Tracking"
+        },
+        {
+          "level": 2,
+          "text": "7. Changes to This Policy"
+        },
+        {
+          "level": 2,
+          "text": "8. Contact"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Privacy",
+              "item": "https://wastebins.ca/privacy"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/confidentialite",
+    "copy": "Legal · Last updated May 29, 2026\n# Privacy Policy\nThis policy explains how Wastebins.ca (operated by Wastebins Canada Inc., federally incorporated in Canada) collects, uses, retains, and protects your personal information. We follow the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy laws, including Quebec's Law 25.\n## 1. Information We Collect\nWhen you request a quote, book a rental, purchase a bin, or contact dispatch, we collect: your name, billing and delivery address, phone number, email address, the bin size and rental dates you select, and any project notes you provide. For commercial accounts we additionally collect business name, contact role, and (if you elect net-15 invoicing) basic trade references.\nPayment card details are never stored on our servers. Card transactions route through Stripe (Canada) Inc. and are tokenized at the browser before reaching us. We retain only the last four digits and brand for reconciliation.\nSite analytics: we use first-party cookies for session continuity and aggregate analytics. We do not load Google Analytics, Meta Pixel, or any third-party advertising trackers. Server-side logs retain IP addresses for 30 days for abuse prevention.\n## 2. How We Use Your Information\nWe use your information solely to: (a) deliver the service you requested (dispatch, billing, customer service), (b) communicate about your order (delivery windows, pickup scheduling, invoice receipts), (c) operate the safety and compliance functions of our business (weight-cap notifications, prohibited-material follow-ups), and (d) where you opt-in, send occasional service emails about seasonal availability or new depot openings. You can unsubscribe from operational marketing at any time; transactional emails (order confirmations, dispatch notifications) cannot be turned off while your rental is active.\n## 3. Data Sharing — and What We Will Never Do\nWe share information only with the operational vendors required to deliver service: Stripe Canada (payment processing), Twilio (SMS dispatch notifications), and our depot operators (delivery address and contact phone). Each operates under written data-processing agreements.\nWe never sell, rent, or trade your information to data brokers, lead-generation networks, or advertising platforms. If we are ever acquired or merged, our successor will be bound by this policy or must obtain fresh consent before any change.\n## 4. Data Residency and Retention\nCustomer records are stored in Canadian data centres (primary in Montreal, backup in Toronto). Stripe payment tokens are processed under their Canadian residency option. We retain order records for 7 years to satisfy CRA tax-filing requirements, and contact information for the duration of your account plus 24 months after your last transaction. After retention periods expire, records are securely purged.\n## 5. Your Rights\nYou have the right to: (a) access the personal information we hold about you, (b) request correction of inaccurate data, (c) request deletion (subject to tax-record retention obligations), (d) withdraw consent for non-essential marketing communications, and (e) lodge a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca or, for Quebec residents, the Commission d'accès à l'information.\nTo exercise these rights, email privacy@wastebins.ca with your account email and request type. We respond within 30 days.\n## 6. Cookies and Tracking\nWe use strictly necessary first-party cookies for session continuity (cart contents, quote-flow progress) and a single first-party analytics cookie for aggregate page-view statistics. We do not use cross-site tracking cookies, advertising pixels, or third-party fingerprinting. Browser Do-Not-Track signals are honoured.\n## 7. Changes to This Policy\nMaterial changes will be posted here with an updated \"Last updated\" date and, for existing customers, emailed at least 30 days before taking effect.\n## 8. Contact\nWastebins Canada Inc. · Privacy Office · privacy@wastebins.ca · 1-844-977-2467. Mailing address available on request.\nTerms of Service →",
+    "links": [
+      {
+        "href": "https://www.priv.gc.ca",
+        "text": "priv.gc.ca"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of Service →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/terms",
+    "url": "https://wastebins.ca/terms",
+    "language": "en",
+    "type": "legal",
+    "source": "site/terms/index.html",
+    "seo": {
+      "title": "Terms of Service | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Rental terms, weight caps, prohibited materials, cancellation policy, and liability terms for Wastebins.ca dumpster rentals and bin sales across Canada."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Terms of Service | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Rental terms, weight caps, prohibited materials, cancellation policy, and liability terms for Wastebins.ca dumpster rentals and bin sales across Canada."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/terms"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Terms of Service | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Rental terms, weight caps, prohibited materials, cancellation policy, and liability terms for Wastebins.ca dumpster rentals and bin sales across Canada."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/terms",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/terms",
+        "fr-CA": "https://wastebins.ca/fr/conditions",
+        "x-default": "https://wastebins.ca/terms"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Terms of Service"
+        },
+        {
+          "level": 2,
+          "text": "1. Rental Agreement Basics"
+        },
+        {
+          "level": 2,
+          "text": "2. Pricing, Payment, and Invoicing"
+        },
+        {
+          "level": 2,
+          "text": "3. Prohibited Materials"
+        },
+        {
+          "level": 2,
+          "text": "4. Cancellation and Rescheduling"
+        },
+        {
+          "level": 2,
+          "text": "5. Permits and Placement"
+        },
+        {
+          "level": 2,
+          "text": "6. Property Damage and Liability"
+        },
+        {
+          "level": 2,
+          "text": "7. Bin Purchases"
+        },
+        {
+          "level": 2,
+          "text": "8. Governing Law and Disputes"
+        },
+        {
+          "level": 2,
+          "text": "9. Changes to Terms"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Terms",
+              "item": "https://wastebins.ca/terms"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/conditions",
+    "copy": "Legal · Last updated May 29, 2026\n# Terms of Service\nThese terms govern your use of Wastebins.ca and any rental, purchase, or service order placed through the site, dispatch line, or in-person at a depot.\n## 1. Rental Agreement Basics\nA rental order is confirmed when you receive a booking confirmation email with order number and depot dispatch ID. Standard rental period is 7 calendar days from drop-off. The placement site must be a stable, level surface capable of supporting the loaded bin (typically 3-15 tons depending on size). You agree not to place the bin on soft turf, septic fields, gas-line markings, or unprotected interlock without prior approval from dispatch.\n## 2. Pricing, Payment, and Invoicing\nQuoted prices include drop-off, pickup, 7 days of rental, and disposal up to the stated weight cap. Pricing is in Canadian dollars and exclusive of applicable taxes (HST, GST/QST, PST). Payment options: credit card on delivery or pickup, or net-15 invoicing for approved commercial accounts. We do not pre-authorize cards or hold deposits.\nOverage charges: bins exceeding the stated weight cap incur a per-tonne surcharge at the depot tipping rate plus a $25 administrative fee. We email the scale ticket as proof. Common cap-busters: clean concrete, asphalt, dirt — flag heavy loads at booking and we'll classify the bin correctly upfront.\n## 3. Prohibited Materials\nThe following materials are prohibited in all rental bins: hazardous waste, liquid paint, motor oil, fuel, propane tanks, refrigerant gas, lead-acid batteries, tires, asbestos, biological waste, radioactive material, and consumer electronics (covered under provincial e-waste programs). Discovery of prohibited materials at the transfer station incurs a per-incident handling fee of $50-$1,500 depending on classification, charged back to the renter.\n## 4. Cancellation and Rescheduling\nYou may cancel or reschedule without charge up to 4 hours before the delivery window starts. Cancellations within 4 hours of a confirmed delivery window incur a flat $75 dispatch fee to cover routing labour and depot-loading time. Once the bin is on your driveway, the rental is non-cancellable, though you may request early pickup (no refund for unused days).\n## 5. Permits and Placement\nYou are responsible for ensuring the placement site is legally permitted to receive the bin. Driveway and private-property placement does not require a permit. Street, boulevard, or sidewalk placement requires a municipal occupancy permit, which we will file on your behalf with 48 hours notice (permit fees pass through at cost; our filing service is no-charge). Bins placed on public space without a permit may be moved or impounded by the municipality at your expense.\n## 6. Property Damage and Liability\nRoll-off bins are heavy. While our drivers are trained and insured, surface damage to driveways, asphalt cracks, and minor scratches to interlock are a known risk of placement. We recommend using plywood ramps under the rear wheels for soft-surface placement; we provide these on request at no charge. Pre-existing surface damage should be noted to the driver at drop-off. Our liability for placement damage is limited to documented direct repair costs and excludes consequential or aesthetic claims.\nYou are responsible for damage to the bin caused by misuse — fire, overloading, attempting to move the bin yourself, or contamination from prohibited materials.\n## 7. Bin Purchases\nNew roll-off and front-load bin purchases are governed by a separate Sales Agreement provided at the time of order. Standard structural warranty is 5 years against manufacturing defect; powder-coat warranty is 2 years. Custom paint and branding orders are non-refundable once production begins.\n## 8. Governing Law and Disputes\nThese terms are governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein. Disputes will be addressed first through good-faith negotiation with our customer service team. Unresolved disputes proceed to mediation in Toronto, Ontario, before any court action. Quebec residents retain all rights under Quebec consumer protection law.\n## 9. Changes to Terms\nWe may update these terms; the \"Last updated\" date reflects the most recent revision. Terms in effect at the time of your order govern that specific rental or purchase, even if posted terms subsequently change.\nPrivacy Policy →",
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

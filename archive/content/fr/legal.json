@@ -1,0 +1,380 @@
+[
+  {
+    "path": "/fr/conditions",
+    "url": "https://wastebins.ca/fr/conditions",
+    "language": "fr",
+    "type": "legal",
+    "source": "site/fr/conditions/index.html",
+    "seo": {
+      "title": "Conditions d'utilisation — Wastebins.ca | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Conditions de location, plafonds de poids, matériaux interdits, politique d'annulation et conditions de responsabilité pour locations et achats de bennes au Canada."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Conditions d'utilisation — Wastebins.ca | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Conditions de location, plafonds de poids, matériaux interdits, politique d'annulation et conditions de responsabilité pour locations et achats de bennes au Canada."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/conditions"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Conditions d'utilisation — Wastebins.ca | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Conditions de location, plafonds de poids, matériaux interdits, politique d'annulation et conditions de responsabilité pour locations et achats de bennes au Canada."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/conditions",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/terms",
+        "fr-CA": "https://wastebins.ca/fr/conditions",
+        "x-default": "https://wastebins.ca/terms"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Conditions d'utilisation"
+        },
+        {
+          "level": 2,
+          "text": "1. Bases de l'entente de location"
+        },
+        {
+          "level": 2,
+          "text": "2. Tarification, paiement et facturation"
+        },
+        {
+          "level": 2,
+          "text": "3. Matériaux interdits"
+        },
+        {
+          "level": 2,
+          "text": "4. Annulation et report"
+        },
+        {
+          "level": 2,
+          "text": "5. Permis et placement"
+        },
+        {
+          "level": 2,
+          "text": "6. Dommages aux propriétés et responsabilité"
+        },
+        {
+          "level": 2,
+          "text": "7. Achats de bennes"
+        },
+        {
+          "level": 2,
+          "text": "8. Droit applicable et litiges"
+        },
+        {
+          "level": 2,
+          "text": "9. Modifications aux conditions"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conditions",
+              "item": "https://wastebins.ca/fr/conditions"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/terms",
+    "copy": "Légal · Dernière mise à jour le 29 mai 2026\n# Conditions d'utilisation\nCes conditions régissent votre utilisation de Wastebins.ca et toute location, achat ou commande de service placée via le site, la ligne de répartition, ou en personne à un dépôt.\n## 1. Bases de l'entente de location\nUne commande de location est confirmée lorsque vous recevez un courriel de confirmation avec numéro de commande et identifiant de répartition. La période de location standard est de 7 jours civils à partir du dépôt. Le site de placement doit être une surface stable et nivelée capable de supporter la benne chargée (typiquement 3-15 tonnes selon la taille). Vous acceptez de ne pas placer la benne sur du gazon mou, des champs d'épuration, des marquages de conduites de gaz, ou des pavés non protégés sans approbation préalable de la répartition.\n## 2. Tarification, paiement et facturation\nLes prix indiqués incluent le dépôt, la collecte, 7 jours de location, et la disposition jusqu'au plafond de poids indiqué. Les prix sont en dollars canadiens et excluent les taxes applicables (TPS/TVQ). Options de paiement : carte de crédit à la livraison ou collecte, ou facturation net-15 pour comptes commerciaux approuvés. Nous ne pré-autorisons pas les cartes ni ne retenons de dépôts.\nFrais de dépassement : les bennes excédant le plafond de poids indiqué encourent une surcharge à la tonne au taux de basculement du dépôt plus 25 $ de frais administratifs. Nous envoyons le ticket de pesée par courriel comme preuve. Coupables fréquents : béton propre, asphalte, terre — signalez les charges lourdes à la réservation et nous classifierons la benne correctement d'avance.\n## 3. Matériaux interdits\nLes matériaux suivants sont interdits dans toutes les bennes de location : déchets dangereux, peinture liquide, huile à moteur, carburant, bonbonnes de propane, gaz réfrigérant, batteries au plomb, pneus, amiante, déchets biologiques, matières radioactives, et électroniques de consommation (couverts par les programmes provinciaux de déchets électroniques). La découverte de matériaux interdits au site de transfert encourt des frais de manipulation par incident de 50 à 1 500 $ selon la classification, refacturés au locataire.\n## 4. Annulation et report\nVous pouvez annuler ou reporter sans frais jusqu'à 4 heures avant le début de la fenêtre de livraison. Les annulations dans les 4 heures d'une fenêtre de livraison confirmée encourent des frais de répartition forfaitaires de 75 $ pour couvrir le temps de planification et de chargement au dépôt. Une fois la benne sur votre entrée, la location n'est plus annulable, mais vous pouvez demander une collecte anticipée (aucun remboursement pour jours non utilisés).\n## 5. Permis et placement\nVous êtes responsable de vous assurer que le site de placement est légalement autorisé à recevoir la benne. Le placement dans une entrée privée ne nécessite pas de permis. Le placement sur rue, boulevard ou trottoir nécessite un permis d'occupation municipal, que nous soumettrons en votre nom avec 48 heures de préavis (frais de permis à coût; notre service de soumission est sans frais). Les bennes placées sur l'espace public sans permis peuvent être déplacées ou mises en fourrière par la municipalité à vos frais.\n## 6. Dommages aux propriétés et responsabilité\nLes bennes roll-off sont lourdes. Bien que nos chauffeurs soient formés et assurés, les dommages de surface aux entrées, fissures d'asphalte, et égratignures mineures aux pavés sont un risque connu du placement. Nous recommandons l'utilisation de rampes de contreplaqué sous les roues arrière pour placement sur surface molle; nous les fournissons sur demande sans frais. Les dommages préexistants de surface devraient être signalés au chauffeur au dépôt. Notre responsabilité pour les dommages de placement est limitée aux coûts directs de réparation documentés et exclut les réclamations consécutives ou esthétiques.\n## 7. Achats de bennes\nLes achats de bennes roll-off et front-load neuves sont régis par une entente de vente distincte fournie au moment de la commande. La garantie structurelle standard est de 5 ans contre défaut de fabrication; la garantie de peinture poudre est de 2 ans. Les commandes de peinture et marquage personnalisés sont non remboursables une fois la production commencée.\n## 8. Droit applicable et litiges\nCes conditions sont régies par les lois de la province d'Ontario et les lois fédérales du Canada qui s'y appliquent. Les litiges seront d'abord traités par négociation de bonne foi avec notre équipe de service client. Les litiges non résolus procèdent à la médiation à Toronto, Ontario, avant toute action judiciaire. Les résidents du Québec conservent tous leurs droits sous la Loi sur la protection du consommateur du Québec.\n## 9. Modifications aux conditions\nNous pouvons mettre à jour ces conditions; la date de « dernière mise à jour » reflète la révision la plus récente. Les conditions en vigueur au moment de votre commande régissent cette location ou achat spécifique, même si les conditions affichées changent par la suite.\nPolitique de confidentialité →",
+    "links": [
+      {
+        "href": "/fr/confidentialite",
+        "text": "Politique de confidentialité →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/fr/confidentialite",
+    "url": "https://wastebins.ca/fr/confidentialite",
+    "language": "fr",
+    "type": "legal",
+    "source": "site/fr/confidentialite/index.html",
+    "seo": {
+      "title": "Politique de confidentialité | Wastebins.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Comment Wastebins.ca collecte, utilise et protège vos renseignements personnels. Conforme à la LPRPDÉ et à la Loi 25 du Québec, hébergement de données canadien."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Politique de confidentialité | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Comment Wastebins.ca collecte, utilise et protège vos renseignements personnels. Conforme à la LPRPDÉ et à la Loi 25 du Québec, hébergement de données canadien."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/fr/confidentialite"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Politique de confidentialité | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Comment Wastebins.ca collecte, utilise et protège vos renseignements personnels. Conforme à la LPRPDÉ et à la Loi 25 du Québec, hébergement de données canadien."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/fr/confidentialite",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/privacy",
+        "fr-CA": "https://wastebins.ca/fr/confidentialite",
+        "x-default": "https://wastebins.ca/privacy"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Politique de confidentialité"
+        },
+        {
+          "level": 2,
+          "text": "1. Renseignements collectés"
+        },
+        {
+          "level": 2,
+          "text": "2. Utilisation des renseignements"
+        },
+        {
+          "level": 2,
+          "text": "3. Partage des données — et ce que nous ne ferons jamais"
+        },
+        {
+          "level": 2,
+          "text": "4. Résidence et conservation des données"
+        },
+        {
+          "level": 2,
+          "text": "5. Vos droits (Loi 25 et LPRPDÉ)"
+        },
+        {
+          "level": 2,
+          "text": "6. Témoins (cookies) et suivi"
+        },
+        {
+          "level": 2,
+          "text": "7. Modifications à cette politique"
+        },
+        {
+          "level": 2,
+          "text": "8. Contact"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://wastebins.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Confidentialité",
+              "item": "https://wastebins.ca/fr/confidentialite"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "1f2638f73ebdae59",
+      "mobile": "ef256e2b96273cc8",
+      "footer": "0800ca7f9b4f62ed",
+      "sticky": "35a9a983b05a911a",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/privacy",
+    "copy": "Légal · Dernière mise à jour le 29 mai 2026\n# Politique de confidentialité\nCette politique explique comment Wastebins.ca (opérée par Wastebins Canada Inc., société constituée au fédéral) collecte, utilise, conserve et protège vos renseignements personnels. Nous respectons la Loi sur la protection des renseignements personnels et les documents électroniques (LPRPDÉ) et les lois provinciales applicables, notamment la Loi 25 du Québec.\n## 1. Renseignements collectés\nLorsque vous demandez une soumission, réservez une location, achetez une benne ou contactez la répartition, nous collectons : votre nom, adresse de facturation et de livraison, numéro de téléphone, courriel, la taille de benne et les dates de location que vous sélectionnez, et toute note de projet que vous fournissez. Pour les comptes commerciaux nous collectons aussi le nom de l'entreprise, votre rôle, et (si vous choisissez la facturation net-15) des références commerciales de base.\nLes détails de carte de paiement ne sont jamais stockés sur nos serveurs. Les transactions par carte passent par Stripe (Canada) Inc. et sont tokenisées au navigateur avant de nous atteindre. Nous conservons uniquement les 4 derniers chiffres et la marque pour rapprochement comptable.\n## 2. Utilisation des renseignements\nNous utilisons vos renseignements uniquement pour : (a) livrer le service demandé (répartition, facturation, service client), (b) communiquer au sujet de votre commande (fenêtres de livraison, horaires de collecte, reçus de facture), (c) opérer les fonctions de sécurité et conformité de notre entreprise (notifications de dépassement de poids, suivis matériaux interdits), et (d) si vous y consentez, envoyer des courriels de service occasionnels au sujet de disponibilités saisonnières ou nouvelles ouvertures de dépôt.\n## 3. Partage des données — et ce que nous ne ferons jamais\nNous partageons les renseignements seulement avec les fournisseurs opérationnels requis pour livrer le service : Stripe Canada (traitement paiement), Twilio (notifications SMS répartition), et nos opérateurs de dépôt (adresse de livraison et téléphone de contact). Chacun opère sous des ententes écrites de traitement de données.\nNous ne vendons, louons ou échangeons jamais vos renseignements à des courtiers de données, réseaux de génération de leads, ou plateformes publicitaires. Si nous sommes un jour acquis ou fusionnés, notre successeur sera lié par cette politique ou devra obtenir un consentement renouvelé.\n## 4. Résidence et conservation des données\nLes dossiers clients sont stockés dans des centres de données canadiens (primaire à Montréal, sauvegarde à Toronto). Les jetons de paiement Stripe sont traités sous leur option de résidence canadienne. Nous conservons les dossiers de commande pendant 7 ans pour satisfaire aux exigences de l'ARC, et les renseignements de contact pendant la durée de votre compte plus 24 mois après votre dernière transaction. Après ces périodes, les dossiers sont purgés de manière sécurisée.\n## 5. Vos droits (Loi 25 et LPRPDÉ)\nVous avez le droit de : (a) accéder aux renseignements personnels que nous détenons à votre sujet, (b) demander la correction de données inexactes, (c) demander la suppression (sous réserve des obligations de conservation fiscale), (d) retirer votre consentement aux communications marketing non essentielles, et (e) déposer une plainte auprès du Commissariat à la protection de la vie privée du Canada ou, pour les résidents du Québec, de la Commission d'accès à l'information du Québec.\nPour exercer ces droits, écrivez à confidentialite@wastebins.ca avec votre courriel de compte et le type de demande. Nous répondons dans les 30 jours.\n## 6. Témoins (cookies) et suivi\nNous utilisons des témoins de première partie strictement nécessaires pour la continuité de session (contenu du panier, progression de la soumission) et un seul témoin d'analytique de première partie pour les statistiques agrégées de pages vues. Nous n'utilisons pas de témoins de pistage inter-sites, de pixels publicitaires, ou d'empreintes digitales de tiers. Les signaux Do-Not-Track du navigateur sont respectés.\n## 7. Modifications à cette politique\nLes modifications matérielles seront affichées ici avec une date de mise à jour révisée et, pour les clients existants, envoyées par courriel au moins 30 jours avant leur entrée en vigueur.\n## 8. Contact\nWastebins Canada Inc. · Bureau de la confidentialité · confidentialite@wastebins.ca · 1-844-977-2467. Adresse postale disponible sur demande.\nConditions d'utilisation →",
+    "links": [
+      {
+        "href": "/fr/conditions",
+        "text": "Conditions d'utilisation →"
+      }
+    ],
+    "media": [],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

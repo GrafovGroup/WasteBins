@@ -1,0 +1,2281 @@
+[
+  {
+    "path": "/guides/dumpster-permit-rules",
+    "url": "https://wastebins.ca/guides/dumpster-permit-rules",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/dumpster-permit-rules/index.html",
+    "seo": {
+      "title": "Dumpster Permits in Canada — When You Need One & What It Costs | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Driveway or street? Most Canadian cities require a permit only if the bin sits on a public street. Costs, rules, and the permit process for Toronto, Vancouver, Calgary, Montreal."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Permits in Canada — When You Need One & What It Costs | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Driveway or street? Most Canadian cities require a permit only if the bin sits on a public street. Costs, rules, and the permit process for Toronto, Vancouver, Calgary, Montreal."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/dumpster-permit-rules"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Permits in Canada — When You Need One & What It Costs | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Driveway or street? Most Canadian cities require a permit only if the bin sits on a public street. Costs, rules, and the permit process for Toronto, Vancouver, Calgary, Montreal."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/dumpster-permit-rules",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-permit-rules",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/permis-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-permit-rules"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster permits in Canada — when you need one, what it costs, how to apply."
+        },
+        {
+          "level": 2,
+          "text": "The driveway-vs-street test"
+        },
+        {
+          "level": 2,
+          "text": "By city — permit costs and process"
+        },
+        {
+          "level": 3,
+          "text": "Toronto"
+        },
+        {
+          "level": 3,
+          "text": "Montreal / Ville de Montréal"
+        },
+        {
+          "level": 3,
+          "text": "Vancouver"
+        },
+        {
+          "level": 3,
+          "text": "Calgary"
+        },
+        {
+          "level": 3,
+          "text": "Ottawa"
+        },
+        {
+          "level": 3,
+          "text": "Edmonton, Winnipeg, Quebec City"
+        },
+        {
+          "level": 3,
+          "text": "Smaller cities"
+        },
+        {
+          "level": 2,
+          "text": "What goes on the permit application"
+        },
+        {
+          "level": 2,
+          "text": "Common pitfalls"
+        },
+        {
+          "level": 2,
+          "text": "If the city says no"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Dumpster permits in Canada — when you need one, what it costs, how to apply.",
+              "item": "https://wastebins.ca/guides/dumpster-permit-rules"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need a permit for a dumpster on my driveway?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A dumpster placed entirely on your private property — driveway, lawn, or backyard — does not require a permit anywhere in Canada. Permits are only required when the bin sits on a public street, boulevard, or sidewalk."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to get a dumpster permit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Online permits in most major Canadian cities are issued same-day or within 2-3 business days. Some smaller municipalities require an in-person application and may take 5-7 days. Plan accordingly if you have a tight construction schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who gets the permit — me or the dumpster company?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The property owner or contractor is usually responsible for the permit, not the dumpster company. We can advise on the process and provide bin dimensions for the application, but the homeowner or general contractor pulls the permit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if I don't get a permit when one is required?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The city can issue a ticket or fine ($150-500 in most metros), require you to move the bin immediately, and possibly impound it at your expense. Cheaper to spend the $30-50 on the permit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a dumpster block the sidewalk?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Even with a permit, the dumpster cannot block a sidewalk or fire hydrant. If your only street option blocks pedestrian access, you may need a sidewalk closure permit plus orange cones and signage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are there time-of-day restrictions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Some cities (notably Vancouver and Toronto downtown) restrict overnight street dumpsters in commercial zones, requiring removal by 6 AM. Residential zones typically have no time restriction. Check your specific permit conditions."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/permis-conteneur",
+    "copy": "Guide · dumpster permits · 6 min read\n# Dumpster permits in Canada — when you need one, what it costs, how to apply.\nThe rule is simple: driveway no, street yes. The complications come in the details — cost, application time, what the city wants to see. Here's the by-city breakdown for the major Canadian metros.\nAcross Canada, the permit rule for roll-off dumpsters is the same: if the bin sits on your private property (driveway, lawn, or backyard), no permit is required. If the bin sits on a public street, boulevard, or sidewalk, you need a permit from the city.\nAbout 75% of our Wastebins.ca deliveries are driveway placements — no permit needed. The other 25% are street placements, mostly downtown condos, semis without driveway space, and commercial sites. This guide is for the street-placement scenario.\n## The driveway-vs-street test\nAsk yourself: where will the bin physically touch the ground?\n- On your driveway, even partially. No permit needed. Even if the bin extends past the property line a few inches, as long as it's not blocking the sidewalk or street, you're fine.\n- On the boulevard (the strip between sidewalk and curb). Permit required. The boulevard is city land in every Canadian municipality.\n- On the street itself (against the curb). Permit required, often with additional cones, reflective tape, or warning signs.\n- On a sidewalk. Generally not allowed in most cities even with a permit. Pedestrian access can't be blocked.\n## By city — permit costs and process\n### Toronto\nToronto's residential road occupation permit costs $32/day for a standard residential bin. Commercial bins run higher. Applications go through the city's Road Occupation Permit system online. Same-day approval is typical for residential. Required documents: site sketch showing the bin location and dimensions.\n### Montreal / Ville de Montréal\nMontreal is the most generous of the major metros: residential permits up to 7 days are free in most boroughs. Beyond 7 days, a per-day fee kicks in (typically $20-50 depending on borough). Applications go through your specific borough office — see the Ville de Montréal site for borough-specific forms. Plateau-Mont-Royal, Verdun, and Rosemont each have their own application portal.\n### Vancouver\nVancouver requires a $50 base application plus a per-day fee of around $15-25 for residential. Commercial bins cost more. Applications go through the Street Use Permit portal. Downtown zones have stricter rules — overnight bins must often be removed by 6 AM in commercial cores. Plan for 2-3 day turnaround on application processing.\n### Calgary\nCalgary's permit is $50 base plus $5/day after the first three days. Applications go through the City of Calgary Roads department. Online application is straightforward — same-day approval is typical for residential placements.\n### Ottawa\nOttawa's \"Road Cut Permit\" or \"Encroachment Permit\" applies for street dumpsters: about $75 base plus per-day fee. Applications through ottawa.ca. Allow 5 business days for processing in busy seasons. Gatineau (the Quebec side) has its own separate process through the Ville de Gatineau.\n### Edmonton, Winnipeg, Quebec City\nThese mid-sized metros all run similar systems: $30-75 base permit, online application, 1-3 day approval. Specific links: edmonton.ca, winnipeg.ca, ville.quebec.qc.ca.\n### Smaller cities\nFor cities under 100,000 population, the permit process often happens in person at the municipal office or public-works department. Costs are usually lower ($15-50) but turnaround can be longer (5-10 days). Call ahead to confirm what documents to bring.\n## What goes on the permit application\nMost cities ask for:\n- Bin dimensions (length, width, height) — we provide these on booking\n- Exact street address and a sketch showing bin placement\n- Start and end dates of the rental\n- Contact info for the property owner or contractor\n- Insurance certificate (commercial permits only — Wastebins.ca provides this on request)\n## Common pitfalls\n- No-parking signs. If the dumpster takes a parking space, some cities require you to post temporary \"no parking\" signs 24-72 hours in advance. Don't skip this — the city can ticket cars towed away later.\n- Streetcar or bus routes. Toronto and Montreal both restrict street dumpsters on streetcar and bus routes. Verify before applying.\n- Bike lanes. Vancouver, Toronto, and Montreal all prohibit street dumpsters that block painted or protected bike lanes.\n- Fire hydrants. Every city requires a minimum 3-meter clearance from a fire hydrant.\n- Tree canopy. Some cities want the bin away from mature trees to avoid root damage from the truck.\n## If the city says no\nSometimes the city denies the permit — usually because the location blocks sightlines, a bike lane, a fire hydrant, or scheduled street work. Options if that happens:\n- Move the bin to the driveway. If feasible, we can reposition during the rental.\n- Stage at a nearby property. A friendly neighbor with driveway space can host the bin and you cart debris to it.\n- Switch to junk-removal service. For small jobs, a hauler crew that takes everything in one shot can be cheaper than getting permits. See our dumpster vs junk removal guide.\nNeed help with the permit math in your city? Our city pages have local pricing and depot details. Or just get a quote and dispatch will walk you through the permit process for your specific address.\nFAQ\n## Common questions.\nQ. Do I need a permit for a dumpster on my driveway?\nNo. A dumpster placed entirely on your private property — driveway, lawn, or backyard — does not require a permit anywhere in Canada. Permits are only required when the bin sits on a public street, boulevard, or sidewalk.\nQ. How long does it take to get a dumpster permit?\nOnline permits in most major Canadian cities are issued same-day or within 2-3 business days. Some smaller municipalities require an in-person application and may take 5-7 days. Plan accordingly if you have a tight construction schedule.\nQ. Who gets the permit — me or the dumpster company?\nThe property owner or contractor is usually responsible for the permit, not the dumpster company. We can advise on the process and provide bin dimensions for the application, but the homeowner or general contractor pulls the permit.\nQ. What happens if I don't get a permit when one is required?\nThe city can issue a ticket or fine ($150-500 in most metros), require you to move the bin immediately, and possibly impound it at your expense. Cheaper to spend the $30-50 on the permit.\nQ. Can a dumpster block the sidewalk?\nNo. Even with a permit, the dumpster cannot block a sidewalk or fire hydrant. If your only street option blocks pedestrian access, you may need a sidewalk closure permit plus orange cones and signage.\nQ. Are there time-of-day restrictions?\nSome cities (notably Vancouver and Toronto downtown) restrict overnight street dumpsters in commercial zones, requiring removal by 6 AM. Residential zones typically have no time restriction. Check your specific permit conditions.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "https://www.toronto.ca/services-payments/streets-parking-transportation/road-occupancy-permit/",
+        "text": "Road Occupation Permit",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://montreal.ca/",
+        "text": "Ville de Montréal",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://vancouver.ca/streets-transportation/street-use-permit.aspx",
+        "text": "Street Use Permit",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.calgary.ca/",
+        "text": "City of Calgary",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://ottawa.ca/",
+        "text": "ottawa.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.edmonton.ca/",
+        "text": "edmonton.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.winnipeg.ca/",
+        "text": "winnipeg.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.ville.quebec.qc.ca/",
+        "text": "ville.quebec.qc.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "/dumpster-rental-vs-junk-removal",
+        "text": "dumpster vs junk removal guide"
+      },
+      {
+        "href": "/locations",
+        "text": "city pages"
+      },
+      {
+        "href": "/quote",
+        "text": "quote"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Yellow skip bin overflowing on an urban street — street-placement permit context",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fstreet-urban-3.webp&w=3840&q=75",
+        "original": "/images/guides/street-urban-3.webp"
+      },
+      {
+        "alt": "Dumpster placement on driveway — no permit required",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75",
+        "original": "/images/hero/construction-bin-1800.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Do I need a permit for a dumpster on my driveway?",
+        "answer": "No. A dumpster placed entirely on your private property — driveway, lawn, or backyard — does not require a permit anywhere in Canada. Permits are only required when the bin sits on a public street, boulevard, or sidewalk.",
+        "source": "details"
+      },
+      {
+        "question": "How long does it take to get a dumpster permit?",
+        "answer": "Online permits in most major Canadian cities are issued same-day or within 2-3 business days. Some smaller municipalities require an in-person application and may take 5-7 days. Plan accordingly if you have a tight construction schedule.",
+        "source": "details"
+      },
+      {
+        "question": "Who gets the permit — me or the dumpster company?",
+        "answer": "The property owner or contractor is usually responsible for the permit, not the dumpster company. We can advise on the process and provide bin dimensions for the application, but the homeowner or general contractor pulls the permit.",
+        "source": "details"
+      },
+      {
+        "question": "What happens if I don't get a permit when one is required?",
+        "answer": "The city can issue a ticket or fine ($150-500 in most metros), require you to move the bin immediately, and possibly impound it at your expense. Cheaper to spend the $30-50 on the permit.",
+        "source": "details"
+      },
+      {
+        "question": "Can a dumpster block the sidewalk?",
+        "answer": "No. Even with a permit, the dumpster cannot block a sidewalk or fire hydrant. If your only street option blocks pedestrian access, you may need a sidewalk closure permit plus orange cones and signage.",
+        "source": "details"
+      },
+      {
+        "question": "Are there time-of-day restrictions?",
+        "answer": "Some cities (notably Vancouver and Toronto downtown) restrict overnight street dumpsters in commercial zones, requiring removal by 6 AM. Residential zones typically have no time restriction. Check your specific permit conditions.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides/dumpster-rental-cost",
+    "url": "https://wastebins.ca/guides/dumpster-rental-cost",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/dumpster-rental-cost/index.html",
+    "seo": {
+      "title": "Dumpster Rental Cost in Canada 2026 | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Transparent dumpster rental pricing across 60 Canadian cities. See real CAD costs for 10, 14, 20, 30 yard bins, what affects the price, and how to avoid the..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Rental Cost in Canada 2026 | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Transparent dumpster rental pricing across 60 Canadian cities. See real CAD costs for 10, 14, 20, 30 yard bins, what affects the price, and how to avoid the..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/dumpster-rental-cost"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Rental Cost in Canada 2026 | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Transparent dumpster rental pricing across 60 Canadian cities. See real CAD costs for 10, 14, 20, 30 yard bins, what affects the price, and how to avoid the..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/dumpster-rental-cost",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-rental-cost",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/prix-location-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-rental-cost"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster rental cost in Canada — what you'll actually pay (2026 pricing)."
+        },
+        {
+          "level": 2,
+          "text": "The base rental rates by size"
+        },
+        {
+          "level": 2,
+          "text": "What's actually included"
+        },
+        {
+          "level": 2,
+          "text": "What's not included (and what it costs)"
+        },
+        {
+          "level": 3,
+          "text": "Weight overage"
+        },
+        {
+          "level": 3,
+          "text": "Rental period extension"
+        },
+        {
+          "level": 3,
+          "text": "Prohibited items"
+        },
+        {
+          "level": 3,
+          "text": "Permit, if required"
+        },
+        {
+          "level": 2,
+          "text": "Cost by city — why the same size costs more in Vancouver than Toronto"
+        },
+        {
+          "level": 2,
+          "text": "Where you can actually save"
+        },
+        {
+          "level": 2,
+          "text": "What about junk removal? Cheaper or pricier?"
+        },
+        {
+          "level": 2,
+          "text": "What about buying a dumpster instead?"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Dumpster rental cost in Canada — what you'll actually pay (2026 pricing).",
+              "item": "https://wastebins.ca/guides/dumpster-rental-cost"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a dumpster rental cost in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 10-yard dumpster rental starts at $349 CAD for a 7-day rental. A 14-yard runs $409–$599, a 20-yard $519–$729, a 30-yard $619–$899, and a 40-yard $749–$1,149. Prices vary by city based on disposal-tipping fees and depot distance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a deposit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No deposit is required on a Wastebins.ca rental. We do not pre-authorize your card. Payment is collected when the bin is delivered or on pickup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the hidden fees to watch for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Three to watch: (1) weight overage — typically $80-120/ton above your bin's included weight; (2) prohibited items — any hazardous waste, paint, refrigerant adds a special-handling fee of $50-200; (3) rental period extension — $25-45/day past day 7. We disclose all three before booking."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is a permit included in the price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A permit is only required if the bin sits on a public street or boulevard. Permits are not included in the base rental and typically range $20-150 depending on the city. A bin on your driveway or private property never requires a permit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does Wastebins.ca pricing compare to competitors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We typically price 10-15% below the franchise national chains because we operate our own trucks and depots — no broker markup. For commercial accounts and contractors with 10+ rentals per year, we offer custom tiered pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are there any discounts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Contractor pricing kicks in at 10+ rentals per year. Property managers get bulk pricing on 5+ commercial bins. Senior and military discount available — call dispatch to apply."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/prix-location-conteneur",
+    "copy": "Guide · dumpster rental cost · 9 min read\n# Dumpster rental cost in Canada — what you'll actually pay (2026 pricing).\nThe base rate is one number. The total bill depends on size, weight, days, distance, and what ends up in the bin. Here's the honest math, with the line items the chains don't print on their landing pages.\nAcross Canada in 2026, a 7-day dumpster rental ranges from $349 CAD for a 10-yard to $1,149 for a 40-yard in the highest-disposal-cost metros. The price varies by three factors: size of bin, distance from our nearest depot, and local municipal disposal tipping fees.\nThis guide breaks down the full cost structure — the base rate, what's included, what triggers add-ons, and where you can save without cutting corners. If you want to skip to pricing in your specific city, jump to our city pages.\n## The base rental rates by size\nSize\nNational range (CAD)\nIncluded weight\nIncluded days\n10-yard\n$349–$479\n2 tons\n7 days\n14-yard\n$409–$599\n2 tons\n7 days\n20-yard\n$519–$729\n3 tons\n7 days\n30-yard\n$619–$899\n4 tons\n7 days\n40-yard\n$749–$1,149\n5 tons\n7 days\nThe lower end of each range applies in cities close to one of our five depots (Mississauga, Hamilton, Ottawa, Lachine, Calgary). The upper end applies in cities farther from depot infrastructure where freight and disposal tipping fees both run higher.\n## What's actually included\n- Delivery to your address. Same-day if booked before 11 AM local time.\n- 7-day rental period. Standard across all sizes.\n- Up to the included weight limit. Anything within the volume of the bin and below the weight cap.\n- Pickup at end of rental. No second delivery fee for pickup.\n- Disposal at a licensed transfer station. No hidden tipping fees on standard waste.\n## What's not included (and what it costs)\n### Weight overage\nEach size has an included weight cap. Exceed it and you pay $80-120 per additional ton, depending on the city's tipping fee. Heavy materials — concrete, asphalt, dirt, shingles — are the usual culprits. A 14-yard filled with concrete will hit weight cap at about 1.6 yards (a quarter full) — at that point you should be using a heavy-debris bin with a different price structure.\nFor a deeper dive on volume versus weight, see our dumpster sizes guide.\n### Rental period extension\nPast the included 7 days, extensions cost:\n- 10-yard, 14-yard: $25/day\n- 20-yard: $30/day\n- 30-yard: $40/day\n- 40-yard: $45/day\nIf you know going in that you'll need 14 days, ask for the extended rate upfront — it's usually cheaper than booking 7 days twice.\n### Prohibited items\nSome items can't legally go in a roll-off dumpster because they have to be processed through different waste streams. If they end up in our bin, we charge a special-handling fee to extract and reroute them:\n- Hazardous waste (paint, solvents, motor oil, automotive fluids): $50-150\n- Refrigerators or freezers with refrigerant: $80-120 per unit\n- Tires: $20-30 per tire\n- Batteries (lead-acid or lithium): $15-40 per battery\n- Asbestos or contaminated material: requires a separate licensed bin (do not put in standard dumpster)\nFor the full prohibited-items list and where to dispose of each item properly, see our what goes in a dumpster guide.\n### Permit, if required\nIf the bin sits on a public street or boulevard, you'll need a permit from the city. Permit costs and process vary widely:\n- Toronto: $32/day for residential; commercial higher\n- Vancouver: $50 application + per-day fee\n- Montreal: free for residential up to 7 days, then per-day\n- Calgary: $50 base + $5/day\nA bin on your driveway or private property does not require a permit anywhere in Canada. Our permit rules guide covers the major metros in detail.\n## Cost by city — why the same size costs more in Vancouver than Toronto\nThree factors drive the city-to-city price spread:\n- Disposal tipping fee. Every load goes to a transfer station that charges per ton. These fees range from $90/ton (Calgary) to $145/ton (Vancouver, where land is at a premium).\n- Distance from our depot. A truck running 200 km round-trip costs more than one running 30 km. Cities on the edge of our service area carry a freight adjustment of $40-80.\n- Local labour and fuel. Wages and fuel cost more in some metros, particularly Vancouver and Whitehorse-tier markets.\nThe good news: pricing is transparent. Our city pages publish the 10/14/20-yard rates in plain CAD so you can compare without calling.\n## Where you can actually save\n- Size correctly. Going one size up costs $80-150; going one size too small and renting twice costs $400+. If you're between sizes, go up.\n- Book mid-week. Some depots prioritize Tuesday-Thursday rentals with a discount. Ask dispatch.\n- Multi-bin contractor pricing. If you run 10+ rentals per year, ask about contractor accounts — typically 12-18% off the published rate.\n- Buy instead of rent. For contractors with 12+ rentals per year, the math usually flips to buying. See our rent vs buy calculator.\n- Bundle commercial bin service. Restaurants and condos can save 10-15% by combining commercial pickup with one-off roll-off rentals on the same account.\n## What about junk removal? Cheaper or pricier?\nJunk-removal crews (think hourly labour to load and haul) typically charge by load. For a single-room cleanout where the crew can fit everything in one truck, junk removal can be cheaper than a dumpster — about $250-350 versus a $349 10-yard rental, and you don't have to load anything yourself.\nFor multi-day or multi-room jobs, the dumpster wins. Our dumpster vs junk removal guide breaks down the decision based on job size and your willingness to load yourself.\n## What about buying a dumpster instead?\nFor contractors with 12+ rentals per year, the math frequently favors buying. A 20-yard roll-off dumpster sells new for around $8,900 CAD. At a $649 typical rental rate, that's a 14-rental break-even — under one year for an active contractor. After that, your only costs are hauling labour and disposal tipping. See our buy a dumpster page for pricing on 10/20/30/40-yard new units.\nFor an instant quote in your city with no card required, hit our quote page. Bilingual dispatch can also help size and price by phone — same-day delivery in 60 Canadian cities.\nFAQ\n## Common questions.\nQ. How much does a dumpster rental cost in Canada?\nA 10-yard dumpster rental starts at $349 CAD for a 7-day rental. A 14-yard runs $409–$599, a 20-yard $519–$729, a 30-yard $619–$899, and a 40-yard $749–$1,149. Prices vary by city based on disposal-tipping fees and depot distance.\nQ. Is there a deposit?\nNo deposit is required on a Wastebins.ca rental. We do not pre-authorize your card. Payment is collected when the bin is delivered or on pickup.\nQ. What are the hidden fees to watch for?\nThree to watch: (1) weight overage — typically $80-120/ton above your bin's included weight; (2) prohibited items — any hazardous waste, paint, refrigerant adds a special-handling fee of $50-200; (3) rental period extension — $25-45/day past day 7. We disclose all three before booking.\nQ. Is a permit included in the price?\nA permit is only required if the bin sits on a public street or boulevard. Permits are not included in the base rental and typically range $20-150 depending on the city. A bin on your driveway or private property never requires a permit.\nQ. How does Wastebins.ca pricing compare to competitors?\nWe typically price 10-15% below the franchise national chains because we operate our own trucks and depots — no broker markup. For commercial accounts and contractors with 10+ rentals per year, we offer custom tiered pricing.\nQ. Are there any discounts?\nYes. Contractor pricing kicks in at 10+ rentals per year. Property managers get bulk pricing on 5+ commercial bins. Senior and military discount available — call dispatch to apply.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "/dumpster-rental",
+        "text": "city pages"
+      },
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "dumpster sizes guide"
+      },
+      {
+        "href": "/guides/what-goes-in-a-dumpster",
+        "text": "what goes in a dumpster guide"
+      },
+      {
+        "href": "/guides/dumpster-permit-rules",
+        "text": "permit rules guide"
+      },
+      {
+        "href": "/locations",
+        "text": "city pages"
+      },
+      {
+        "href": "/rent-vs-buy-dumpster",
+        "text": "rent vs buy calculator"
+      },
+      {
+        "href": "/dumpster-rental-vs-junk-removal",
+        "text": "dumpster vs junk removal guide"
+      },
+      {
+        "href": "/buy-dumpster",
+        "text": "buy a dumpster page"
+      },
+      {
+        "href": "/quote",
+        "text": "quote page"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Blue roll-off dumpster on a Canadian residential lot — Wastebins.ca pricing example",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-1.webp&w=3840&q=75",
+        "original": "/images/guides/residential-driveway-1.webp"
+      },
+      {
+        "alt": "30-yard roll-off pricing tier — Wastebins.ca rental cost guide",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Size",
+            "National range (CAD)",
+            "Included weight",
+            "Included days"
+          ],
+          [
+            "10-yard",
+            "$349–$479",
+            "2 tons",
+            "7 days"
+          ],
+          [
+            "14-yard",
+            "$409–$599",
+            "2 tons",
+            "7 days"
+          ],
+          [
+            "20-yard",
+            "$519–$729",
+            "3 tons",
+            "7 days"
+          ],
+          [
+            "30-yard",
+            "$619–$899",
+            "4 tons",
+            "7 days"
+          ],
+          [
+            "40-yard",
+            "$749–$1,149",
+            "5 tons",
+            "7 days"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "How much does a dumpster rental cost in Canada?",
+        "answer": "A 10-yard dumpster rental starts at $349 CAD for a 7-day rental. A 14-yard runs $409–$599, a 20-yard $519–$729, a 30-yard $619–$899, and a 40-yard $749–$1,149. Prices vary by city based on disposal-tipping fees and depot distance.",
+        "source": "details"
+      },
+      {
+        "question": "Is there a deposit?",
+        "answer": "No deposit is required on a Wastebins.ca rental. We do not pre-authorize your card. Payment is collected when the bin is delivered or on pickup.",
+        "source": "details"
+      },
+      {
+        "question": "What are the hidden fees to watch for?",
+        "answer": "Three to watch: (1) weight overage — typically $80-120/ton above your bin's included weight; (2) prohibited items — any hazardous waste, paint, refrigerant adds a special-handling fee of $50-200; (3) rental period extension — $25-45/day past day 7. We disclose all three before booking.",
+        "source": "details"
+      },
+      {
+        "question": "Is a permit included in the price?",
+        "answer": "A permit is only required if the bin sits on a public street or boulevard. Permits are not included in the base rental and typically range $20-150 depending on the city. A bin on your driveway or private property never requires a permit.",
+        "source": "details"
+      },
+      {
+        "question": "How does Wastebins.ca pricing compare to competitors?",
+        "answer": "We typically price 10-15% below the franchise national chains because we operate our own trucks and depots — no broker markup. For commercial accounts and contractors with 10+ rentals per year, we offer custom tiered pricing.",
+        "source": "details"
+      },
+      {
+        "question": "Are there any discounts?",
+        "answer": "Yes. Contractor pricing kicks in at 10+ rentals per year. Property managers get bulk pricing on 5+ commercial bins. Senior and military discount available — call dispatch to apply.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides/dumpster-sizes",
+    "url": "https://wastebins.ca/guides/dumpster-sizes",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/dumpster-sizes/index.html",
+    "seo": {
+      "title": "Dumpster Size Chart 10–40 Yard | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Compare every dumpster size we rent: 10, 14, 20, 30, and 40 yard. See dimensions, weight limits, fit-on-driveway diagrams, and the right size for renovation..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Size Chart 10–40 Yard | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Compare every dumpster size we rent: 10, 14, 20, 30, and 40 yard. See dimensions, weight limits, fit-on-driveway diagrams, and the right size for renovation..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/dumpster-sizes"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Size Chart 10–40 Yard | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Compare every dumpster size we rent: 10, 14, 20, 30, and 40 yard. See dimensions, weight limits, fit-on-driveway diagrams, and the right size for renovation..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/dumpster-sizes",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-sizes",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/tailles-conteneur",
+        "x-default": "https://wastebins.ca/guides/dumpster-sizes"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster size chart — 10, 14, 20, 30, 40 yard roll-off bins compared."
+        },
+        {
+          "level": 2,
+          "text": "The 60-second size lookup"
+        },
+        {
+          "level": 2,
+          "text": "The 10-yard — small, manageable, underrated"
+        },
+        {
+          "level": 2,
+          "text": "The 14-yard — the workhorse"
+        },
+        {
+          "level": 2,
+          "text": "The 20-yard — whole-home renos and roofing"
+        },
+        {
+          "level": 2,
+          "text": "The 30-yard — demolition and new construction"
+        },
+        {
+          "level": 2,
+          "text": "The 40-yard — industrial scale"
+        },
+        {
+          "level": 2,
+          "text": "Weight versus volume — read this before booking"
+        },
+        {
+          "level": 2,
+          "text": "Cost considerations beyond the size"
+        },
+        {
+          "level": 2,
+          "text": "Still not sure? Use the rule of thumb"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Dumpster size chart — 10, 14, 20, 30, 40 yard roll-off bins compared.",
+              "item": "https://wastebins.ca/guides/dumpster-sizes"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What size dumpster do I need for a kitchen renovation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 14-yard dumpster covers most full kitchen renovations — cabinet removal, drywall, old flooring, and appliance haul-away typically come in under 5 tons of debris. For a kitchen-plus-flooring or kitchen-plus-bath job, step up to a 20-yard."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many cubic yards is a pickup truck?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A standard full-size pickup bed holds roughly 2-3 cubic yards. So a 10-yard dumpster equals 3-4 pickup loads; a 20-yard equals 6-8 pickup loads. This is a useful mental shortcut when sizing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get a dumpster bigger than 40 yards?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For special projects — large demolitions or industrial cleanouts — we can stage multiple 40-yard bins on a swap cycle. There is no single bin larger than 40 yards because beyond that the unit becomes too heavy and tall for road transport."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between yards and tons?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yards measure volume (how much can fit in the bin). Tons measure weight (what the truck can legally haul). Each size has both a volume cap and a weight cap. Heavy debris like concrete, asphalt, or dirt hits the weight cap first; light debris like cardboard or insulation hits the volume cap first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What size is best for a roof tear-off?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most single-family home roof tear-offs (one to two layers of shingle) fit a 20-yard. Multi-layer or larger-footprint roofs need a 30-yard. Shingle is heavy — we usually recommend going one size up rather than risking an overweight charge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is bigger always better?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A larger bin costs more, takes more space on your driveway, and you pay for empty volume. For a single-room or garage cleanout, a 10-yard at $349–$479 is more economical than a 20-yard you only half-fill."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/tailles-conteneur",
+    "copy": "Guide · dumpster sizes · 8 min read\n# Dumpster size chart — 10, 14, 20, 30, 40 yard roll-off bins compared.\nThe wrong size costs you twice. A 10-yard you overflow means a second rental fee plus the headache of staging. A 30-yard you half-fill means paying for empty steel. Here's how to pick the right size in five minutes.\nDumpster sizes are measured in cubic yards — the volume the bin can hold, not its physical dimensions. A \"10-yard\" dumpster holds 10 cubic yards of debris. To put that in mental terms: one cubic yard equals roughly three full kitchen garbage bags, or one standard washing machine, or about half a pickup truck bed.\nAcross Canada, the five standard roll-off sizes are 10, 14, 20, 30, and 40 yards. Every reputable hauler — including Wastebins.ca — carries this lineup, with the 14-yard being the most-rented size for typical homeowner renovations.\n## The 60-second size lookup\nSize\nBest for\nPickup-truck equivalent\nFrom (CAD)\n10-yard\nSingle-room cleanouts, small garage, deck or fence removal, one-bathroom reno\n3-4 loads\n$349\n14-yard\nKitchen reno, mid-size renovation, two-room cleanout, small roof patch\n4-5 loads\n$409\n20-yard\nWhole-home renovation, roofing tear-off, large estate cleanout, multi-room reno\n6-8 loads\n$519\n30-yard\nDemolition, new construction, commercial fit-out, very large home cleanout\n9-12 loads\n$619\n40-yard\nMajor industrial cleanout, large demo, multi-unit construction\n12-16 loads\n$749\n## The 10-yard — small, manageable, underrated\nA 10-yard dumpster is 12 feet long, 8 feet wide, and about 3.5 feet tall. It fits in a single-car driveway with room to spare. The low side height means you can throw debris in from standing height without lifting it overhead — a real ergonomic win for DIY homeowners.\nThis size is right when: you're cleaning out a single room (basement, garage, attic); removing a deck, fence, or small shed; doing a one-bathroom or one-room renovation; or hauling away a single appliance plus the surrounding debris. The 10-yard typically maxes out at 2 tons (4,000 lb) of debris, which is rarely a concern for light residential waste.\n## The 14-yard — the workhorse\nThis is the size we rent most often. It's the sweet spot for a typical kitchen renovation, a full basement cleanout with old furniture, or a mid-size renovation involving cabinets, countertops, and flooring removal. Twelve feet long, 8 feet wide, about 4.5 feet tall — slightly larger than the 10-yard but still driveway-friendly.\nThe 14-yard is roughly the volume of 4-5 full pickup loads of mixed renovation debris. For most homeowners, it's also a budget sweet spot: about $80-100 more than the 10-yard, but with 40% more capacity. If you're between sizes, this is usually the right call.\n## The 20-yard — whole-home renos and roofing\nThe 20-yard is 22 feet long, 8 feet wide, about 4.5 feet tall. It still fits a standard driveway lengthwise. Capacity-wise, it handles a whole-floor renovation (think gutting an entire main floor), a typical single-family roof tear-off (one to two layers of shingle), or a large estate cleanout with appliances, furniture, and miscellaneous junk.\nFor roof tear-offs specifically, the 20-yard is the standard because shingle is heavy. A typical single-family asphalt-shingle roof produces 2-3 tons of debris — well within the 20-yard's 3-4 ton allowance.\n## The 30-yard — demolition and new construction\nStep up to a 30-yard when you're demolishing an entire structure (garage, shed, or small home), starting new construction, or running a multi-day commercial fit-out. Twenty-two feet long, 8 feet wide, about 6 feet tall — the height difference is noticeable. You may want a step or ramp to load it efficiently.\nThis is also the right pick for contractors running larger renovation jobs where they expect 9-12 pickup loads of mixed debris. Capacity caps around 4-5 tons.\n## The 40-yard — industrial scale\nThe 40-yard is reserved for big jobs: large demolitions, industrial cleanouts, multi-unit residential builds, or commercial waste hauling. Same footprint as the 30-yard but taller — about 8 feet high. Loading typically requires a ladder, ramp, or mechanical assistance.\nMost homeowners will never need a 40-yard. If you're a contractor moving 12+ pickup loads of debris from a single site, this is your size.\n## Weight versus volume — read this before booking\nEvery dumpster has two limits: a volume limit (how much fits in the bin) and a weight limit (how much the truck can legally haul). Heavy materials hit weight first; light materials hit volume first.\nHeavy material guide:\n- Concrete, asphalt, dirt: one cubic yard weighs about 2,500 lb (1.1 tons). A 10-yard will hit weight limit at about 1.5 yards of pure concrete.\n- Shingles: one cubic yard weighs about 600 lb. A 20-yard handles a typical asphalt roof tear-off.\n- Drywall and lumber: light enough that volume is the typical limit, not weight.\n- Furniture and appliances: bulky but light. Volume is almost always the binding limit.\nIf your job involves concrete, brick, or dirt, mention it when booking. We may recommend a smaller bin with a heavy-debris classification rather than a larger bin you can't legally fill.\n## Cost considerations beyond the size\nThe base rental fee is just one variable. Other cost drivers:\n- Rental period: 7 days is standard; extensions are $25-45 per day depending on size.\n- Overage: if you exceed the weight limit, the overage fee is typically $80-120 per ton.\n- Prohibited items: any hazardous waste, paint, or refrigerant we have to extract triggers a special-handling fee.\n- Distance from depot: for cities far from our five depots, freight adjustment may apply. See our city pages for transparent local pricing.\nFor the full cost breakdown, see our dumpster rental cost guide.\n## Still not sure? Use the rule of thumb\nIf you can describe your job in one of these terms, we can size it without further questions:\n- One-room cleanout → 10-yard\n- Kitchen or bathroom reno → 14-yard\n- Whole-home reno or roof → 20-yard\n- Demolition or new build → 30-yard\n- Industrial or multi-unit → 40-yard\nAnd if you're between sizes, go one up. The cost difference is small; the cost of being too small (a second rental fee plus a paused job) is significant.\nFor pricing in your specific city, see our dumpster rental hub or jump straight to a free quote. We deliver same-day in 60 Canadian cities. If you're a contractor wondering whether to rent or buy, the calculator runs the math in two clicks.\nFAQ\n## Common questions.\nQ. What size dumpster do I need for a kitchen renovation?\nA 14-yard dumpster covers most full kitchen renovations — cabinet removal, drywall, old flooring, and appliance haul-away typically come in under 5 tons of debris. For a kitchen-plus-flooring or kitchen-plus-bath job, step up to a 20-yard.\nQ. How many cubic yards is a pickup truck?\nA standard full-size pickup bed holds roughly 2-3 cubic yards. So a 10-yard dumpster equals 3-4 pickup loads; a 20-yard equals 6-8 pickup loads. This is a useful mental shortcut when sizing.\nQ. Can I get a dumpster bigger than 40 yards?\nFor special projects — large demolitions or industrial cleanouts — we can stage multiple 40-yard bins on a swap cycle. There is no single bin larger than 40 yards because beyond that the unit becomes too heavy and tall for road transport.\nQ. What is the difference between yards and tons?\nYards measure volume (how much can fit in the bin). Tons measure weight (what the truck can legally haul). Each size has both a volume cap and a weight cap. Heavy debris like concrete, asphalt, or dirt hits the weight cap first; light debris like cardboard or insulation hits the volume cap first.\nQ. What size is best for a roof tear-off?\nMost single-family home roof tear-offs (one to two layers of shingle) fit a 20-yard. Multi-layer or larger-footprint roofs need a 30-yard. Shingle is heavy — we usually recommend going one size up rather than risking an overweight charge.\nQ. Is bigger always better?\nNo. A larger bin costs more, takes more space on your driveway, and you pay for empty volume. For a single-room or garage cleanout, a 10-yard at $349–$479 is more economical than a 20-yard you only half-fill.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "/dumpster-rental",
+        "text": "Wastebins.ca"
+      },
+      {
+        "href": "/locations",
+        "text": "city pages"
+      },
+      {
+        "href": "/guides/dumpster-rental-cost",
+        "text": "dumpster rental cost guide"
+      },
+      {
+        "href": "/dumpster-rental",
+        "text": "dumpster rental hub"
+      },
+      {
+        "href": "/quote",
+        "text": "free quote"
+      },
+      {
+        "href": "/rent-vs-buy-dumpster",
+        "text": "rent or buy"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Roll-off dumpster fleet at a Canadian depot — 10, 14, 20, 30, 40-yard sizes",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Ffleet-depot.webp&w=3840&q=75",
+        "original": "/images/guides/fleet-depot.webp"
+      },
+      {
+        "alt": "10-yard roll-off dumpster — single-room cleanouts, small renovation",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-10.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-10.webp"
+      },
+      {
+        "alt": "14-yard roll-off dumpster — most-rented size for kitchen and basement renovations",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      },
+      {
+        "alt": "30-yard roll-off dumpster — demolition and new-construction projects",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-30.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-30.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Size",
+            "Best for",
+            "Pickup-truck equivalent",
+            "From (CAD)"
+          ],
+          [
+            "10-yard",
+            "Single-room cleanouts, small garage, deck or fence removal, one-bathroom reno",
+            "3-4 loads",
+            "$349"
+          ],
+          [
+            "14-yard",
+            "Kitchen reno, mid-size renovation, two-room cleanout, small roof patch",
+            "4-5 loads",
+            "$409"
+          ],
+          [
+            "20-yard",
+            "Whole-home renovation, roofing tear-off, large estate cleanout, multi-room reno",
+            "6-8 loads",
+            "$519"
+          ],
+          [
+            "30-yard",
+            "Demolition, new construction, commercial fit-out, very large home cleanout",
+            "9-12 loads",
+            "$619"
+          ],
+          [
+            "40-yard",
+            "Major industrial cleanout, large demo, multi-unit construction",
+            "12-16 loads",
+            "$749"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "What size dumpster do I need for a kitchen renovation?",
+        "answer": "A 14-yard dumpster covers most full kitchen renovations — cabinet removal, drywall, old flooring, and appliance haul-away typically come in under 5 tons of debris. For a kitchen-plus-flooring or kitchen-plus-bath job, step up to a 20-yard.",
+        "source": "details"
+      },
+      {
+        "question": "How many cubic yards is a pickup truck?",
+        "answer": "A standard full-size pickup bed holds roughly 2-3 cubic yards. So a 10-yard dumpster equals 3-4 pickup loads; a 20-yard equals 6-8 pickup loads. This is a useful mental shortcut when sizing.",
+        "source": "details"
+      },
+      {
+        "question": "Can I get a dumpster bigger than 40 yards?",
+        "answer": "For special projects — large demolitions or industrial cleanouts — we can stage multiple 40-yard bins on a swap cycle. There is no single bin larger than 40 yards because beyond that the unit becomes too heavy and tall for road transport.",
+        "source": "details"
+      },
+      {
+        "question": "What is the difference between yards and tons?",
+        "answer": "Yards measure volume (how much can fit in the bin). Tons measure weight (what the truck can legally haul). Each size has both a volume cap and a weight cap. Heavy debris like concrete, asphalt, or dirt hits the weight cap first; light debris like cardboard or insulation hits the volume cap first.",
+        "source": "details"
+      },
+      {
+        "question": "What size is best for a roof tear-off?",
+        "answer": "Most single-family home roof tear-offs (one to two layers of shingle) fit a 20-yard. Multi-layer or larger-footprint roofs need a 30-yard. Shingle is heavy — we usually recommend going one size up rather than risking an overweight charge.",
+        "source": "details"
+      },
+      {
+        "question": "Is bigger always better?",
+        "answer": "No. A larger bin costs more, takes more space on your driveway, and you pay for empty volume. For a single-room or garage cleanout, a 10-yard at $349–$479 is more economical than a 20-yard you only half-fill.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides/dumpster-weight-limits",
+    "url": "https://wastebins.ca/guides/dumpster-weight-limits",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/dumpster-weight-limits/index.html",
+    "seo": {
+      "title": "Dumpster Weight Limits — Tons, Cubic Yards & Overage Fees | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Every dumpster has a volume cap and a weight cap. Heavy materials hit weight first. Here's the math by size, the overage fees, and how to avoid a surprise bill."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Dumpster Weight Limits — Tons, Cubic Yards & Overage Fees | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Every dumpster has a volume cap and a weight cap. Heavy materials hit weight first. Here's the math by size, the overage fees, and how to avoid a surprise bill."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/dumpster-weight-limits"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Dumpster Weight Limits — Tons, Cubic Yards & Overage Fees | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Every dumpster has a volume cap and a weight cap. Heavy materials hit weight first. Here's the math by size, the overage fees, and how to avoid a surprise bill."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/dumpster-weight-limits",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/dumpster-weight-limits",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/limites-poids",
+        "x-default": "https://wastebins.ca/guides/dumpster-weight-limits"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dumpster weight limits — tonnage, overage fees, and the heavy-debris classification."
+        },
+        {
+          "level": 2,
+          "text": "Included weight by size"
+        },
+        {
+          "level": 2,
+          "text": "Material weights — the cheat sheet"
+        },
+        {
+          "level": 2,
+          "text": "When weight matters (and when it doesn't)"
+        },
+        {
+          "level": 2,
+          "text": "The heavy-debris classification"
+        },
+        {
+          "level": 2,
+          "text": "How weighing actually happens"
+        },
+        {
+          "level": 2,
+          "text": "Reducing the chance of overage"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Dumpster weight limits — tonnage, overage fees, and the heavy-debris classification.",
+              "item": "https://wastebins.ca/guides/dumpster-weight-limits"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much can a 10-yard dumpster hold by weight?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A standard 10-yard residential roll-off includes 2 tons (4,000 lb) of weight in the base rental. Heavy debris (concrete, brick, soil) hits this limit before the volume limit — typically at about 1.5 yards full."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the overage fee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most Canadian cities charge $80-120 per additional ton above the included weight. The exact rate depends on local transfer-station tipping fees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I know if I will be over the limit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Heavy materials (concrete, asphalt, brick, dirt, shingle) hit weight first. If your job is mostly these materials, mention it at booking — we will classify the bin as heavy-debris with a different price structure."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you weigh every load?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Every dumpster gets weighed at the transfer station on the empty pass and full pass. The difference is the load weight that gets charged."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I avoid the overage by removing some debris before pickup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. If you realize the bin is too heavy, you can take a load off (mention it to dispatch). The truck weighs whatever is in the bin at pickup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is heavy-debris classification?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A heavy-debris bin is the same physical dumpster but classified at booking for concrete/brick/dirt/asphalt. It has a different included-weight allowance (usually 6-10 tons) and different per-ton overage pricing — typically more economical for these materials."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/limites-poids",
+    "copy": "Guide · weight limits · 6 min read\n# Dumpster weight limits — tonnage, overage fees, and the heavy-debris classification.\nA 10-yard bin holds 10 cubic yards by volume but only 2 tons by weight. Heavy material hits weight first. Here's the math by size, how to spot when your job is at risk of overage, and the heavy-debris classification that fixes it.\nEvery roll-off dumpster has two caps: a volume cap (how much fits in the bin) and a weight cap (how much the truck can legally haul). The included rental fee covers both up to a limit. Exceed either limit and overage fees kick in.\nThis guide walks through the weight side specifically — what each size includes, what triggers overage, and the heavy-debris classification we use for concrete-heavy jobs. For the volume side, see our dumpster sizes guide.\n## Included weight by size\nSize\nVolume\nIncluded weight\nOverage rate (CAD)\n10-yard\n10 cubic yards\n2 tons (4,000 lb)\n$80-100/ton\n14-yard\n14 cubic yards\n2 tons (4,000 lb)\n$80-100/ton\n20-yard\n20 cubic yards\n3 tons (6,000 lb)\n$90-110/ton\n30-yard\n30 cubic yards\n4 tons (8,000 lb)\n$100-120/ton\n40-yard\n40 cubic yards\n5 tons (10,000 lb)\n$110-130/ton\nOverage rates vary by city based on transfer-station tipping fees. Vancouver runs the high end of the range; Calgary and Edmonton run the low end.\n## Material weights — the cheat sheet\nTo figure out if your job will hit weight cap, estimate how many cubic yards of each material you'll have. Then multiply by the per-yard weight:\nMaterial\nWeight per cubic yard\nBin fills weight cap at...\nConcrete (broken)\n2,500 lb\n10-yd: 1.6 yards · 20-yd: 2.4 yards\nBrick\n2,800 lb\n10-yd: 1.4 yards · 20-yd: 2.1 yards\nAsphalt\n2,400 lb\n10-yd: 1.7 yards · 20-yd: 2.5 yards\nSoil/dirt\n2,000 lb\n10-yd: 2 yards · 20-yd: 3 yards\nAsphalt shingle\n600 lb\n10-yd: 6.6 yards · 20-yd: 10 yards\nDrywall\n500 lb\n10-yd: 8 yards · 20-yd: 12 yards\nLumber (mixed)\n400 lb\n10-yd: 10 yards (volume-limited)\nMixed renovation debris\n350 lb\nvolume-limited in all sizes\nFurniture/cardboard\n150 lb\nvolume-limited in all sizes\n## When weight matters (and when it doesn't)\nFor about 80% of residential jobs — kitchen renos, basement cleanouts, estate cleanouts, furniture haul-aways — weight is not the binding limit. You'll fill the bin volume-wise before approaching the weight cap. These jobs are predictable.\nWeight becomes the binding limit when the job involves:\n- Concrete, brick, or stone removal (driveway tear-out, patio demo)\n- Asphalt removal\n- Roofing tear-off (shingle is moderate, but a multi-layer roof adds up)\n- Excavation or soil removal\n- Mixed construction debris where heavy material is more than a third of the load\n## The heavy-debris classification\nIf your job is mostly concrete, brick, asphalt, or dirt, the standard mixed-debris bin pricing doesn't work. You'd hit the weight cap before filling the bin, and the per-ton overage on a small bin adds up fast.\nFor these jobs, we use a heavy-debris classification — same physical bin, different weight allowance and per-ton rate:\n- 10-yard heavy-debris: includes 6 tons (vs 2 tons standard)\n- 14-yard heavy-debris: includes 8 tons (vs 2 tons standard)\n- 20-yard heavy-debris: includes 10 tons (vs 3 tons standard)\nHeavy-debris bins are slightly more expensive at the base ($80-150 more depending on size and city) but the per-ton overage rate is lower because we're going straight to a specialized concrete-disposal facility instead of mixed-waste transfer.\nTo use this, mention \"concrete,\" \"brick,\" or \"heavy debris\" when booking. We'll quote the right rate up front.\n## How weighing actually happens\nEvery roll-off truck drives onto a certified scale at the transfer station on every trip:\n- Empty pass: truck plus empty bin weighed before pickup\n- Full pass: truck plus full bin weighed after pickup, before dumping\n- Difference = load weight, recorded on a weighbill\nThe weighbill is auditable — every customer can request a copy of theirs after pickup. The number is what it is; we don't estimate or fudge.\n## Reducing the chance of overage\n- Classify correctly at booking. If you know it's mostly concrete, ask for heavy-debris. Don't try to sneak it through as mixed renovation.\n- Don't overfill above the rim. Anything above the rim (a \"heaped\" load) is technically illegal to transport and we have to level it before leaving. That can take additional time and cost.\n- Estimate cubic yards first, weight second. If volume math says you'll be over capacity, size up before worrying about weight.\n- Separate cardboard for recycling. Cardboard is light but bulky — keeping it out of the dumpster frees volume for heavier debris.\n- Take photos as you load. If a billing dispute arises, photos help.\nIf you're still unsure about sizing or weight for your specific job, our quote page has a dispatch chat — describe the job in one sentence and we'll size it correctly. We deliver same-day in 60 Canadian cities. For complete pricing, see our rental cost guide.\nFAQ\n## Common questions.\nQ. How much can a 10-yard dumpster hold by weight?\nA standard 10-yard residential roll-off includes 2 tons (4,000 lb) of weight in the base rental. Heavy debris (concrete, brick, soil) hits this limit before the volume limit — typically at about 1.5 yards full.\nQ. What is the overage fee?\nMost Canadian cities charge $80-120 per additional ton above the included weight. The exact rate depends on local transfer-station tipping fees.\nQ. How do I know if I will be over the limit?\nHeavy materials (concrete, asphalt, brick, dirt, shingle) hit weight first. If your job is mostly these materials, mention it at booking — we will classify the bin as heavy-debris with a different price structure.\nQ. Do you weigh every load?\nYes. Every dumpster gets weighed at the transfer station on the empty pass and full pass. The difference is the load weight that gets charged.\nQ. Can I avoid the overage by removing some debris before pickup?\nYes. If you realize the bin is too heavy, you can take a load off (mention it to dispatch). The truck weighs whatever is in the bin at pickup.\nQ. What is heavy-debris classification?\nA heavy-debris bin is the same physical dumpster but classified at booking for concrete/brick/dirt/asphalt. It has a different included-weight allowance (usually 6-10 tons) and different per-ton overage pricing — typically more economical for these materials.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "dumpster sizes guide"
+      },
+      {
+        "href": "/quote",
+        "text": "quote page"
+      },
+      {
+        "href": "/guides/dumpster-rental-cost",
+        "text": "rental cost guide"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Orange roll-off dumpster loaded with demolition debris — weight-cap visual",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fdemolition-loaded-1.webp&w=3840&q=75",
+        "original": "/images/guides/demolition-loaded-1.webp"
+      },
+      {
+        "alt": "Loaded 14-yard roll-off ready for pickup — weight-cap context",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Size",
+            "Volume",
+            "Included weight",
+            "Overage rate (CAD)"
+          ],
+          [
+            "10-yard",
+            "10 cubic yards",
+            "2 tons (4,000 lb)",
+            "$80-100/ton"
+          ],
+          [
+            "14-yard",
+            "14 cubic yards",
+            "2 tons (4,000 lb)",
+            "$80-100/ton"
+          ],
+          [
+            "20-yard",
+            "20 cubic yards",
+            "3 tons (6,000 lb)",
+            "$90-110/ton"
+          ],
+          [
+            "30-yard",
+            "30 cubic yards",
+            "4 tons (8,000 lb)",
+            "$100-120/ton"
+          ],
+          [
+            "40-yard",
+            "40 cubic yards",
+            "5 tons (10,000 lb)",
+            "$110-130/ton"
+          ]
+        ],
+        "caption": ""
+      },
+      {
+        "rows": [
+          [
+            "Material",
+            "Weight per cubic yard",
+            "Bin fills weight cap at..."
+          ],
+          [
+            "Concrete (broken)",
+            "2,500 lb",
+            "10-yd: 1.6 yards · 20-yd: 2.4 yards"
+          ],
+          [
+            "Brick",
+            "2,800 lb",
+            "10-yd: 1.4 yards · 20-yd: 2.1 yards"
+          ],
+          [
+            "Asphalt",
+            "2,400 lb",
+            "10-yd: 1.7 yards · 20-yd: 2.5 yards"
+          ],
+          [
+            "Soil/dirt",
+            "2,000 lb",
+            "10-yd: 2 yards · 20-yd: 3 yards"
+          ],
+          [
+            "Asphalt shingle",
+            "600 lb",
+            "10-yd: 6.6 yards · 20-yd: 10 yards"
+          ],
+          [
+            "Drywall",
+            "500 lb",
+            "10-yd: 8 yards · 20-yd: 12 yards"
+          ],
+          [
+            "Lumber (mixed)",
+            "400 lb",
+            "10-yd: 10 yards (volume-limited)"
+          ],
+          [
+            "Mixed renovation debris",
+            "350 lb",
+            "volume-limited in all sizes"
+          ],
+          [
+            "Furniture/cardboard",
+            "150 lb",
+            "volume-limited in all sizes"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "How much can a 10-yard dumpster hold by weight?",
+        "answer": "A standard 10-yard residential roll-off includes 2 tons (4,000 lb) of weight in the base rental. Heavy debris (concrete, brick, soil) hits this limit before the volume limit — typically at about 1.5 yards full.",
+        "source": "details"
+      },
+      {
+        "question": "What is the overage fee?",
+        "answer": "Most Canadian cities charge $80-120 per additional ton above the included weight. The exact rate depends on local transfer-station tipping fees.",
+        "source": "details"
+      },
+      {
+        "question": "How do I know if I will be over the limit?",
+        "answer": "Heavy materials (concrete, asphalt, brick, dirt, shingle) hit weight first. If your job is mostly these materials, mention it at booking — we will classify the bin as heavy-debris with a different price structure.",
+        "source": "details"
+      },
+      {
+        "question": "Do you weigh every load?",
+        "answer": "Yes. Every dumpster gets weighed at the transfer station on the empty pass and full pass. The difference is the load weight that gets charged.",
+        "source": "details"
+      },
+      {
+        "question": "Can I avoid the overage by removing some debris before pickup?",
+        "answer": "Yes. If you realize the bin is too heavy, you can take a load off (mention it to dispatch). The truck weighs whatever is in the bin at pickup.",
+        "source": "details"
+      },
+      {
+        "question": "What is heavy-debris classification?",
+        "answer": "A heavy-debris bin is the same physical dumpster but classified at booking for concrete/brick/dirt/asphalt. It has a different included-weight allowance (usually 6-10 tons) and different per-ton overage pricing — typically more economical for these materials.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides/loading-a-dumpster",
+    "url": "https://wastebins.ca/guides/loading-a-dumpster",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/loading-a-dumpster/index.html",
+    "seo": {
+      "title": "Loading a Dumpster — Pro Tips to Fit More and Pay Less | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Layered loading, heavy-on-bottom, breaking down debris — the right loading technique fits 20-30% more in the same bin. Step-by-step from our dispatch crew."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "Loading a Dumpster — Pro Tips to Fit More and Pay Less | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Layered loading, heavy-on-bottom, breaking down debris — the right loading technique fits 20-30% more in the same bin. Step-by-step from our dispatch crew."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/loading-a-dumpster"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Loading a Dumpster — Pro Tips to Fit More and Pay Less | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Layered loading, heavy-on-bottom, breaking down debris — the right loading technique fits 20-30% more in the same bin. Step-by-step from our dispatch crew."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/loading-a-dumpster",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/loading-a-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/chargement-conteneur",
+        "x-default": "https://wastebins.ca/guides/loading-a-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Loading a dumpster — pro tips to fit more in and pay less."
+        },
+        {
+          "level": 2,
+          "text": "Step 1 — Plan the layers"
+        },
+        {
+          "level": 2,
+          "text": "Step 2 — Use the back door"
+        },
+        {
+          "level": 2,
+          "text": "Step 3 — Break down everything you can"
+        },
+        {
+          "level": 2,
+          "text": "Step 4 — Fill the gaps"
+        },
+        {
+          "level": 2,
+          "text": "Step 5 — Distribute weight evenly"
+        },
+        {
+          "level": 2,
+          "text": "The \"don't\" list"
+        },
+        {
+          "level": 2,
+          "text": "What if the bin fills before you finish?"
+        },
+        {
+          "level": 2,
+          "text": "The 10-minute pre-load checklist"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Loading a dumpster — pro tips to fit more in and pay less.",
+              "item": "https://wastebins.ca/guides/loading-a-dumpster"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I fill a dumpster above the top edge?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Loading above the rim is illegal for road transport. Any debris above the top edge has to be removed before the truck can leave, which costs time and may incur a re-leveling fee. Stop at the rim."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I load heavy items first or last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Heavy items first, on the bottom and distributed across the floor of the bin. This keeps the center of gravity low and prevents shifting during transport. Lighter items on top."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to break down furniture and large items?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes for efficiency. A disassembled couch fits in about a third the volume of an intact one. Boards and lumber should be cut to 4-foot lengths or under to lay flat. Mattresses should go in flat, not on edge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I throw items in from the top?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For small items, yes. For larger pieces, walk them in through the rear door (every roll-off has a swing door at the back). Throwing heavy items can damage the bin floor and shift the load."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if the bin fills up before I finish loading?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call dispatch to swap or exchange. Two options: pickup of the current bin plus delivery of a fresh one (faster), or a smaller \"topper\" bin staged alongside. Both cost less than booking two separate full rentals."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are there items I should NOT load until the end?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — keep prohibited items out entirely. If something needs special handling (paint, refrigerant, electronics), set it aside for proper disposal. See our what-goes-in-a-dumpster guide for the full list."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/chargement-conteneur",
+    "copy": "Guide · loading a dumpster · 5 min read\n# Loading a dumpster — pro tips to fit more in and pay less.\nA bin loaded by a pro fits 20-30% more debris than one loaded by a beginner. Same physical space, smarter packing. Here's how the dispatch crew tells customers to load.\nHow you load a dumpster directly affects how much fits in it. A bin loaded carelessly — big items thrown in any orientation, voids left around large objects, debris piled high in one corner — wastes 20-30% of the volume. The same job can finish under capacity or trigger a second rental, just based on technique.\nThis guide is the loading method our depot crews use when they pack a bin themselves. None of it is rocket science — it's just systematic.\n## Step 1 — Plan the layers\nBefore you load anything, plan the bin in three layers from bottom to top:\n- Bottom layer (heavy and flat): Plywood sheets, drywall sheets, lumber laid flat. This creates a stable platform and uses the floor space efficiently. Heavy concrete or brick chunks also go here.\n- Middle layer (bulky and rigid): Furniture (disassembled), appliances, doors, fixtures, large boxes. The biggest items go in next so smaller items can fill the gaps around them.\n- Top layer (light and flexible): Bagged garbage, insulation, packing material, soft furnishings, smaller debris. This compresses to fill remaining voids.\n## Step 2 — Use the back door\nEvery roll-off dumpster has a swing door at the back end. Walk debris in through the door — don't throw it over the side. Walking debris in:\n- Lets you orient large items efficiently\n- Prevents bin-floor damage from dropped heavy objects\n- Reduces injury risk (lifting overhead is a leading cause of back strain)\n- Allows you to wedge items into corners for tighter packing\nClose the door once the back is loaded and continue from the top.\n## Step 3 — Break down everything you can\nDisassembly is the single biggest volume win:\n- Furniture: Remove legs, remove drawers, separate cushions. A sectional sofa goes from 50 cubic feet intact to 18 cubic feet disassembled.\n- Lumber: Cut to 4-foot lengths to lay flat. Long boards waste enormous bin volume.\n- Drywall: Snap full sheets into manageable pieces (4'×2' is good). Stack flat in the bin.\n- Cardboard boxes: Always flatten. A flattened box takes 5% of the volume of an unfolded one.\n- Mattresses: Load flat, not on edge. On-edge wastes the entire vertical space around the mattress.\nSpend 15-30 minutes breaking things down before loading and you'll often fit a one-size-smaller job into a one-size-smaller bin — that's a $80-150 saving on the rental.\n## Step 4 — Fill the gaps\nAfter each layer of big items, walk around and look for visible gaps:\n- Voids under appliances → stuff with bagged garbage or insulation\n- Corners of the bin → wedge in long boards or small debris\n- Around furniture → break down smaller items to fit\nMost untrained loaders leave 15-25% of the bin as air. Filling those gaps is where the extra capacity comes from.\n## Step 5 — Distribute weight evenly\nDon't pile everything in one half of the bin. A truck arriving to find all the weight in the front has trouble lifting and may need to redistribute manually. Spread heavy items across the floor; distribute them along the full length of the bin.\n## The \"don't\" list\n- Don't load above the rim. Anything above the top edge is illegal for road transport. Either it gets removed before pickup or we charge a re-leveling fee.\n- Don't throw heavy items in from the top. Damages the bin floor and creates a one-spot load concentration.\n- Don't mix prohibited items. Keep paint, refrigerants, batteries, tires, and electronics out entirely. See our what goes in guide for the full list.\n- Don't tarp it. The bin is open for our equipment to handle and weigh. Tarps can interfere with the lift and weighing process.\n- Don't leave loose paper or light debris on top. Wind picks it up during transport and it ends up scattered along the route.\n## What if the bin fills before you finish?\nTwo options:\n- Swap: we pick up the full bin and drop a fresh one in the same spot, same day if booked early enough. Cost is typically 60-70% of a full re-rental.\n- Topper bin: a smaller second bin staged alongside the first. Cheaper if your overage is small but logistically tighter.\nCall dispatch when you see you're approaching capacity — earlier you call, the easier the logistics. Don't wait until you've started piling above the rim.\n## The 10-minute pre-load checklist\n- Have the back door open and reachable\n- Sort debris into piles: heavy/flat, bulky/rigid, light/flexible\n- Disassemble large items before loading\n- Cut lumber to 4-foot lengths\n- Flatten cardboard\n- Set aside prohibited items for separate disposal\n- Plan your three layers\n- Walk debris in through the door, don't throw it\n- Fill gaps after each layer\n- Stop at the rim, not above it\nFor specific advice on sizing your bin to the job before loading, see our dumpster sizes guide. To check what's allowed and what triggers special-handling fees, see what goes in a dumpster. Ready to book? Get a free quote — same-day delivery in 60 Canadian cities.\nFAQ\n## Common questions.\nQ. Can I fill a dumpster above the top edge?\nNo. Loading above the rim is illegal for road transport. Any debris above the top edge has to be removed before the truck can leave, which costs time and may incur a re-leveling fee. Stop at the rim.\nQ. Should I load heavy items first or last?\nHeavy items first, on the bottom and distributed across the floor of the bin. This keeps the center of gravity low and prevents shifting during transport. Lighter items on top.\nQ. Do I need to break down furniture and large items?\nYes for efficiency. A disassembled couch fits in about a third the volume of an intact one. Boards and lumber should be cut to 4-foot lengths or under to lay flat. Mattresses should go in flat, not on edge.\nQ. Can I throw items in from the top?\nFor small items, yes. For larger pieces, walk them in through the rear door (every roll-off has a swing door at the back). Throwing heavy items can damage the bin floor and shift the load.\nQ. What if the bin fills up before I finish loading?\nCall dispatch to swap or exchange. Two options: pickup of the current bin plus delivery of a fresh one (faster), or a smaller \"topper\" bin staged alongside. Both cost less than booking two separate full rentals.\nQ. Are there items I should NOT load until the end?\nYes — keep prohibited items out entirely. If something needs special handling (paint, refrigerant, electronics), set it aside for proper disposal. See our what-goes-in-a-dumpster guide for the full list.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "/guides/what-goes-in-a-dumpster",
+        "text": "what goes in guide"
+      },
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "dumpster sizes guide"
+      },
+      {
+        "href": "/guides/what-goes-in-a-dumpster",
+        "text": "what goes in a dumpster"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a free quote"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Worker loading construction debris into a roll-off dumpster — Wastebins.ca",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fconstruction-jobsite-3.webp&w=3840&q=75",
+        "original": "/images/guides/construction-jobsite-3.webp"
+      },
+      {
+        "alt": "14-yard roll-off positioned for residential loading — Wastebins.ca",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Froll-off-14.webp&w=3840&q=75",
+        "original": "/images/products/roll-off-14.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Can I fill a dumpster above the top edge?",
+        "answer": "No. Loading above the rim is illegal for road transport. Any debris above the top edge has to be removed before the truck can leave, which costs time and may incur a re-leveling fee. Stop at the rim.",
+        "source": "details"
+      },
+      {
+        "question": "Should I load heavy items first or last?",
+        "answer": "Heavy items first, on the bottom and distributed across the floor of the bin. This keeps the center of gravity low and prevents shifting during transport. Lighter items on top.",
+        "source": "details"
+      },
+      {
+        "question": "Do I need to break down furniture and large items?",
+        "answer": "Yes for efficiency. A disassembled couch fits in about a third the volume of an intact one. Boards and lumber should be cut to 4-foot lengths or under to lay flat. Mattresses should go in flat, not on edge.",
+        "source": "details"
+      },
+      {
+        "question": "Can I throw items in from the top?",
+        "answer": "For small items, yes. For larger pieces, walk them in through the rear door (every roll-off has a swing door at the back). Throwing heavy items can damage the bin floor and shift the load.",
+        "source": "details"
+      },
+      {
+        "question": "What if the bin fills up before I finish loading?",
+        "answer": "Call dispatch to swap or exchange. Two options: pickup of the current bin plus delivery of a fresh one (faster), or a smaller \"topper\" bin staged alongside. Both cost less than booking two separate full rentals.",
+        "source": "details"
+      },
+      {
+        "question": "Are there items I should NOT load until the end?",
+        "answer": "Yes — keep prohibited items out entirely. If something needs special handling (paint, refrigerant, electronics), set it aside for proper disposal. See our what-goes-in-a-dumpster guide for the full list.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  },
+  {
+    "path": "/guides/what-goes-in-a-dumpster",
+    "url": "https://wastebins.ca/guides/what-goes-in-a-dumpster",
+    "language": "en",
+    "type": "guides",
+    "source": "site/guides/what-goes-in-a-dumpster/index.html",
+    "seo": {
+      "title": "What Goes in a Dumpster — Rules | Wastebins.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Province-by-province list of what's allowed in a rented dumpster, what's banned (and why), and how to dispose of hazardous items, electronics, and mattresses..."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "googlebot",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "K-LF-cUIRXmjYaIL6VPtW9NosLNqZTDd0RhUtp40dO8"
+        },
+        {
+          "property": "og:title",
+          "content": "What Goes in a Dumpster — Rules | Wastebins.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Province-by-province list of what's allowed in a rented dumpster, what's banned (and why), and how to dispose of hazardous items, electronics, and mattresses..."
+        },
+        {
+          "property": "og:url",
+          "content": "https://wastebins.ca/guides/what-goes-in-a-dumpster"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://wastebins.ca/og-default.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Wastebins.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "What Goes in a Dumpster — Rules | Wastebins.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Province-by-province list of what's allowed in a rented dumpster, what's banned (and why), and how to dispose of hazardous items, electronics, and mattresses..."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://wastebins.ca/og-default.png"
+        }
+      ],
+      "canonical": "https://wastebins.ca/guides/what-goes-in-a-dumpster",
+      "alternates": {
+        "en-CA": "https://wastebins.ca/guides/what-goes-in-a-dumpster",
+        "fr-CA": "https://wastebins.ca/fr/guides-conteneurs/quoi-mettre",
+        "x-default": "https://wastebins.ca/guides/what-goes-in-a-dumpster"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "What goes in a dumpster — the complete Canadian disposal guide."
+        },
+        {
+          "level": 2,
+          "text": "What you CAN put in (the standard list)"
+        },
+        {
+          "level": 2,
+          "text": "What you CAN'T put in (and where it goes instead)"
+        },
+        {
+          "level": 3,
+          "text": "Hazardous waste"
+        },
+        {
+          "level": 3,
+          "text": "Refrigerants (fridges, freezers, AC units)"
+        },
+        {
+          "level": 3,
+          "text": "Tires"
+        },
+        {
+          "level": 3,
+          "text": "Batteries"
+        },
+        {
+          "level": 3,
+          "text": "Electronics (e-waste)"
+        },
+        {
+          "level": 3,
+          "text": "Medical waste, biohazards, and prescriptions"
+        },
+        {
+          "level": 2,
+          "text": "Items that trigger extra fees (but aren't prohibited)"
+        },
+        {
+          "level": 2,
+          "text": "The weight-versus-volume catch"
+        },
+        {
+          "level": 2,
+          "text": "Mixed loads — what to keep separate"
+        },
+        {
+          "level": 2,
+          "text": "Provincial e-waste resources"
+        },
+        {
+          "level": 2,
+          "text": "Common questions."
+        },
+        {
+          "level": 2,
+          "text": "Ready to book a dumpster?"
+        }
+      ],
+      "structuredData": [
+        {
+          "shared": "013b07837dd45041"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wastebins.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://wastebins.ca/guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "What goes in a dumpster — the complete Canadian disposal guide.",
+              "item": "https://wastebins.ca/guides/what-goes-in-a-dumpster"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I put a mattress in a dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — mattresses are allowed in standard roll-off dumpsters across Canada, though some municipalities charge a small mattress-recycling surcharge ($15-30 per mattress). We disclose this on booking if it applies in your city."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I put paint cans in a dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only if the paint is fully dried and the can lid is off. Liquid paint is a hazardous waste in every Canadian province and triggers a special-handling fee of $50-100 if it ends up in the bin. Take liquid paint to your municipal hazardous-waste depot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I put a fridge or freezer in a dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, but only if the refrigerant has been professionally evacuated and you have the documentation. Otherwise we charge an $80-120 evacuation fee. The evacuation is a 15-minute job for any HVAC tech."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What about yard waste?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yard waste — grass, leaves, branches, soil — is allowed in our dumpsters. Heavy materials like soil and sod hit weight limits faster than volume limits, so size the bin with that in mind. Pure soil or sod is best classified as heavy debris with a smaller bin."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I throw away electronics?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most electronics (computers, TVs, monitors, printers) are NOT allowed in standard dumpsters under Canadian e-waste regulations. They must be routed through provincial e-waste programs — most are free. We list provincial e-waste resources below."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I mix materials in the same dumpster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes for most jobs. We accept mixed renovation debris — drywall, lumber, flooring, insulation, fixtures, and furniture in the same bin. Heavy debris (concrete, asphalt, brick) should be separate so the bin can be classified correctly and tipping fees calculated."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "33f4d06ee5948315",
+      "mobile": "2ac0e956d4174f25",
+      "footer": "59d351ee103c8945",
+      "sticky": "956684dc03e3ff5c",
+      "skip": "1f27ac80d1271c0e"
+    },
+    "switch": "/fr/guides-conteneurs/quoi-mettre",
+    "copy": "Guide · what goes in a dumpster · 7 min read\n# What goes in a dumpster — the complete Canadian disposal guide.\nMost household and renovation waste is allowed. A handful of items have to go elsewhere because of provincial environmental rules. Here's the full list, with where to take the prohibited stuff.\nThe short version: any solid, non-hazardous waste is allowed in a Wastebins.ca dumpster. That covers about 95% of typical renovation, cleanout, and construction debris. The remaining 5% — hazardous materials, refrigerants, certain electronics, tires, and a few other items — has to be routed through specialized streams under Canadian provincial regulations.\nThis guide breaks down what's allowed, what's not, what triggers extra fees, and where to take the prohibited items. If you're trying to decide whether renting a dumpster makes sense in the first place, or how to size the bin, those guides are separate.\n## What you CAN put in (the standard list)\n- Renovation debris: drywall, plaster, lumber, flooring (carpet, tile, laminate, hardwood), fixtures, doors, windows, insulation, ductwork.\n- Furniture and household items: couches, chairs, tables, beds, mattresses, dressers, mirrors, lamps, books, clothing, toys.\n- Appliances (without refrigerant): stoves, dishwashers, washers, dryers, microwaves. Refrigerators and freezers require refrigerant evacuation first — see prohibited section.\n- Construction debris: framing lumber, sheathing, subfloor, siding, roofing underlayment, scrap metal.\n- Concrete, brick, masonry (heavy debris): allowed, but should be classified as heavy debris at booking so the right bin and weight allowance is set.\n- Yard waste: branches, leaves, grass, brush, soil, sod, mulch.\n- Asphalt shingles and roofing tear-off: heavy but allowed. A standard 20-yard handles most single-family roof tear-offs.\n- Cardboard and packaging: all forms, including waxed cardboard.\n- Bagged household garbage: standard kitchen and household waste from a cleanout.\n## What you CAN'T put in (and where it goes instead)\n### Hazardous waste\nAcross every Canadian province, hazardous waste must go to a licensed municipal hazardous-waste depot. Putting it in a roll-off triggers a special-handling fee of $50-150 plus disposal cost. Examples:\n- Liquid paint, paint thinner, solvents, varnish\n- Motor oil, transmission fluid, antifreeze, brake fluid\n- Gasoline, diesel, kerosene, propane (any flammable liquid)\n- Pool chemicals, pesticides, herbicides, fertilizer\n- Aerosol cans (full or partially used)\n- Pharmaceuticals and medical waste\n- Asbestos (requires a specifically permitted bin — call us)\nWhere to take it: most Canadian cities have a free residential hazardous-waste drop-off, either weekly or monthly. Search your city's name plus \"hazardous waste depot\" for the schedule.\n### Refrigerants (fridges, freezers, AC units)\nRefrigerators, freezers, window AC units, and dehumidifiers contain refrigerant that has to be professionally evacuated before disposal. Provincial environmental regulations make this mandatory and ticketable.\nIf you have the evacuation certificate from an HVAC tech, the appliance goes in the dumpster. Without it, we charge an $80-120 evacuation fee per unit. The evacuation is a quick job — most HVAC techs do it for $50-80.\n### Tires\nWhole tires can't go in a roll-off under most provincial waste rules. Every province has a tire-stewardship program where retailers and tire shops accept old tires for free or a small fee ($3-5 each). If tires end up in our bin, we charge $20-30 per tire to route them properly.\n### Batteries\n- Lead-acid batteries (car, marine, UPS): every Canadian Tire and auto-parts store accepts these for free recycling.\n- Lithium-ion batteries (laptops, phones, power tools): Call2Recycle drop-off bins at most hardware stores and electronics retailers.\n- Alkaline batteries (household AA, AAA): also Call2Recycle.\n### Electronics (e-waste)\nComputers, TVs, monitors, printers, audio equipment, microwaves, and small appliances are regulated under provincial e-waste stewardship programs. All provinces accept e-waste for free at designated depots:\n- Ontario: CESA (Canadian Electronic Stewardship Alliance) — drop-offs at most municipal depots\n- Quebec: ARPE-Québec — drop-off at municipal écocentres\n- BC: Encorp (Return-It) Electronics — express drop-off at participating retailers\n- Alberta: Alberta Recycling Management Authority — municipal drop-offs\n- Other provinces: Electronic Products Recycling Association (EPRA) operates in most provinces with similar drop-off networks\n### Medical waste, biohazards, and prescriptions\nSharps (needles, lancets), prescription medications, and biohazards must go to a pharmacy or municipal sharps depot. Most pharmacies accept these for free.\n## Items that trigger extra fees (but aren't prohibited)\nItem\nSurcharge\nWhy\nMattress\n$15-30/each (some cities)\nMattress recycling fee at transfer station\nRefrigerator/freezer (no evac cert)\n$80-120/unit\nRefrigerant evacuation\nTire\n$20-30/each\nTire stewardship rerouting\nPure concrete, brick, soil over 1 yard\nReclassified as heavy-debris\nDifferent bin and weight allowance\nLiquid paint or hazardous waste\n$50-150/incident\nSpecial-handling, depot drop-off\n## The weight-versus-volume catch\nEvery dumpster has both a volume limit and a weight limit. Heavy materials hit the weight limit before the volume limit:\n- 1 cubic yard of concrete = 2,500 lb (1.1 tons)\n- 1 cubic yard of asphalt shingles = 600 lb\n- 1 cubic yard of soil = 2,000 lb (1 ton)\n- 1 cubic yard of mixed renovation debris = 350 lb\n- 1 cubic yard of furniture or cardboard = 150 lb\nIf you're loading concrete or asphalt, a 10-yard bin will hit weight cap at about 1.5 yards (15% full). For those jobs, ask for a heavy-debris classification — same physical bin, different weight allowance and pricing. Our dumpster sizes guide covers the math in detail.\n## Mixed loads — what to keep separate\nMost jobs produce mixed renovation debris and that's fine — drywall, lumber, fixtures, flooring, and furniture all go in the same bin. The only practical separation rules:\n- Heavy debris separate. Pure concrete, brick, asphalt, or soil should not be mixed with light renovation debris in the same bin if you can avoid it. The weight classification gets confused at the transfer station.\n- Refrigerants and hazmat NEVER go in. Period.\n- Cardboard CAN mix. Some renters separate cardboard for recycling. Optional, not required.\n## Provincial e-waste resources\n- Ontario: recycleyourelectronics.ca\n- Quebec: recyclermeselectroniques.ca/qc\n- BC: return-it.ca/electronics\n- Alberta: albertarecycling.ca\n- All provinces: epra.ca\nStill not sure if your job's materials are dumpster-friendly? Our dispatch team can verify in 30 seconds — call sales or get a free quote and we'll flag anything that needs special handling before delivery.\nFAQ\n## Common questions.\nQ. Can I put a mattress in a dumpster?\nYes — mattresses are allowed in standard roll-off dumpsters across Canada, though some municipalities charge a small mattress-recycling surcharge ($15-30 per mattress). We disclose this on booking if it applies in your city.\nQ. Can I put paint cans in a dumpster?\nOnly if the paint is fully dried and the can lid is off. Liquid paint is a hazardous waste in every Canadian province and triggers a special-handling fee of $50-100 if it ends up in the bin. Take liquid paint to your municipal hazardous-waste depot.\nQ. Can I put a fridge or freezer in a dumpster?\nYes, but only if the refrigerant has been professionally evacuated and you have the documentation. Otherwise we charge an $80-120 evacuation fee. The evacuation is a 15-minute job for any HVAC tech.\nQ. What about yard waste?\nYard waste — grass, leaves, branches, soil — is allowed in our dumpsters. Heavy materials like soil and sod hit weight limits faster than volume limits, so size the bin with that in mind. Pure soil or sod is best classified as heavy debris with a smaller bin.\nQ. Can I throw away electronics?\nMost electronics (computers, TVs, monitors, printers) are NOT allowed in standard dumpsters under Canadian e-waste regulations. They must be routed through provincial e-waste programs — most are free. We list provincial e-waste resources below.\nQ. Can I mix materials in the same dumpster?\nYes for most jobs. We accept mixed renovation debris — drywall, lumber, flooring, insulation, fixtures, and furniture in the same bin. Heavy debris (concrete, asphalt, brick) should be separate so the bin can be classified correctly and tipping fees calculated.\n## Ready to book a dumpster?\nSame-day delivery in 60 Canadian cities. No card required. Bilingual dispatch.\nGet a quote →",
+    "links": [
+      {
+        "href": "/dumpster-rental",
+        "text": "renting a dumpster"
+      },
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "size the bin"
+      },
+      {
+        "href": "/guides/dumpster-sizes",
+        "text": "dumpster sizes guide"
+      },
+      {
+        "href": "https://www.recycleyourelectronics.ca/",
+        "text": "recycleyourelectronics.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.recyclermeselectroniques.ca/qc/",
+        "text": "recyclermeselectroniques.ca/qc",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.return-it.ca/electronics/",
+        "text": "return-it.ca/electronics",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://www.albertarecycling.ca/",
+        "text": "albertarecycling.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "https://epra.ca/",
+        "text": "epra.ca",
+        "rel": "noopener",
+        "target": "_blank"
+      },
+      {
+        "href": "/quote",
+        "text": "free quote"
+      },
+      {
+        "href": "/quote",
+        "text": "Get a quote →"
+      }
+    ],
+    "media": [
+      {
+        "alt": "Green roll-off dumpster on a residential lot — accepted materials guide",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fresidential-driveway-2.webp&w=3840&q=75",
+        "original": "/images/guides/residential-driveway-2.webp"
+      },
+      {
+        "alt": "Mixed construction debris inside a roll-off dumpster — acceptable load example",
+        "loading": "lazy",
+        "sizes": "(max-width: 820px) 100vw, 820px",
+        "srcset": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fhero%2Fconstruction-bin-1800.webp&w=3840&q=75",
+        "original": "/images/hero/construction-bin-1800.webp"
+      }
+    ],
+    "controls": [],
+    "tables": [
+      {
+        "rows": [
+          [
+            "Item",
+            "Surcharge",
+            "Why"
+          ],
+          [
+            "Mattress",
+            "$15-30/each (some cities)",
+            "Mattress recycling fee at transfer station"
+          ],
+          [
+            "Refrigerator/freezer (no evac cert)",
+            "$80-120/unit",
+            "Refrigerant evacuation"
+          ],
+          [
+            "Tire",
+            "$20-30/each",
+            "Tire stewardship rerouting"
+          ],
+          [
+            "Pure concrete, brick, soil over 1 yard",
+            "Reclassified as heavy-debris",
+            "Different bin and weight allowance"
+          ],
+          [
+            "Liquid paint or hazardous waste",
+            "$50-150/incident",
+            "Special-handling, depot drop-off"
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Can I put a mattress in a dumpster?",
+        "answer": "Yes — mattresses are allowed in standard roll-off dumpsters across Canada, though some municipalities charge a small mattress-recycling surcharge ($15-30 per mattress). We disclose this on booking if it applies in your city.",
+        "source": "details"
+      },
+      {
+        "question": "Can I put paint cans in a dumpster?",
+        "answer": "Only if the paint is fully dried and the can lid is off. Liquid paint is a hazardous waste in every Canadian province and triggers a special-handling fee of $50-100 if it ends up in the bin. Take liquid paint to your municipal hazardous-waste depot.",
+        "source": "details"
+      },
+      {
+        "question": "Can I put a fridge or freezer in a dumpster?",
+        "answer": "Yes, but only if the refrigerant has been professionally evacuated and you have the documentation. Otherwise we charge an $80-120 evacuation fee. The evacuation is a 15-minute job for any HVAC tech.",
+        "source": "details"
+      },
+      {
+        "question": "What about yard waste?",
+        "answer": "Yard waste — grass, leaves, branches, soil — is allowed in our dumpsters. Heavy materials like soil and sod hit weight limits faster than volume limits, so size the bin with that in mind. Pure soil or sod is best classified as heavy debris with a smaller bin.",
+        "source": "details"
+      },
+      {
+        "question": "Can I throw away electronics?",
+        "answer": "Most electronics (computers, TVs, monitors, printers) are NOT allowed in standard dumpsters under Canadian e-waste regulations. They must be routed through provincial e-waste programs — most are free. We list provincial e-waste resources below.",
+        "source": "details"
+      },
+      {
+        "question": "Can I mix materials in the same dumpster?",
+        "answer": "Yes for most jobs. We accept mixed renovation debris — drywall, lumber, flooring, insulation, fixtures, and furniture in the same bin. Heavy debris (concrete, asphalt, brick) should be separate so the bin can be classified correctly and tipping fees calculated.",
+        "source": "details"
+      }
+    ],
+    "reviews": [],
+    "dynamic": {},
+    "cards": []
+  }
+]

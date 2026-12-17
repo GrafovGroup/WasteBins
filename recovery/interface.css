@@ -1,0 +1,67 @@
+/* Small offline-only safeguards over the captured stylesheet. */
+.preview-error { font-size: 13px; color: #c0392b; margin: 4px 0 10px; }
+.preview-status {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--paper-alt);
+  color: var(--ink);
+  font-size: 14px;
+}
+@media (max-width: 1349px) {
+  /* The sample tracking header has four links but no drawer. */
+  .top .nav-links.sample-menu-open {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex !important;
+    flex-direction: column;
+    align-items: start;
+    background: var(--primary);
+    padding: 16px 24px;
+    color: #fff;
+  }
+}
+@media (max-width: 760px) {
+  nav.top:has(.hamburger:not([aria-controls])) .phone { display: none !important; }
+  /* The original comparison grid exceeds a phone's width. */
+  [style*="minmax(280px,1fr)"]:has(#rentals-per-year) { grid-template-columns: minmax(0,1fr) !important; }
+  #breakeven-calculator { min-width: 0; }
+  #breakeven-calculator .qcta { white-space: normal; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a, button { cursor: pointer; }
+  [id] { scroll-margin-top: 90px; }
+}
+/* Restore access to content clipped by overflow-x:hidden on the production site. */
+@media (max-width: 520px) {
+  .city-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .city-facts .f { overflow-wrap: anywhere; }
+  .container .btn { max-width: 100%; white-space: normal; }
+  .container > table { display: block; max-width: 100%; overflow-x: auto; }
+}
+@media (max-width: 389px) {
+  footer .ftgrid { grid-template-columns: 1fr; }
+  .fin-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fin-row .term { flex-wrap: wrap; }
+  .feed .row { grid-template-columns: 70px 28px minmax(0, 1fr); gap: 8px; }
+  .feed .msg { overflow-wrap: anywhere; }
+  [style*="repeat(auto-fit,minmax(320px"], [style*="repeat(auto-fit,minmax(300px"],
+  [style*="repeat(auto-fit,minmax(280px"], [style*="repeat(auto-fit, minmax(280px"],
+  [style*="repeat(auto-fill,minmax(280px"] { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 422px) {
+  .grid [style*="aspect-ratio:4 / 3"][style*="min-height:280px"] { min-height: 0 !important; width: 100%; }
+}
+@media (max-width: 360px) {
+  .hero-content .grid { grid-template-columns: minmax(0, 1fr); }
+  .htrust { gap: 16px; }
+  .qtoggle > button, .qtoggle div { padding-inline: 6px; }
+  .qtoggle .opt-s, .hero h1 { overflow-wrap: anywhere; }
+}
+
+/* Let the tracking ID field shrink alongside the button. */
+form input[name=id] { min-width: 0; }
+.preview-demo { font-size: 13px; color: var(--ink); margin-top: 12px; }

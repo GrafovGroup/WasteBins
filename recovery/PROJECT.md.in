@@ -1,0 +1,31 @@
+# WasteBins.ca editable website
+
+This folder is independent. It includes the page sources, all fonts and images, shared templates and a static site builder. No network connection, package install, credentials, framework build or original archive is required. Use Python 3.9 or newer.
+
+From this directory run `python3 project.py preview`. Open [the preview](http://127.0.0.1:8787/), then use Ctrl+C to stop. Restart after editing. To use a different port, add `--port 8788`. Avoid opening an HTML file directly. Its asset and navigation paths start at the site root.
+
+To save a static build and leave earlier builds intact, choose an unused output directory.
+
+```sh
+python3 project.py build my-export
+python3 project.py serve my-export
+```
+
+The recovery ZIP also includes a tested `dist` export. Use `python3 project.py serve dist` to preview it unchanged.
+
+## Edit a page
+
+Each route maps directly to a folder. For example `pages/toronto/dumpster-rental/` is the English Toronto page. Its counterpart is `pages/fr/toronto/location-conteneur-a-dechets/`. The English home uses `pages/` and the French home uses `pages/fr/`.
+
+* Edit visible copy, prices, answers, tables, and inline structured data in `body.html`. Retain template references in double braces. Keep JSON-LD valid. Edit the matching titles, search metadata, alternate paths and social cards in `head.html`.
+* In `page.json`, choose navigation, footer and sticky bar templates. The values control the language switch and page-specific active navigation styles. A city footer also has a dispatch line.
+* Shared HTML lives in `templates/`. The layout supplies the page shell, local controls and network restrictions. Navigation variants preserve the different rental, sales, about, contact and demo headers. Defaults for unselected links are in `project.py`.
+* Change shared CSS in `public/static/chunks/`, fonts in `public/static/media/`, protective mobile fixes in `public/interface.css`, and interactions in `public/interface.js`. The script contains the five default city size rows, 16 home city tiles and calculator and quote constants. Some prices differ across components in the source. Review every occurrence when making a change.
+* Use `public/images/` for original photos, `public/resized/` for size variants and `public/` for icons, discovery files, error pages and `redirects.json`. When replacing a photo update its variants and preloads. Original canonical and social URLs intentionally still name WasteBins.ca.
+* For a new route, duplicate a similar page folder without its subpages. Update both languages, references, page data, metadata, JSON-LD, sitemaps and links. Never regenerate this project over your edits. Keep your own versioned copy.
+
+## Before publishing
+
+The local server handles extensionless paths, HTTP redirects, and error pages. Configure equivalent rules on a future host. Serve each route from the matching index.html without adding a slash. Preserve queries and fragments. Apply `redirects.json` as HTTP rules. Unknown paths must return HTTP 404. Preview responses carry a noindex header. No such header is embedded in the static export.
+
+Forms validate in the browser and do not send data. The tracking lookup opens a fixed demonstration without keeping an ID. Analytics and advertising scripts are absent. Implement, secure and test real delivery, tracking and consent before launch. The browser policy in the layout blocks form submissions and network calls. Allow only the reviewed replacement endpoints after integration. Phone, email and external references remain ordinary links and can open other apps. Keep this copy private until ready.

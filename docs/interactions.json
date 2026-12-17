@@ -1,0 +1,58 @@
+{
+  "browser": "159.0.8154.107",
+  "outcomes": [
+    {
+      "width": 1600,
+      "height": 1000,
+      "local_requests": 165,
+      "checks": [
+        "16 home city cards",
+        "EN 6 hover menus",
+        "EN buy/rent price and quote link",
+        "EN native FAQ",
+        "EN language navigation",
+        "EN contact required fields, invalid phone and offline result",
+        "FR 6 hover menus",
+        "FR buy/rent price and quote link",
+        "FR native FAQ",
+        "FR language navigation",
+        "FR contact required fields, invalid phone and offline result",
+        "Toronto local prices, city parameter and all 5 FAQ states",
+        "EN quote presets, progress, sizes, province/postal and phone checks, offline result",
+        "FR native requirements, lane, size, phone normalization and offline result",
+        "Break-even sliders, size, negative savings and CTA reversal",
+        "Four-field buy/rent comparison, tie and both outcomes",
+        "Tracking form opens the sample without transmitting the typed ID",
+        "Animated hash navigation, reveal effects, scrolled header and reachable footer"
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "local_requests": 151,
+      "checks": [
+        "16 home city cards",
+        "EN mobile drawer, 6 sections, Escape and close",
+        "EN buy/rent price and quote link",
+        "EN native FAQ",
+        "EN language navigation",
+        "EN contact required fields, invalid phone and offline result",
+        "FR mobile drawer, 6 sections, Escape and close",
+        "FR buy/rent price and quote link",
+        "FR native FAQ",
+        "FR language navigation",
+        "FR contact required fields, invalid phone and offline result",
+        "Toronto local prices, city parameter and all 5 FAQ states",
+        "EN quote presets, progress, sizes, province/postal and phone checks, offline result",
+        "FR native requirements, lane, size, phone normalization and offline result",
+        "Break-even sliders, size, negative savings and CTA reversal",
+        "Four-field buy/rent comparison, tie and both outcomes",
+        "Tracking form opens the sample without transmitting the typed ID",
+        "Mobile tracking demo navigation and sticky quote CTA",
+        "Animated hash navigation, reveal effects, scrolled header and reachable footer"
+      ],
+      "errors": []
+    }
+  ]
+}

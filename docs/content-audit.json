@@ -1,0 +1,165 @@
+{
+  "rendered_checks": {
+    "home_city_tiles": 32,
+    "rendered_pages": 8,
+    "city_size_cards": 30
+  },
+  "canonical_aliases": 16,
+  "product_cards": 320,
+  "inert_anchors": 915,
+  "price_lines": 4489,
+  "pages": 1346,
+  "sitemap_urls": 265,
+  "image_sitemap_entries": 62,
+  "sitemap_pages": {
+    "types": {
+      "home": 2,
+      "services": 16,
+      "directories": 11,
+      "guides": 12,
+      "company": 2,
+      "enquiries": 4,
+      "legal": 4,
+      "products": 34,
+      "articles": 6,
+      "industries": 16,
+      "city": 120,
+      "permits": 12,
+      "comparisons": 16,
+      "province": 10
+    },
+    "languages": {
+      "en": 139,
+      "fr": 126
+    },
+    "noindex": 0,
+    "canonical_matches": 265,
+    "title_description_one_h1": 265,
+    "hreflang_reciprocal": 245,
+    "language_switch_matches": 248,
+    "x_default_en": 211,
+    "og_dimensions_match": 243,
+    "og_canonical_match": 265,
+    "locale_matches": 264,
+    "social_complete": 265,
+    "verification_meta": 265,
+    "distinct_copy": 265,
+    "unique_titles": 265,
+    "unique_descriptions": 265,
+    "distances": {
+      "0": 2,
+      "1": 119,
+      "2": 95,
+      "unreachable": 13,
+      "3": 36
+    },
+    "ld_scripts": 877,
+    "faq_markup": 1016,
+    "faq_controls": 1010,
+    "reviews": 196,
+    "tables": 38,
+    "media": 344
+  },
+  "all_pages": {
+    "types": {
+      "home": 2,
+      "products": 34,
+      "city": 120,
+      "company": 2,
+      "province-size": 100,
+      "province": 10,
+      "directories": 12,
+      "articles": 6,
+      "services": 18,
+      "permits": 12,
+      "comparisons": 32,
+      "enquiries": 4,
+      "legal": 4,
+      "guides": 12,
+      "industries": 16,
+      "industry-city": 960,
+      "tracking-lookup": 1,
+      "tracking-sample": 1
+    },
+    "languages": {
+      "en": 679,
+      "fr": 667
+    },
+    "noindex": 2,
+    "canonical_matches": 1330,
+    "title_description_one_h1": 1346,
+    "hreflang_reciprocal": 1306,
+    "language_switch_matches": 1311,
+    "x_default_en": 1287,
+    "og_dimensions_match": 1324,
+    "og_canonical_match": 1330,
+    "locale_matches": 1345,
+    "social_complete": 1346,
+    "verification_meta": 1346,
+    "distinct_copy": 1330,
+    "unique_titles": 1329,
+    "unique_descriptions": 1330,
+    "distances": {
+      "0": 2,
+      "1": 122,
+      "2": 96,
+      "unreachable": 1090,
+      "3": 36
+    },
+    "ld_scripts": 4116,
+    "faq_markup": 5332,
+    "faq_controls": 5314,
+    "reviews": 196,
+    "tables": 154,
+    "media": 1313
+  },
+  "pairs": 659,
+  "distinct_skus": 27,
+  "schema": {
+    "WebSite": 1,
+    "Organization": 1346,
+    "Service": 4158,
+    "BreadcrumbList": 1320,
+    "FAQPage": 1281,
+    "Product": 64,
+    "CollectionPage": 2,
+    "BlogPosting": 6
+  },
+  "faq_match": {
+    "same": 4690,
+    "no matching control": 462,
+    "control only": 444,
+    "answer differs": 180
+  },
+  "issues": {
+    "language switch": 34,
+    "hreflang pair absent or different": 11,
+    "canonical alias": 16,
+    "language metadata": 1,
+    "anchor HTTP 404": 180
+  },
+  "unique_reviews": 19,
+  "selectors": 120,
+  "query_pages": 388,
+  "query_copy_variations": 0,
+  "query_control_variations": 0,
+  "query_head_variations": 0,
+  "counts": {
+    "specifications": 226,
+    "html_anchors": 196478,
+    "dynamic_anchors": 316
+  },
+  "links": {
+    "internal_occurrences": 191331,
+    "broken_or_redirect_occurrences": 190,
+    "internal_destinations": 1427,
+    "unreachable": 1090,
+    "unlinked": 17,
+    "reachable": 256,
+    "max_distance": 3
+  },
+  "destinations_by_status": {
+    "200": 1415,
+    "404": 12
+  }
+}
